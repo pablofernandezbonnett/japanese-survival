@@ -6,6 +6,24 @@ Japan with short, polite, usable phrases.
 Notas prácticas de japonés A1 para hispanohablantes que quieren comunicarse en
 Japón con frases cortas, amables y utilizables.
 
+## Purpose / Propósito
+
+This is a personal learning repository by an IT engineer studying Japanese to
+adapt to everyday life in Japan. Its initial selection covers what I consider
+the most basic and useful situations to learn first.
+
+It is a focused companion, not a guide to Japan or a course that claims to
+make you speak Japanese. The goal is simply to build enough practical context
+to learn with intention and use a few safe phrases in real situations.
+
+Este es un repositorio personal de aprendizaje de un ingeniero IT que estudia
+japonés para adaptarse a la vida cotidiana en Japón. La selección inicial
+cubre las situaciones que considero más básicas y útiles para aprender primero.
+
+Es un acompañamiento acotado, no una guía sobre Japón ni un curso que pretenda
+hacerte hablar japonés. El objetivo es crear suficiente contexto práctico para
+estudiar con intención y usar unas pocas frases seguras en situaciones reales.
+
 > **Course language / Idioma del curso**  
 > The teaching language is Spanish. Every Japanese expression includes nearby
 > kana, romaji, and a Spanish meaning; many core examples also provide an
