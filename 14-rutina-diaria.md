@@ -1,0 +1,92 @@
+# Mi rutina diaria: decir qué haces y a qué hora
+
+Una rutina te da material para una conversación de clase sin tener que
+inventar un tema. La idea mínima es: **momento + acción**. Di tres o cuatro
+frases reales; no intentes describir cada minuto del día.
+
+## El patrón que más usarás
+
+> **まいにち しちじに おきます。**<br>
+> *mainichi shichiji ni okimasu.*<br>
+> Cada día me levanto a las siete.<br>
+> English: I get up at seven every day.
+
+`に` marca la hora concreta de una acción. `まいにち` (*mainichi*, cada día)
+da la idea de hábito. Para una franja, usa `から` (*kara*, desde) y `まで`
+(*made*, hasta).
+
+> **くじから ごじまで はたらきます。**<br>
+> *kuji kara goji made hatarakimasu.*<br>
+> Trabajo de nueve a cinco.<br>
+> English: I work from nine to five.
+
+No traduzcas cada partícula mientras hablas. Memoriza los bloques `Xじに
+Vます` y `Xじから Yじまで Vます`.
+
+## Acciones de alto uso
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| おきます | okimasu | me levanto | get up |
+| あさごはんを たべます | asagohan o tabemasu | desayuno | eat breakfast |
+| しごとを します | shigoto o shimasu | trabajo | work |
+| べんきょうします | benkyou shimasu | estudio | study |
+| あそびます | asobimasu | juego / me divierto | play / have fun |
+| ねます | nemasu | duermo / me acuesto | sleep / go to bed |
+
+Las horas, incluidas las lecturas especiales `よじ` (*yoji*, 4:00) y `くじ`
+(*kuji*, 9:00), están en [Números, hora y fecha](./03-numeros-hora-fecha.md).
+Las cuatro formas de cada verbo están en [Verbos básicos y forma
+`-masu`](./10-verbos-basicos-y-masu.md); aquí usa solo la forma amable
+`-ます`.
+
+## Una rutina corta que sí puedes decir
+
+> **まいにち はちじに おきます。あさごはんを たべます。**<br>
+> *mainichi hachiji ni okimasu. asagohan o tabemasu.*<br>
+> Cada día me levanto a las ocho. Desayuno.<br>
+> English: I get up at eight every day. I eat breakfast.
+
+> **くじから ごじまで はたらきます。よる じゅうにじに ねます。**<br>
+> *kuji kara goji made hatarakimasu. yoru juuniji ni nemasu.*<br>
+> Trabajo de nueve a cinco. Por la noche me acuesto a las doce.<br>
+> English: I work from nine to five. I go to bed at midnight.
+
+Una rutina puede cambiar según el día. Si no ocurre cada día, usa una palabra
+que lo sitúe: `きょう` (*kyou*, hoy), `あした` (*ashita*, mañana) o `しゅうまつ`
+(*shuumatsu*, fin de semana). No llames “rutina” a un plan puntual solo porque
+lleva una hora.
+
+## Preguntar y responder
+
+> **なんじに おきますか。**<br>
+> *nanji ni okimasu ka?*<br>
+> ¿A qué hora te levantas?<br>
+> English: What time do you get up?
+
+> **はちじに おきます。**<br>
+> *hachiji ni okimasu.*<br>
+> Me levanto a las ocho.<br>
+> English: I get up at eight.
+
+> **まいにち なにを しますか。**<br>
+> *mainichi nani o shimasu ka?*<br>
+> ¿Qué haces cada día?<br>
+> English: What do you do every day?
+
+> **にほんごを べんきょうします。**<br>
+> *nihongo o benkyou shimasu.*<br>
+> Estudio japonés.<br>
+> English: I study Japanese.
+
+## Plantilla para tu clase
+
+Escribe primero solo cuatro líneas y léelas en voz alta:
+
+1. `まいにち ___じに おきます。`
+2. `___を たべます。`
+3. `___じから ___じまで ___ます。`
+4. `よる ___じに ねます。`
+
+La mejor primera versión es una que puedas decir sin mirar. Cuando la tengas,
+añade una actividad de la tarde o del fin de semana.

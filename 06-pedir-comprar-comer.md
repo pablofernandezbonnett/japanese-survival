@@ -1,4 +1,4 @@
-# Pedir, comprar y comer sin complicarte
+# Pedir, comprar, comer y hablar de comida
 
 La estructura más segura para señalar un objeto o plato es `これをください`
 (*kore o kudasai*): “esto, por favor”. No necesitas conocer el verbo del menú
@@ -167,6 +167,59 @@ el mejor punto de partida.
 > *okaikei onegaishimasu.*  
 > La cuenta, por favor.
 > English: The bill, please.
+
+## Hablar de comida y de cocinar
+
+Este bloque sirve para clase o una conversación tranquila: decir qué comida te
+gusta, recomendar un plato sencillo y explicar una receta en pasos muy cortos.
+No hace falta aprender cocina japonesa completa para poder participar.
+
+### Comida y utensilios que aparecen mucho
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| ごはん | gohan | arroz; comida | rice; meal |
+| パン | pan | pan | bread |
+| やさい | yasai | verduras | vegetables |
+| にく | niku | carne | meat |
+| さかな | sakana | pescado | fish |
+| たまご | tamago | huevo | egg |
+| だいどころ | daidokoro | cocina (habitación) | kitchen |
+| ほうちょう | houchou | cuchillo de cocina | kitchen knife |
+| なべ | nabe | olla | pot |
+| フライパン | furaipan | sartén | frying pan |
+
+`だいどころ` (*daidokoro*) es una sola palabra. En las notas de clase puede
+aparecer separada como *dai dokoro*, pero esa separación no se usa al escribir
+romaji en este repositorio.
+
+### Acciones de una receta mínima
+
+Aprende estas formas como bloques. El objeto va antes de `を`; no necesitas
+conjugar un verbo nuevo para cada ingrediente.
+
+| Acción | Japonés | Romaji | Español |
+|---|---|---|---|
+| lavar | やさいを あらいます | yasai o araimasu | lavo las verduras |
+| cortar | にくを きります | niku o kirimasu | corto la carne |
+| pelar | たまねぎを むきます | tamanegi o mukimasu | pelo una cebolla |
+| cocinar / hacer | カレーを つくります | karee o tsukurimasu | hago curry |
+| hornear / asar | さかなを やきます | sakana o yakimasu | cocino pescado a la plancha / al horno |
+
+> **わたしの おすすめは カレーライスです。**<br>
+> *watashi no osusume wa karee raisu desu.*<br>
+> Mi recomendación es el curry con arroz.<br>
+> English: My recommendation is curry rice.
+
+> **やさいを あらいます。それから、にくを きります。**<br>
+> *yasai o araimasu. sorekara, niku o kirimasu.*<br>
+> Lavo las verduras. Después corto la carne.<br>
+> English: I wash the vegetables. Then I cut the meat.
+
+`おすすめは なんですか` normalmente pregunta por la recomendación de la otra
+persona o del local. `わたしの おすすめは…` deja claro que das tu opinión. Para
+decir si algo está caliente, frío o picante, reutiliza los adjetivos de
+[Posición, direcciones y adjetivos](./11-posicion-direcciones-y-adjetivos.md#adjetivos-que-más-desbloquean-situaciones).
 
 ## Alergias y límites
 

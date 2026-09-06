@@ -104,7 +104,8 @@ cerca). La pareja contraria es `とおいです` (*tooi desu*, está lejos).
 `あるいて いけますか` (*aruite ikemasu ka*, ¿se puede ir andando?) es un
 bloque útil: úsalo tal cual, aunque todavía no estudies la forma que expresa
 “poder”. Enseñar un mapa mientras dices `ここに いきたいです` (*koko ni ikitai
-desu*, quiero ir aquí) reduce mucho la necesidad de explicar.
+desu*, quiero ir aquí) reduce mucho la necesidad de explicar. La forma
+`-たいです` se trabaja con más detalle en [Quiero ir y quiero hacer](./17-quiero-ir-y-hacer.md).
 
 ## Adjetivos que más desbloquean situaciones
 

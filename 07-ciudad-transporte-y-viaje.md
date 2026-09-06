@@ -92,6 +92,55 @@ lejos). Para posiciones, cruces y frases completas de indicación, sigue con
 > Es la vía 3.
 > English: It is platform 3.
 
+## Contar un viaje que ya hiciste
+
+Para relatar un viaje, separa tres datos: **a dónde**, **en qué medio** y
+**con quién**. El destino lleva normalmente `に` o `へ`; el medio de transporte
+lleva `で`.
+
+> **どこに いきましたか。**<br>
+> *doko ni ikimashita ka?*<br>
+> ¿Adónde fuiste?
+> English: Where did you go?
+
+> **きょうとに いきました。**<br>
+> *Kyouto ni ikimashita.*<br>
+> Fui a Kioto.
+> English: I went to Kyoto.
+
+> **でんしゃで いきました。**<br>
+> *densha de ikimashita.*<br>
+> Fui en tren.
+> English: I went by train.
+
+> **かぞくと いきました。**<br>
+> *kazoku to ikimashita.*<br>
+> Fui con mi familia.
+> English: I went with my family.
+
+| Medio | Japonés | Romaji | English |
+|---|---|---|---|
+| autobús | バス | basu | bus |
+| tren | でんしゃ | densha | train |
+| avión | ひこうき | hikouki | airplane |
+| coche | くるま | kuruma | car |
+| barco | ふね | fune | ship / boat |
+
+La idea débil es memorizar `で いきました` como si significara por sí sola
+“fui”. `で` necesita el medio: `バスで いきました` (*basu de ikimashita*, fui
+en autobús). Para el destino, `きょうとに いきました` y `きょうとへ いきました`
+funcionan; usa `に` como opción por defecto, igual que en las demás notas.
+
+> **がまごおりに いきました。**<br>
+> *Gamagoori ni ikimashita.*<br>
+> Fui a Gamagori.
+> English: I went to Gamagori.
+
+Para decir el destino no hace falta añadir `の まち` (“la ciudad de…”):
+`がまごおりの まちに いきました` suena innecesariamente rebuscado si simplemente
+quieres decir que fuiste a Gamagori. La forma pasada `いきました` se explica en
+[Verbos básicos y forma `-masu`](./10-verbos-basicos-y-masu.md).
+
 ## Taxi y hotel
 
 > **ホテルの フロントは なんがいですか。**  

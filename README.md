@@ -80,7 +80,7 @@ la pregunta. Aprender una frase aislada no prepara para una conversación.
 2. [02 Katakana](./02-katakana.md) — loanwords, food, and signs / préstamos,
    comida y carteles.
 3. [03 Numbers, time, and dates / Números, hora y fecha](./03-numeros-hora-fecha.md)
-   — prices, time, calendar, and routine / precio, hora, calendario y rutina.
+   — prices, time, and calendar / precio, hora y calendario.
 4. [04 Core questions and phrases / Preguntas y frases base](./04-preguntas-y-frases-base.md)
    — introduce yourself, ask, and answer / presentarte, preguntar y contestar.
    - [Pablo’s short introduction / Presentación corta de Pablo](./04-preguntas-y-frases-base.md#presentación-corta-de-pablo)
@@ -93,8 +93,8 @@ la pregunta. Aprender una frase aislada no prepara para una conversación.
      resulte más natural.
 5. [05 Everyday survival / Supervivencia cotidiana](./05-supervivencia-cotidiana.md)
    — class, help, and understanding / clase, ayuda y comprensión.
-6. [06 Asking, shopping, and eating / Pedir, comprar y comer](./06-pedir-comprar-comer.md)
-   — ordering and paying / pedir y pagar.
+6. [06 Asking, shopping, eating, and food / Pedir, comprar, comer y hablar de comida](./06-pedir-comprar-comer.md)
+   — ordering, paying, and simple cooking talk / pedir, pagar y hablar de cocina sencilla.
 7. [07 City, transport, and travel / Ciudad, transporte y viaje](./07-ciudad-transporte-y-viaje.md)
    — finding your way and getting around / localizarte y moverte.
 8. [08 Kanji recognition / Kanji para reconocer](./08-kanji-para-reconocer.md)
@@ -115,7 +115,19 @@ la pregunta. Aprender una frase aislada no prepara para una conversación.
     — connect short phrases about actions, destination, time, company, and
     limits / conectar frases cortas sobre acciones, destino, tiempo, compañía
     y límites.
-14. [Engineering Japanese](./engineering/README.md) *(optional / opcional)* —
+14. [My daily routine / Mi rutina diaria](./14-rutina-diaria.md) — say what
+    you do, when, and for how long / decir qué haces, cuándo y durante cuánto
+    tiempo.
+15. [Family and ages / Familia y edades](./15-familia-y-edades.md) — speak
+    about family with appropriate words / hablar de la familia con palabras
+    adecuadas.
+16. [Where I live and my neighbourhood / Dónde vivo y mi barrio](./16-donde-vivo-y-mi-barrio.md)
+    — say where you live and what is nearby / decir dónde vives y qué hay
+    cerca.
+17. [Wanting to go and do / Quiero ir y quiero hacer](./17-quiero-ir-y-hacer.md)
+    — talk about your own wishes and ask about plans / hablar de tus deseos y
+    preguntar por planes.
+18. [Engineering Japanese](./engineering/README.md) *(optional / opcional)* —
     vocabulary, meetings, and work status for basic participation / vocabulario,
     reuniones y estados de trabajo para entender y participar de forma básica.
 
@@ -135,8 +147,6 @@ Future additions should stay short, practical, and validated:
 
 Las futuras ampliaciones deben seguir siendo breves, prácticas y validadas:
 
-- family, home, and describing where you live / familia, casa y describir
-  dónde vives;
 - food, allergies, and dietary restrictions / comida, alergias y restricciones
   alimentarias;
 - doctor, pharmacy, and non-critical emergencies / médico, farmacia y

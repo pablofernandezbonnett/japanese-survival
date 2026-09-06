@@ -72,6 +72,27 @@ como bloque: no necesitas estudiar todavía su gramática. `つま` (*tsuma*, mi
 mujer / esposa) es una forma habitual para hablar de tu propia esposa; para
 hablar de la esposa de otra persona se usa otra palabra.
 
+### Ensayo de clase: cinco bloques, no un discurso largo
+
+Para una **自己紹介（じこしょうかい）** (*jikoshoukai*, presentación personal),
+prepara cinco datos que puedas cambiar: nombre, origen, dónde vives, una
+afición y un dato familiar opcional. El objetivo no es recitar una biografía,
+sino poder continuar cuando te hagan una pregunta.
+
+> **はじめまして。Xです。Y しゅっしんです。**<br>
+> *hajimemashite. X desu. Y shusshin desu.*<br>
+> Mucho gusto. Soy X. Soy de Y.<br>
+> English: Nice to meet you. I am X. I am from Y.
+
+> **Zに すんでいます。Aが すきです。**<br>
+> *Z ni sunde imasu. A ga suki desu.*<br>
+> Vivo en Z. Me gusta A.<br>
+> English: I live in Z. I like A.
+
+Empieza con dos bloques si estás nervioso. Añade familia solo si quieres
+hablar de ella: no es un requisito de una presentación correcta. Para ampliar
+la respuesta sobre tu familia, consulta [Familia y edades](./15-familia-y-edades.md).
+
 ### Preguntas que probablemente escucharás
 
 | Pregunta | Romaji | Español | English | Respuesta de Pablo |
