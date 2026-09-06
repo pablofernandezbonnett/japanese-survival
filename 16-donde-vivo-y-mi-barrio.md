@@ -6,12 +6,12 @@ solo uno o dos sitios cercanos; un mapa y un gesto hacen el resto.
 
 ## Dónde vives
 
-> **どこに すんでいますか。**<br>
+> **どこ に すんでいます か。**<br>
 > *doko ni sunde imasu ka?*<br>
 > ¿Dónde vives?<br>
 > English: Where do you live?
 
-> **がまごおりに すんでいます。**<br>
+> **がまごおり に すんでいます。**<br>
 > *Gamagoori ni sunde imasu.*<br>
 > Vivo en Gamagori.<br>
 > English: I live in Gamagori.
@@ -44,19 +44,19 @@ te evita decir que una estación “vive” en tu barrio.
 | tienda de conveniencia | コンビニ | konbini |
 | cafetería | カフェ | kafe |
 
-> **うちの ちかくに コンビニが あります。**<br>
+> **うち の ちかく に コンビニ が あります。**<br>
 > *uchi no chikaku ni konbini ga arimasu.*<br>
 > Hay un *konbini* cerca de mi casa.<br>
 > English: There is a convenience store near my home.
 
-> **こうえんは えきの ちかくです。**<br>
+> **こうえん は えき の ちかく です。**<br>
 > *kouen wa eki no chikaku desu.*<br>
 > El parque está cerca de la estación.<br>
 > English: The park is near the station.
 
 ## Distancia que puedes decir sin precisión falsa
 
-> **うちから えきまで あるいて ごふんです。**<br>
+> **うち から えき まで あるいて ごふん です。**<br>
 > *uchi kara eki made aruite gofun desu.*<br>
 > De mi casa a la estación hay cinco minutos andando.<br>
 > English: It is a five-minute walk from my home to the station.

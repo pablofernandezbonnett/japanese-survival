@@ -5,22 +5,22 @@ destino, pregunta dónde está y confirma andén, salida u hora.
 
 ## Encontrar un lugar
 
-> **えきは どこですか。**  
+> **えき は どこ です か。**<br>
 > *eki wa doko desu ka?*  
 > ¿Dónde está la estación?
 > English: Where is the station?
 
-> **この みちを まっすぐ いってください。**  
+> **この みち を まっすぐ いって ください。**<br>
 > *kono michi o massugu itte kudasai.*  
 > Siga todo recto por este camino, por favor.
 > English: Please go straight along this road.
 
-> **ここから とおいですか。**  
+> **ここ から とおい です か。**<br>
 > *koko kara tooi desu ka?*  
 > ¿Está lejos de aquí?
 > English: Is it far from here?
 
-> **いいえ、ちかいです。**  
+> **いいえ、ちかい です。**<br>
 > *iie, chikai desu.*  
 > No, está cerca.
 > English: No, it is close.
@@ -32,32 +32,32 @@ lejos). Para posiciones, cruces y frases completas de indicación, sigue con
 
 ## Tren, autobús y salida
 
-> **この でんしゃは とうきょう えきに いきますか。**<br>
+> **この でんしゃ は とうきょう えき に いきます か。**<br>
 > *kono densha wa toukyou eki ni ikimasu ka?*<br>
 > ¿Va a la estación de Tokio?
 > English: Does this train go to Tokyo Station?
 
-> **はい、いきます。**  
+> **はい、いきます。**<br>
 > *hai, ikimasu.*  
 > Sí, va.
 > English: Yes, it does.
 
-> **なんばん せんですか。**  
+> **なんばん せん です か。**<br>
 > *nanban sen desu ka?*  
 > ¿Qué andén / vía es?
 > English: Which platform is it?
 
-> **さんばん せんです。**  
+> **さんばん せん です。**<br>
 > *sanban sen desu.*  
 > Es la vía 3.
 > English: It is platform 3.
 
-> **しゅっぱつは なんじですか。**  
+> **しゅっぱつ は なんじ です か。**<br>
 > *shuppatsu wa nanji desu ka?*  
 > ¿A qué hora sale?
 > English: What time does it depart?
 
-> **はちじ じゅっぷんです。**  
+> **はちじ じゅっぷん です。**<br>
 > *hachiji juppun desu.*  
 > Sale a las 8:10.
 > English: It departs at 8:10.
@@ -72,22 +72,22 @@ lejos). Para posiciones, cruces y frases completas de indicación, sigue con
 | 乗り換え（のりかえ） | norikae | transbordo / cambio de línea | transfer |
 | ホーム | hoomu | andén | platform |
 
-> **かいさつは どこですか。**<br>
+> **かいさつ は どこ です か。**<br>
 > *kaisatsu wa doko desu ka?*<br>
 > ¿Dónde están los tornos de la estación?
 > English: Where are the ticket gates?
 
-> **あそこです。**<br>
+> **あそこ です。**<br>
 > *asoko desu.*<br>
 > Están allí.
 > English: They are over there.
 
-> **のりかえは なんばんせんですか。**<br>
+> **のりかえ は なんばんせん です か。**<br>
 > *norikae wa nanbansen desu ka?*<br>
 > ¿En qué vía tengo que hacer el transbordo?
 > English: Which platform is the transfer on?
 
-> **さんばんせんです。**<br>
+> **さんばんせん です。**<br>
 > *sanbansen desu.*<br>
 > Es la vía 3.
 > English: It is platform 3.
@@ -98,22 +98,22 @@ Para relatar un viaje, separa tres datos: **a dónde**, **en qué medio** y
 **con quién**. El destino lleva normalmente `に` o `へ`; el medio de transporte
 lleva `で`.
 
-> **どこに いきましたか。**<br>
+> **どこ に いきました か。**<br>
 > *doko ni ikimashita ka?*<br>
 > ¿Adónde fuiste?
 > English: Where did you go?
 
-> **きょうとに いきました。**<br>
+> **きょうと に いきました。**<br>
 > *Kyouto ni ikimashita.*<br>
 > Fui a Kioto.
 > English: I went to Kyoto.
 
-> **でんしゃで いきました。**<br>
+> **でんしゃ で いきました。**<br>
 > *densha de ikimashita.*<br>
 > Fui en tren.
 > English: I went by train.
 
-> **かぞくと いきました。**<br>
+> **かぞく と いきました。**<br>
 > *kazoku to ikimashita.*<br>
 > Fui con mi familia.
 > English: I went with my family.
@@ -131,7 +131,7 @@ La idea débil es memorizar `で いきました` como si significara por sí so
 en autobús). Para el destino, `きょうとに いきました` y `きょうとへ いきました`
 funcionan; usa `に` como opción por defecto, igual que en las demás notas.
 
-> **がまごおりに いきました。**<br>
+> **がまごおり に いきました。**<br>
 > *Gamagoori ni ikimashita.*<br>
 > Fui a Gamagori.
 > English: I went to Gamagori.
@@ -143,12 +143,12 @@ quieres decir que fuiste a Gamagori. La forma pasada `いきました` se explic
 
 ## Taxi y hotel
 
-> **ホテルの フロントは なんがいですか。**  
+> **ホテル の フロント は なんがい です か。**<br>
 > *hoteru no furonto wa nangai desu ka?*  
 > ¿En qué piso está la recepción del hotel?
 > English: Which floor is the hotel reception on?
 
-> **にかいです。**  
+> **にかい です。**<br>
 > *nikai desu.*  
 > Está en la planta 2.
 > English: It is on the second floor.
@@ -156,24 +156,24 @@ quieres decir que fuiste a Gamagori. La forma pasada `いきました` se explic
 La tabla completa de pisos y sus pronunciaciones especiales está en
 [Números, hora y fecha](./03-numeros-hora-fecha.md#pisos--kai--gai).
 
-> **ここまで おねがいします。**  
+> **ここ まで おねがいします。**<br>
 > *koko made onegaishimasu.*  
 > Hasta aquí, por favor.
 > English: Here, please.
 
 Muestra el mapa al decirlo. `まで` (*made*) significa “hasta”.
 
-> **よやくが あります。**  
+> **よやく が あります。**<br>
 > *yoyaku ga arimasu.*  
 > Tengo una reserva.
 > English: I have a reservation.
 
-> **おなまえは。**  
+> **おなまえ は。**<br>
 > *onamae wa?*  
 > ¿Su nombre?
 > English: Your name?
 
-> **パブロです。**  
+> **パブロ です。**<br>
 > *Paburo desu.*  
 > Pablo.
 > English: Pablo.

@@ -4,7 +4,7 @@
 viajar, comer, leer o jugar. Es muy útil al hablar de planes, pero no significa
 que el plan ya esté confirmado.
 
-> **きょうとに いきたいです。**<br>
+> **きょうと に いきたい です。**<br>
 > *Kyouto ni ikitai desu.*<br>
 > Quiero ir a Kioto.<br>
 > English: I want to go to Kyoto.
@@ -32,42 +32,42 @@ de una forma verbal se escribe unido: `ikitai`, `tabetai`, `shitai`.
 
 ## Las preguntas que desbloquean una conversación
 
-> **どこに いきたいですか。**<br>
+> **どこ に いきたい です か。**<br>
 > *doko ni ikitai desu ka?*<br>
 > ¿Adónde quieres ir?<br>
 > English: Where do you want to go?
 
-> **きょうとに いきたいです。**<br>
+> **きょうと に いきたい です。**<br>
 > *Kyouto ni ikitai desu.*<br>
 > Quiero ir a Kioto.<br>
 > English: I want to go to Kyoto.
 
-> **だれと いきたいですか。**<br>
+> **だれ と いきたい です か。**<br>
 > *dare to ikitai desu ka?*<br>
 > ¿Con quién quieres ir?<br>
 > English: Who do you want to go with?
 
-> **かぞくと いきたいです。**<br>
+> **かぞく と いきたい です。**<br>
 > *kazoku to ikitai desu.*<br>
 > Quiero ir con mi familia.<br>
 > English: I want to go with my family.
 
-> **なにを たべたいですか。**<br>
+> **なに を たべたい です か。**<br>
 > *nani o tabetai desu ka?*<br>
 > ¿Qué quieres comer?<br>
 > English: What do you want to eat?
 
-> **にほんの りょうりを たべたいです。**<br>
+> **にほん の りょうり を たべたい です。**<br>
 > *nihon no ryouri o tabetai desu.*<br>
 > Quiero comer comida japonesa.<br>
 > English: I want to eat Japanese food.
 
-> **なにを したいですか。**<br>
+> **なに を したい です か。**<br>
 > *nani o shitai desu ka?*<br>
 > ¿Qué quieres hacer?<br>
 > English: What do you want to do?
 
-> **やまに のぼりたいです。**<br>
+> **やま に のぼりたい です。**<br>
 > *yama ni noboritai desu.*<br>
 > Quiero subir a la montaña / hacer montañismo.<br>
 > English: I want to climb a mountain.

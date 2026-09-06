@@ -1,0 +1,73 @@
+# Acciones en curso y japonés hablado
+
+Las formas amables te permiten resolver una situación; el japonés hablado te
+ayuda a reconocer lo que ocurre a tu alrededor. Esta nota añade unos pocos
+patrones frecuentes sin convertir el curso en una lista de jerga.
+
+## Algo que está ocurriendo: `Vている`
+
+Para describir una acción en curso, une la forma `-て` con `いる` (*iru*).
+`ねて いる` (*nete iru*) significa “estar durmiendo”. En conversación, `ている`
+se contrae con frecuencia a `てる`.
+
+| Uso | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| está durmiendo | ねて いる | nete iru | está durmiendo | is sleeping |
+| está durmiendo, conversación | ねてる | neteru | está durmiendo | is sleeping (casual) |
+| está durmiendo, amable | ねて います | nete imasu | está durmiendo | is sleeping (polite) |
+| estaba durmiendo | ねて いた | nete ita | estaba durmiendo | was sleeping |
+| estaba durmiendo, conversación | ねてた | neteta | estaba durmiendo | was sleeping (casual) |
+| estaba durmiendo, amable | ねて いました | nete imashita | estaba durmiendo | was sleeping (polite) |
+
+> **ふたり と も ねてる。**<br>
+> *futari tomo neteru.*<br>
+> Los dos están durmiendo.<br>
+> English: Both people are sleeping.
+
+`ふたり` (*futari*) es “dos personas”; `ふたり とも` (*futari tomo*) añade la
+idea de “los dos / ambos”. Consulta también [Números, hora y fecha](./03-numeros-hora-fecha.md#personas-nin).
+
+Regla útil: empieza usando `Vています` con desconocidos y reconoce `Vてる` al
+escuchar. No conviertas automáticamente todos los verbos con `-ている` en
+“estar + gerundio”: con `すんでいます` (*sunde imasu*), por ejemplo, se expresa
+“vivir / residir”. Aprende primero el significado del bloque completo.
+
+## Sonidos cercanos que conviene separar
+
+Una vocal repetida y una `っ` pequeña cambian el ritmo. La primera mantiene dos
+golpes de voz; la segunda añade una pausa mínima antes de la consonante.
+
+| Japonés | Romaji | Qué significa |
+|---|---|---|
+| きいて（聞いて） | kiite | escucha / pregunta; de `きく` |
+| きて（来て） | kite | ven; de `くる` |
+| きって（切って） | kitte | corta; de `きる` |
+| きて（着て） | kite | póntelo / vístete; de `きる` |
+| きって（切手） | kitte | sello postal |
+
+`きいて` se percibe como *ki-i-te*; `きって`, como *kit-te*. `来て` y `着て`
+suenan igual: el contexto aclara si alguien debe venir o ponerse una prenda.
+`切って` aparece, por ejemplo, al cocinar; consulta [Pedir, comprar, comer y
+hablar de comida](./06-pedir-comprar-comer.md#acciones-de-una-receta-mínima).
+
+## Tres bloques cotidianos
+
+Apréndelos como expresiones completas. Son útiles para reconocer conversación
+informal; la forma amable sigue siendo la opción segura en una tienda, con
+profesorado o en un primer contacto laboral.
+
+| Japonés | Romaji | Uso práctico |
+|---|---|---|
+| つかれた | tsukareta | estoy cansado / qué cansado; reacción cotidiana al acabar algo |
+| すごく つかれた | sugoku tsukareta | estoy muy cansado |
+| めっちゃ つかれた | meccha tsukareta | estoy supercansado; muy coloquial |
+| とりあえず | toriaezu | por ahora / para empezar, sin decidir aún todo lo demás |
+
+> **とりあえず、ここ で まちます。**<br>
+> *toriaezu, koko de machimasu.*<br>
+> Por ahora, esperaré aquí.<br>
+> English: For now, I will wait here.
+
+`つかれた` tiene forma de pasado, pero en una conversación cotidiana suele ser
+la manera natural de decir que ahora te sientes cansado. `めっちゃ` intensifica
+mucho y suena casual; usa `すごく` si no sabes qué registro encaja.

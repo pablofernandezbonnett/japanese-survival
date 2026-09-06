@@ -66,22 +66,22 @@ sinónimo automático de cualquier bug pequeño.
 
 ## Pregunta y respuesta
 
-> **この タスクの たんとうしゃは だれですか。**<br>
+> **この タスク の たんとうしゃ は だれ です か。**<br>
 > *kono tasuku no tantousha wa dare desu ka?*<br>
 > ¿Quién es la persona responsable de esta tarea?
 > English: Who is responsible for this task?
 
-> **わたしです。**<br>
+> **わたし です。**<br>
 > *watashi desu.*<br>
 > Soy yo.
 > English: I am.
 
-> **ぎだいは なんですか。**<br>
+> **ぎだい は なん です か。**<br>
 > *gidai wa nan desu ka?*<br>
 > ¿Cuál es el tema / agenda?
 > English: What is the agenda item / topic?
 
-> **リリースについてです。**<br>
+> **リリースについて です。**<br>
 > *ririisu ni tsuite desu.*<br>
 > Es sobre el release.
 > English: It is about the release.

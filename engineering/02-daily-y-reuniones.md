@@ -6,7 +6,7 @@ Estas frases son cortas y prudentes.
 
 ## Progreso y prioridad
 
-> **しんちょくは どうですか。**<br>
+> **しんちょく は どう です か。**<br>
 > *shinchoku wa dou desu ka?*<br>
 > ¿Cómo va el progreso?
 > English: How is the progress?
@@ -16,29 +16,29 @@ Estas frases son cortas y prudentes.
 > Ahora estoy investigando.
 > English: I am investigating it now.
 
-> **ゆうせんどは たかいですか。**<br>
+> **ゆうせんど は たかい です か。**<br>
 > *yuusendo wa takai desu ka?*<br>
 > ¿La prioridad es alta?
 > English: Is the priority high?
 
-> **はい、たかいです。**<br>
+> **はい、たかい です。**<br>
 > *hai, takai desu.*<br>
 > Sí, es alta.
 > English: Yes, it is high.
 
 ## Confirmar antes de prometer
 
-> **いつまでに できますか。**<br>
+> **いつ まで に できます か。**<br>
 > *itsu made ni dekimasu ka?*<br>
 > ¿Para cuándo puedes hacerlo?
 > English: By when can you do it?
 
-> **あしたまでに かくにんします。**<br>
+> **あした まで に かくにんします。**<br>
 > *ashita made ni kakunin shimasu.*<br>
 > Lo confirmaré antes de mañana.
 > English: I will check it by tomorrow.
 
-> **この しようを かくにん できますか。**<br>
+> **この しよう を かくにん できます か。**<br>
 > *kono shiyou o kakunin dekimasu ka?*<br>
 > ¿Puedes comprobar esta especificación?
 > English: Can you check this specification?
@@ -54,7 +54,7 @@ verificado.
 
 ## Pedir claridad y compartir el estado
 
-> **しつもんは ありますか。**<br>
+> **しつもん は あります か。**<br>
 > *shitsumon wa arimasu ka?*<br>
 > ¿Hay alguna pregunta?
 > English: Are there any questions?
@@ -64,17 +64,17 @@ verificado.
 > Sí. Repítelo, por favor.
 > English: Yes. Please say it one more time.
 
-> **もう すこし せつめいを おねがいします。**<br>
+> **もう すこし せつめい を おねがいします。**<br>
 > *mou sukoshi setsumei o onegaishimasu.*<br>
 > Explíquelo un poco más, por favor.
 > English: Please explain a little more.
 
-> **きょうゆう できますか。**<br>
+> **きょうゆう できます か。**<br>
 > *kyouyuu dekimasu ka?*<br>
 > ¿Puedes compartirlo con el equipo?
 > English: Can you share it with the team?
 
-> **はい、かくにんしてから きょうゆうします。**<br>
+> **はい、かくにんして から きょうゆうします。**<br>
 > *hai, kakunin shite kara kyouyuu shimasu.*<br>
 > Sí, lo compartiré después de comprobarlo.
 > English: Yes, I will share it after checking it.

@@ -40,12 +40,12 @@ menú ya da mucho valor. Cada uno aparece con su lectura en kana y romaji.
 
 ## Pregunta y respuesta de señalización
 
-> **でぐちは どこですか。**  
+> **でぐち は どこ です か。**<br>
 > *deguchi wa doko desu ka?*  
 > ¿Dónde está la salida?
 > English: Where is the exit?
 
-> **あそこです。**  
+> **あそこ です。**<br>
 > *asoko desu.*  
 > Está allí.
 > English: It is over there.

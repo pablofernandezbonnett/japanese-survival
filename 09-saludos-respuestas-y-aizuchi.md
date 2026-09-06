@@ -56,12 +56,12 @@ aunque suenen parecidas.
 
 ## Trabajo: reconocer el esfuerzo
 
-> **おつかれさまです。**<br>
+> **おつかれさま です。**<br>
 > *otsukaresama desu.*<br>
 > Gracias por el trabajo / buen trabajo.
 > English: Thank you for your work / good work.
 
-> **おつかれさまです。**<br>
+> **おつかれさま です。**<br>
 > *otsukaresama desu.*<br>
 > Igualmente, gracias por el trabajo.
 > English: Likewise, thank you for your work.
@@ -71,12 +71,12 @@ cruzarse o cerrar una conversación. Al terminar un turno o una tarea también
 oirás `おつかれさまでした` (*otsukaresama deshita*, “gracias por el trabajo
 realizado”). La respuesta segura suele ser repetir la misma fórmula.
 
-> **おさきに しつれいします。**<br>
+> **おさき に しつれいします。**<br>
 > *osaki ni shitsurei shimasu.*<br>
 > Me voy antes; disculpad la salida.
 > English: I’m leaving before you; excuse me for leaving first.
 
-> **おつかれさまです。**<br>
+> **おつかれさま です。**<br>
 > *otsukaresama desu.*<br>
 > Gracias por el trabajo; hasta luego.
 > English: Thank you for your work; see you later.
@@ -130,69 +130,69 @@ perdón) cuando corresponda.
 
 ## Mini conversaciones para responder, no solo reconocer
 
-> **でんしゃが きました。**<br>
+> **でんしゃ が きました。**<br>
 > *densha ga kimashita.*<br>
 > Ha llegado el tren.
 > English: The train has arrived.
 
-> **あ、よかったです。**<br>
+> **あ、よかった です。**<br>
 > *a, yokatta desu.*<br>
 > Ah, qué bien / menos mal.
 > English: Oh, that’s great / what a relief.
 
-> **テストに ごうかくしました。**<br>
+> **テスト に ごうかくしました。**<br>
 > *tesuto ni goukaku shimashita.*<br>
 > He aprobado el examen.
 > English: I passed the exam.
 
-> **おめでとうございます。すごいですね。**<br>
+> **おめでとうございます。すごい ですね。**<br>
 > *omedetou gozaimasu. sugoi desu ne.*<br>
 > Felicidades. Qué bien / impresionante.
 > English: Congratulations. That’s amazing.
 
-> **きょうは しごとが たくさん あります。**<br>
+> **きょう は しごと が たくさん あります。**<br>
 > *kyou wa shigoto ga takusan arimasu.*<br>
 > Hoy tengo mucho trabajo.
 > English: I have a lot of work today.
 
-> **たいへんですね。**<br>
+> **たいへん ですね。**<br>
 > *taihen desu ne.*<br>
 > Vaya, qué duro.
 > English: That sounds tough.
 
-> **あしたの よていは なくなりました。**<br>
+> **あした の よてい は なくなりました。**<br>
 > *ashita no yotei wa nakunarimashita.*<br>
 > El plan de mañana se ha cancelado.
 > English: Tomorrow’s plan has been cancelled.
 
-> **ざんねんですね。**<br>
+> **ざんねん ですね。**<br>
 > *zannen desu ne.*<br>
 > Qué pena.
 > English: That’s a shame.
 
-> **らいしゅうは やすみです。**<br>
+> **らいしゅう は やすみ です。**<br>
 > *raishuu wa yasumi desu.*<br>
 > La semana que viene es festivo / tengo vacaciones.
 > English: Next week is a holiday / I’m off next week.
 
-> **ほんとうですか。よかったですね。**<br>
+> **ほんとう です か。よかった ですね。**<br>
 > *hontou desu ka. yokatta desu ne.*<br>
 > ¿De verdad? Qué bien, me alegro.
 > English: Really? That’s great; I’m happy for you.
 
 ## Pregunta y respuesta con contexto
 
-> **あしたは かいぎです。**<br>
+> **あした は かいぎ です。**<br>
 > *ashita wa kaigi desu.*<br>
 > Mañana hay reunión.
 > English: There is a meeting tomorrow.
 
-> **そうなんですね。**<br>
+> **そうなん ですね。**<br>
 > *sou nan desu ne.*<br>
 > Ah, entiendo.
 > English: Oh, I see.
 
-> **この しようを かくにんして ください。**<br>
+> **この しよう を かくにんして ください。**<br>
 > *kono shiyou o kakunin shite kudasai.*<br>
 > Por favor, comprueba esta especificación.
 > English: Please check this specification.

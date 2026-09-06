@@ -6,7 +6,7 @@ frases reales; no intentes describir cada minuto del día.
 
 ## El patrón que más usarás
 
-> **まいにち しちじに おきます。**<br>
+> **まいにち しちじ に おきます。**<br>
 > *mainichi shichiji ni okimasu.*<br>
 > Cada día me levanto a las siete.<br>
 > English: I get up at seven every day.
@@ -15,7 +15,7 @@ frases reales; no intentes describir cada minuto del día.
 da la idea de hábito. Para una franja, usa `から` (*kara*, desde) y `まで`
 (*made*, hasta).
 
-> **くじから ごじまで はたらきます。**<br>
+> **くじ から ごじ まで はたらきます。**<br>
 > *kuji kara goji made hatarakimasu.*<br>
 > Trabajo de nueve a cinco.<br>
 > English: I work from nine to five.
@@ -42,12 +42,12 @@ Las cuatro formas de cada verbo están en [Verbos básicos y forma
 
 ## Una rutina corta que sí puedes decir
 
-> **まいにち はちじに おきます。あさごはんを たべます。**<br>
+> **まいにち はちじ に おきます。あさごはん を たべます。**<br>
 > *mainichi hachiji ni okimasu. asagohan o tabemasu.*<br>
 > Cada día me levanto a las ocho. Desayuno.<br>
 > English: I get up at eight every day. I eat breakfast.
 
-> **くじから ごじまで はたらきます。よる じゅうにじに ねます。**<br>
+> **くじ から ごじ まで はたらきます。よる じゅうにじ に ねます。**<br>
 > *kuji kara goji made hatarakimasu. yoru juuniji ni nemasu.*<br>
 > Trabajo de nueve a cinco. Por la noche me acuesto a las doce.<br>
 > English: I work from nine to five. I go to bed at midnight.
@@ -59,22 +59,22 @@ lleva una hora.
 
 ## Preguntar y responder
 
-> **なんじに おきますか。**<br>
+> **なんじ に おきます か。**<br>
 > *nanji ni okimasu ka?*<br>
 > ¿A qué hora te levantas?<br>
 > English: What time do you get up?
 
-> **はちじに おきます。**<br>
+> **はちじ に おきます。**<br>
 > *hachiji ni okimasu.*<br>
 > Me levanto a las ocho.<br>
 > English: I get up at eight.
 
-> **まいにち なにを しますか。**<br>
+> **まいにち なに を します か。**<br>
 > *mainichi nani o shimasu ka?*<br>
 > ¿Qué haces cada día?<br>
 > English: What do you do every day?
 
-> **にほんごを べんきょうします。**<br>
+> **にほんご を べんきょうします。**<br>
 > *nihongo o benkyou shimasu.*<br>
 > Estudio japonés.<br>
 > English: I study Japanese.

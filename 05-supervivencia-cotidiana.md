@@ -16,73 +16,74 @@ amables, pero no excesivamente formales; sirven bien como primer registro.
 
 ## Clase: pregunta y respuesta
 
-> **わかりますか。**  
+> **わかります か。**<br>
 > *wakarimasu ka?*  
 > ¿Entiendes?
 > English: Do you understand?
 
-> **はい、わかります。**  
+> **はい、わかります。**<br>
 > *hai, wakarimasu.*  
 > Sí, entiendo.
 > English: Yes, I understand.
 
-> **いいえ、わかりません。**  
+> **いいえ、わかりません。**<br>
 > *iie, wakarimasen.*  
 > No, no entiendo.
 > English: No, I do not understand.
 
-> **しつもんは ありますか。**  
+> **しつもん は あります か。**<br>
 > *shitsumon wa arimasu ka?*  
 > ¿Tienes alguna pregunta?
 > English: Do you have any questions?
 
-> **はい、あります。**  
+> **はい、あります。**<br>
 > *hai, arimasu.*  
 > Sí, tengo una.
 > English: Yes, I do.
 
-> **いいえ、ありません。**  
+> **いいえ、ありません。**<br>
 > *iie, arimasen.*  
 > No, no tengo.
 > English: No, I do not.
 
 ## Pedir que adapten la conversación
 
-> **ゆっくり おねがいします。**  
+> **ゆっくり おねがいします。**<br>
 > *yukkuri onegaishimasu.*  
 > Despacio, por favor.
 > English: Slowly, please.
 
-> **もう いちど おねがいします。**  
+> **もう いちど おねがいします。**<br>
 > *mou ichido onegaishimasu.*  
 > Repítalo, por favor.
 > English: One more time, please.
 
-> **にほんごは まだ じょうずじゃ ありません。**  
+> **にほんご は まだ じょうず じゃ ありません。**<br>
 > *nihongo wa mada jouzu ja arimasen.*  
 > Aún no hablo japonés bien.
 > English: I am not good at Japanese yet.
 
 ## Pedir una acción sencilla
 
-`Vてください` (*V-te kudasai*) significa “por favor, haz V”. No memorices una
-conjugación entera todavía: aprende estas frases como bloques útiles.
+`Vてください` (*V-te kudasai*) significa “por favor, haz V”. Aprende estas frases
+como bloques útiles; la forma `-て` y sus cambios más frecuentes están en
+[Verbos básicos y forma `-masu`](./10-verbos-basicos-y-masu.md#formas-sencillas-que-vas-a-oír).
 
 | Japonés | Romaji | Español | English |
 |---|---|---|---|
-| かいてください | kaite kudasai | escríbelo, por favor | please write it |
-| みせてください | misete kudasai | muéstramelo, por favor | please show me |
-| もう いちど いってください | mou ichido itte kudasai | dilo otra vez, por favor | please say it again |
-| ゆっくり はなしてください | yukkuri hanashite kudasai | habla despacio, por favor | please speak slowly |
-| みてください | mite kudasai | mira, por favor | please look |
-| きいてください | kiite kudasai | escucha, por favor | please listen |
+| かいて ください | kaite kudasai | escríbelo, por favor | please write it |
+| みせて ください | misete kudasai | muéstramelo, por favor | please show me |
+| もう いちど いって ください | mou ichido itte kudasai | dilo otra vez, por favor | please say it again |
+| ゆっくり はなして ください | yukkuri hanashite kudasai | habla despacio, por favor | please speak slowly |
+| みて ください | mite kudasai | mira, por favor | please look |
+| きいて ください | kiite kudasai | escucha, por favor | please listen |
 
-No confundas `みてください` (*mite kudasai*, “mira”) con `みせてください`
+No confundas `みて ください` (*mite kudasai*, “mira”) con `みせて ください`
 (*misete kudasai*, “muéstrame”). Si quieres saber si alguien puede hablar un
-idioma, pregunta `えいごを はなせますか` (*eigo o hanasemasu ka*, “¿puedes hablar
+idioma, pregunta `えいご を はなせます か` (*eigo o hanasemasu ka*, “¿puedes hablar
 inglés?”), no `はなせました` (*hanasemashita*), que tiene otro tiempo.
 
-> **ローマじで かいてください。**<br>
+> **ローマじ で かいて ください。**<br>
 > *roomaji de kaite kudasai.*<br>
 > Escríbelo en romaji, por favor.
 > English: Please write it in romaji.
@@ -94,27 +95,27 @@ inglés?”), no `はなせました` (*hanasemashita*), que tiene otro tiempo.
 
 ## Necesidades simples
 
-> **トイレは どこですか。**  
+> **トイレ は どこ です か。**<br>
 > *toire wa doko desu ka?*  
 > ¿Dónde está el baño?
 > English: Where is the restroom?
 
-> **あそこです。**  
+> **あそこ です。**<br>
 > *asoko desu.*  
 > Está allí.
 > English: It is over there.
 
-> **たすけて ください。**  
+> **たすけて ください。**<br>
 > *tasukete kudasai.*  
 > Por favor, ayúdeme.
 > English: Please help me.
 
-> **だいじょうぶですか。**  
+> **だいじょうぶ です か。**<br>
 > *daijoubu desu ka?*  
 > ¿Estás bien? / ¿Todo bien?
 > English: Are you okay?
 
-> **はい、だいじょうぶです。**  
+> **はい、だいじょうぶ です。**<br>
 > *hai, daijoubu desu.*  
 > Sí, estoy bien / está bien.
 > English: Yes, I am okay / it is okay.

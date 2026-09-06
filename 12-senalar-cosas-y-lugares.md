@@ -13,22 +13,22 @@ restaurantes y al pedir ayuda.
 | あれ | are | aquello | that over there | lejos de ambos |
 | どれ | dore | cuál | which one | pregunta entre varias cosas |
 
-> **これは なんですか。**<br>
+> **これ は なん です か。**<br>
 > *kore wa nan desu ka?*<br>
 > ¿Qué es esto?
 > English: What is this?
 
-> **みずです。**<br>
+> **みず です。**<br>
 > *mizu desu.*<br>
 > Es agua.
 > English: It is water.
 
-> **どれですか。**<br>
+> **どれ です か。**<br>
 > *dore desu ka?*<br>
 > ¿Cuál es?
 > English: Which one is it?
 
-> **それです。**<br>
+> **それ です。**<br>
 > *sore desu.*<br>
 > Es ese.
 > English: It is that one.
@@ -49,12 +49,12 @@ Para pedir señalando, usa el bloque que ya aparece en
 | あれ | あの | are / ano | aquello / aquel, aquella | that over there / that + noun |
 | どれ | どの | dore / dono | cuál / cuál + nombre | which one / which + noun |
 
-> **どの メニューが いいですか。**<br>
+> **どの メニュー が いい です か。**<br>
 > *dono menyuu ga ii desu ka?*<br>
 > ¿Qué menú prefieres / cuál te parece bien?
 > English: Which menu would you prefer / which one is good?
 
-> **この メニューが いいです。**<br>
+> **この メニュー が いい です。**<br>
 > *kono menyuu ga ii desu.*<br>
 > Prefiero este menú / este menú está bien.
 > English: I prefer this menu / this menu is good.
@@ -71,22 +71,22 @@ lugar del nombre. Di `この メニュー` (*kono menyuu*, este menú).
 | あそこ | asoko | allí / allá | over there |
 | どこ | doko | dónde | where |
 
-> **トイレは どこですか。**<br>
+> **トイレ は どこ です か。**<br>
 > *toire wa doko desu ka?*<br>
 > ¿Dónde está el baño?
 > English: Where is the restroom?
 
-> **あそこです。**<br>
+> **あそこ です。**<br>
 > *asoko desu.*<br>
 > Está allí.
 > English: It is over there.
 
-> **ここで いいですか。**<br>
+> **ここ で いい です か。**<br>
 > *koko de ii desu ka?*<br>
 > ¿Aquí está bien?
 > English: Is it okay here?
 
-> **はい、いいです。**<br>
+> **はい、いい です。**<br>
 > *hai, ii desu.*<br>
 > Sí, aquí está bien.
 > English: Yes, it is okay here.

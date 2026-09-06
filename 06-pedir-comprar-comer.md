@@ -6,17 +6,17 @@ para empezar.
 
 ## En una tienda o restaurante
 
-> **なにに しますか。**  
+> **なに に します か。**<br>
 > *nani ni shimasu ka?*  
 > ¿Qué vas a tomar / elegir?
 > English: What would you like?
 
-> **これを ください。**  
+> **これ を ください。**<br>
 > *kore o kudasai.*  
 > Esto, por favor.
 > English: This, please.
 
-> **コーヒーを おねがいします。**  
+> **コーヒー を おねがいします。**<br>
 > *koohii o onegaishimasu.*  
 > Un café, por favor.
 > English: A coffee, please.
@@ -29,17 +29,17 @@ Para empezar, usa una de las dos; no hace falta combinarlas en cada frase.
 Primero señala el menú si puedes. Después usa el nombre exacto que aparece:
 las cadenas no siempre usan los mismos tamaños.
 
-> **アイス カフェオレを おねがいします。**<br>
+> **アイス カフェオレ を おねがいします。**<br>
 > *aisu kafe ore o onegaishimasu.*<br>
 > Un café con leche frío, por favor.
 > English: An iced café au lait, please.
 
-> **サイズは どうしますか。**<br>
+> **サイズ は どうします か。**<br>
 > *saizu wa dou shimasu ka?*<br>
 > ¿Qué tamaño quieres?
 > English: What size would you like?
 
-> **Mサイズで おねがいします。**<br>
+> **Mサイズ で おねがいします。**<br>
 > *emu saizu de onegaishimasu.*<br>
 > Tamaño M, por favor.
 > English: Medium size, please.
@@ -49,17 +49,17 @@ las cadenas no siempre usan los mismos tamaños.
 onegaishimasu*) significa “tamaño R, por favor”. Sigue las letras del menú;
 algunas cafeterías usan `S`, `M`, `L` y otras `R`, `L`.
 
-> **てんないですか。おもちかえりですか。**<br>
+> **てんない です か。おもちかえり です か。**<br>
 > *tennai desu ka? omochikaeri desu ka?*<br>
 > ¿Para tomar aquí o para llevar?
 > English: For here or to go?
 
-> **ここで おねがいします。**<br>
+> **ここ で おねがいします。**<br>
 > *koko de onegaishimasu.*<br>
 > Para tomar aquí, por favor.
 > English: For here, please.
 
-> **おもちかえりで おねがいします。**<br>
+> **おもちかえり で おねがいします。**<br>
 > *omochikaeri de onegaishimasu.*<br>
 > Para llevar, por favor.
 > English: To go, please.
@@ -73,7 +73,7 @@ también oirás `テイクアウト` (*teikuauto*, takeout).
 En cafeterías, supermercados y tiendas oirás estas preguntas. Responder con
 `はい` (*hai*, sí) o `いいえ` (*iie*, no) y una frase corta es suficiente.
 
-> **ふくろは いりますか。**<br>
+> **ふくろ は いります か。**<br>
 > *fukuro wa irimasu ka?*<br>
 > ¿Necesitas bolsa?
 > English: Do you need a bag?
@@ -83,17 +83,17 @@ En cafeterías, supermercados y tiendas oirás estas preguntas. Responder con
 > Sí, por favor.
 > English: Yes, please.
 
-> **レシートは いりますか。**<br>
+> **レシート は いります か。**<br>
 > *reshiito wa irimasu ka?*<br>
 > ¿Necesitas recibo?
 > English: Do you need a receipt?
 
-> **いいえ、だいじょうぶです。**<br>
+> **いいえ、だいじょうぶ です。**<br>
 > *iie, daijoubu desu.*<br>
 > No, no hace falta.
 > English: No, I am okay.
 
-> **ポイントカードは おもちですか。**<br>
+> **ポイントカード は おもち です か。**<br>
 > *pointo kaado wa omochi desu ka?*<br>
 > ¿Tienes tarjeta de puntos?
 > English: Do you have a point card?
@@ -105,32 +105,32 @@ En cafeterías, supermercados y tiendas oirás estas preguntas. Responder con
 
 ## Cantidad, precio y pago
 
-> **いくつ ですか。**  
+> **いくつ です か。**<br>
 > *ikutsu desu ka?*  
 > ¿Cuántos son? / ¿Cuántos quieres?
 > English: How many would you like?
 
-> **ふたつ おねがいします。**  
+> **ふたつ おねがいします。**<br>
 > *futatsu onegaishimasu.*  
 > Dos, por favor.
 > English: Two, please.
 
-> **いくらですか。**  
+> **いくら です か。**<br>
 > *ikura desu ka?*  
 > ¿Cuánto cuesta?
 > English: How much is it?
 
-> **ごひゃく えんです。**  
+> **ごひゃく えん です。**<br>
 > *gohyaku en desu.*  
 > Son 500 yenes.
 > English: It is 500 yen.
 
-> **カードで はらえますか。**  
+> **カード で はらえます か。**<br>
 > *kaado de haraemasu ka?*  
 > ¿Se puede pagar con tarjeta?
 > English: Can I pay by card?
 
-> **はい、つかえます。**  
+> **はい、つかえます。**<br>
 > *hai, tsukaemasu.*  
 > Sí, se puede usar.
 > English: Yes, you can.
@@ -143,27 +143,27 @@ el mejor punto de partida.
 
 ## Mesa y necesidades
 
-> **みずを ください。**  
+> **みず を ください。**<br>
 > *mizu o kudasai.*  
 > Agua, por favor.
 > English: Water, please.
 
-> **おすすめは なんですか。**  
+> **おすすめ は なん です か。**<br>
 > *osusume wa nan desu ka?*  
 > ¿Qué recomienda?
 > English: What do you recommend?
 
-> **これは からいですか。**  
+> **これ は からい です か。**<br>
 > *kore wa karai desu ka?*  
 > ¿Esto pica?
 > English: Is this spicy?
 
-> **はい、からいです。**  
+> **はい、からい です。**<br>
 > *hai, karai desu.*  
 > Sí, pica.
 > English: Yes, it is spicy.
 
-> **おかいけい おねがいします。**  
+> **おかいけい おねがいします。**<br>
 > *okaikei onegaishimasu.*  
 > La cuenta, por favor.
 > English: The bill, please.
@@ -206,12 +206,12 @@ conjugar un verbo nuevo para cada ingrediente.
 | cocinar / hacer | カレーを つくります | karee o tsukurimasu | hago curry |
 | hornear / asar | さかなを やきます | sakana o yakimasu | cocino pescado a la plancha / al horno |
 
-> **わたしの おすすめは カレーライスです。**<br>
+> **わたし の おすすめ は カレーライス です。**<br>
 > *watashi no osusume wa karee raisu desu.*<br>
 > Mi recomendación es el curry con arroz.<br>
 > English: My recommendation is curry rice.
 
-> **やさいを あらいます。それから、にくを きります。**<br>
+> **やさい を あらいます。それから、にく を きります。**<br>
 > *yasai o araimasu. sorekara, niku o kirimasu.*<br>
 > Lavo las verduras. Después corto la carne.<br>
 > English: I wash the vegetables. Then I cut the meat.
@@ -226,17 +226,17 @@ decir si algo está caliente, frío o picante, reutiliza los adjetivos de
 Para una alergia grave no te quedes solo con una conversación básica: muestra
 una tarjeta escrita y confirma ingredientes.
 
-> **X アレルギーが あります。**  
+> **X アレルギー が あります。**<br>
 > *X arerugii ga arimasu.*  
 > Tengo alergia a X.
 > English: I have an allergy to X.
 
-> **たまご アレルギーが あります。**  
+> **たまご アレルギー が あります。**<br>
 > *tamago arerugii ga arimasu.*  
 > Tengo alergia al huevo.
 > English: I have an egg allergy.
 
-> **これに X は ありますか。**  
+> **これ に X は あります か。**<br>
 > *kore ni X wa arimasu ka?*  
 > ¿Esto contiene X?
 > English: Does this contain X?

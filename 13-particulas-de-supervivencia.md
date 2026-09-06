@@ -24,22 +24,22 @@ acción, recuerda el contraste útil: **えきに いきます** (*eki ni ikimas
 la estación) indica destino; **えきで まちます** (*eki de machimasu*, espero en la
 estación) indica dónde ocurre la acción.
 
-> **なにを のみますか。**<br>
+> **なに を のみます か。**<br>
 > *nani o nomimasu ka?*<br>
 > ¿Qué bebes / vas a beber?
 > English: What are you drinking / going to drink?
 
-> **コーヒーを のみます。**<br>
+> **コーヒー を のみます。**<br>
 > *koohii o nomimasu.*<br>
 > Bebo / voy a beber café.
 > English: I drink / will drink coffee.
 
-> **これは だれの かばんですか。**<br>
+> **これ は だれ の かばん です か。**<br>
 > *kore wa dare no kaban desu ka?*<br>
 > ¿De quién es este bolso?
 > English: Whose bag is this?
 
-> **わたしの かばんです。**<br>
+> **わたし の かばん です。**<br>
 > *watashi no kaban desu.*<br>
 > Es mi bolso.
 > English: It is my bag.
@@ -60,22 +60,22 @@ necesitarás para horas y para la persona que recibe algo. No hace falta usar
 **へ** (*e*) para “dar a alguien” por ahora, aunque algunos resúmenes lo
 simplifiquen así.
 
-> **だれと いきますか。**<br>
+> **だれ と いきます か。**<br>
 > *dare to ikimasu ka?*<br>
 > ¿Con quién vas?
 > English: Who are you going with?
 
-> **ともだちと いきます。**<br>
+> **ともだち と いきます。**<br>
 > *tomodachi to ikimasu.*<br>
 > Voy con un amigo.
 > English: I’m going with a friend.
 
-> **パブロさんも いきますか。**<br>
+> **パブロさん も いきます か。**<br>
 > *Paburo-san mo ikimasu ka?*<br>
 > ¿Pablo también va?
 > English: Is Pablo going too?
 
-> **はい、パブロさんも いきます。**<br>
+> **はい、パブロさん も いきます。**<br>
 > *hai, Paburo-san mo ikimasu.*<br>
 > Sí, Pablo también va.
 > English: Yes, Pablo is going too.
@@ -92,12 +92,12 @@ Para un recorrido, también: **えきから ホテルまで** (*eki kara hoteru 
 la estación hasta el hotel). En esta nota usa **から** (*kara*) solo como “desde”;
 su uso para explicar una causa llegará más adelante.
 
-> **クラスは なんじから なんじまでですか。**<br>
+> **クラス は なんじ から なんじまで です か。**<br>
 > *kurasu wa nanji kara nanji made desu ka?*<br>
 > ¿De qué hora a qué hora es la clase?
 > English: What time does the class start and end?
 
-> **じゅうじから じゅういちじまでです。**<br>
+> **じゅうじ から じゅういちじまで です。**<br>
 > *juuji kara juuichiji made desu.*<br>
 > Es de las diez a las once.
 > English: It is from ten to eleven.
@@ -119,12 +119,12 @@ y **なんじから** (*nanji kara*, desde qué hora) se detallan en
 manzanas y plátanos). **や** (*ya*, y cosas así) deja abierta la lista:
 **りんごや バナナ** (*ringo ya banana*, manzanas, plátanos y otras cosas).
 
-> **なにを かいますか。**<br>
+> **なに を かいます か。**<br>
 > *nani o kaimasu ka?*<br>
 > ¿Qué compras / vas a comprar?
 > English: What are you buying / going to buy?
 
-> **りんごや バナナを かいます。**<br>
+> **りんごや バナナ を かいます。**<br>
 > *ringo ya banana o kaimasu.*<br>
 > Compro manzanas, plátanos y cosas así.
 > English: I am buying apples, bananas, and things like that.

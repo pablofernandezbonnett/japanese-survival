@@ -7,17 +7,41 @@ hiciste o qué harás. Para supervivencia, usa primero la forma amable
 No hay un futuro conjugado aparte. `いきます` (*ikimasu*) puede significar “voy”
 o “iré”; una palabra de tiempo decide el sentido.
 
-> **あした えきに いきます。**<br>
+> **あした えき に いきます。**<br>
 > *ashita eki ni ikimasu.*<br>
 > Mañana iré a la estación.
 > English: I will go to the station tomorrow.
 
-> **きのう えきに いきました。**<br>
+> **きのう えき に いきました。**<br>
 > *kinou eki ni ikimashita.*<br>
 > Ayer fui a la estación.
 > English: I went to the station yesterday.
 
-## Las cuatro formas de mayor retorno
+## Deseo propio: `-tai desu` no es futuro
+
+`-たいです` (*-tai desu*) se añade a un verbo para decir que **quieres hacer**
+algo. Puede hablar de mañana, pero expresa un deseo; no confirma que el plan
+vaya a ocurrir.
+
+| Forma `-ます` | Deseo propio | Romaji | Español | English |
+|---|---|---|---|---|
+| いきます | いきたいです | ikitai desu | quiero ir | want to go |
+
+> **あした きょうと に いきます。**<br>
+> *ashita Kyouto ni ikimasu.*<br>
+> Mañana iré a Kioto.<br>
+> English: I will go to Kyoto tomorrow.
+
+> **あした きょうと に いきたい です。**<br>
+> *ashita Kyouto ni ikitai desu.*<br>
+> Mañana quiero ir a Kioto.<br>
+> English: I want to go to Kyoto tomorrow.
+
+Para un plan o futuro tipo “going to”, usa la forma `-ます` con una palabra de
+tiempo, como `あした いきます`. Para expresar un deseo propio, usa `-たいです`.
+La transformación y más ejemplos están en [Quiero ir y quiero hacer](./17-quiero-ir-y-hacer.md).
+
+## Las cinco formas de mayor retorno
 
 | Uso | Ejemplo con “ir” | Romaji | Español | English |
 |---|---|---|---|---|
@@ -25,34 +49,57 @@ o “iré”; una palabra de tiempo decide el sentido.
 | ahora / futuro amable | いきます | ikimasu | voy / iré | go / will go |
 | pasado amable | いきました | ikimashita | fui | went |
 | negativo amable | いきません | ikimasen | no voy / no iré | do not go / will not go |
+| pasado negativo amable | いきませんでした | ikimasen deshita | no fui / no fui a ir | did not go |
 
 No la llames “infinitivo” en sentido estricto: `いく` (*iku*) es la forma de
 diccionario. Para hablar de forma segura, usa `いきます` (*ikimasu*).
 
 ## Verbos que merece la pena reconocer
 
-| Español | English | Diccionario | Ahora / futuro | Pasado | Negativo |
-|---|---|---|---|---|---|
-| ir | go | いく - iku | いきます - ikimasu | いきました - ikimashita | いきません - ikimasen |
-| venir | come | くる - kuru | きます - kimasu | きました - kimashita | きません - kimasen |
-| volver | return / go home | 帰る（かえる） - kaeru | 帰ります（かえります） - kaerimasu | 帰りました（かえりました） - kaerimashita | 帰りません（かえりません） - kaerimasen |
-| hacer | do / make | する - suru | します - shimasu | しました - shimashita | しません - shimasen |
-| comer | eat | 食べる（たべる） - taberu | 食べます（たべます） - tabemasu | 食べました（たべました） - tabemashita | 食べません（たべません） - tabemasen |
-| beber | drink | 飲む（のむ） - nomu | 飲みます（のみます） - nomimasu | 飲みました（のみました） - nomimashita | 飲みません（のみません） - nomimasen |
-| hablar | speak | 話す（はなす） - hanasu | 話します（はなします） - hanashimasu | 話しました（はなしました） - hanashimashita | 話しません（はなしません） - hanashimasen |
-| escuchar / preguntar | listen / ask | 聞く（きく） - kiku | 聞きます（ききます） - kikimasu | 聞きました（ききました） - kikimashita | 聞きません（ききません） - kikimasen |
-| ver / mirar | see / watch | 見る（みる） - miru | 見ます（みます） - mimasu | 見ました（みました） - mimashita | 見ません（みません） - mimasen |
-| leer | read | 読む（よむ） - yomu | 読みます（よみます） - yomimasu | 読みました（よみました） - yomimashita | 読みません（よみません） - yomimasen |
-| escribir | write | 書く（かく） - kaku | 書きます（かきます） - kakimasu | 書きました（かきました） - kakimashita | 書きません（かきません） - kakimasen |
-| dormir | sleep | 寝る（ねる） - neru | 寝ます（ねます） - nemasu | 寝ました（ねました） - nemashita | 寝ません（ねません） - nemasen |
-| despertarse | wake up | 起きる（おきる） - okiru | 起きます（おきます） - okimasu | 起きました（おきました） - okimashita | 起きません（おきません） - okimasen |
-| trabajar | work | 働く（はたらく） - hataraku | 働きます（はたらきます） - hatarakimasu | 働きました（はたらきました） - hatarakimashita | 働きません（はたらきません） - hatarakimasen |
-| caminar | walk | 歩く（あるく） - aruku | 歩きます（あるきます） - arukimasu | 歩きました（あるきました） - arukimashita | 歩きません（あるきません） - arukimasen |
-| correr | run | 走る（はしる） - hashiru | 走ります（はしります） - hashirimasu | 走りました（はしりました） - hashirimashita | 走りません（はしりません） - hashirimasen |
+| Español | English | Diccionario | Ahora / futuro | Pasado | Negativo | Pasado negativo |
+|---|---|---|---|---|---|---|
+| ir | go | いく - iku | いきます - ikimasu | いきました - ikimashita | いきません - ikimasen | いきませんでした - ikimasen deshita |
+| venir | come | くる - kuru | きます - kimasu | きました - kimashita | きません - kimasen | きませんでした - kimasen deshita |
+| volver | return / go home | 帰る（かえる） - kaeru | 帰ります（かえります） - kaerimasu | 帰りました（かえりました） - kaerimashita | 帰りません（かえりません） - kaerimasen | 帰りませんでした（かえりませんでした） - kaerimasen deshita |
+| hacer | do / make | する - suru | します - shimasu | しました - shimashita | しません - shimasen | しませんでした - shimasen deshita |
+| comer | eat | 食べる（たべる） - taberu | 食べます（たべます） - tabemasu | 食べました（たべました） - tabemashita | 食べません（たべません） - tabemasen | 食べませんでした（たべませんでした） - tabemasen deshita |
+| beber | drink | 飲む（のむ） - nomu | 飲みます（のみます） - nomimasu | 飲みました（のみました） - nomimashita | 飲みません（のみません） - nomimasen | 飲みませんでした（のみませんでした） - nomimasen deshita |
+| hablar | speak | 話す（はなす） - hanasu | 話します（はなします） - hanashimasu | 話しました（はなしました） - hanashimashita | 話しません（はなしません） - hanashimasen | 話しませんでした（はなしませんでした） - hanashimasen deshita |
+| escuchar / preguntar | listen / ask | 聞く（きく） - kiku | 聞きます（ききます） - kikimasu | 聞きました（ききました） - kikimashita | 聞きません（ききません） - kikimasen | 聞きませんでした（ききませんでした） - kikimasen deshita |
+| ver / mirar | see / watch | 見る（みる） - miru | 見ます（みます） - mimasu | 見ました（みました） - mimashita | 見ません（みません） - mimasen | 見ませんでした（みませんでした） - mimasen deshita |
+| leer | read | 読む（よむ） - yomu | 読みます（よみます） - yomimasu | 読みました（よみました） - yomimashita | 読みません（よみません） - yomimasen | 読みませんでした（よみませんでした） - yomimasen deshita |
+| escribir | write | 書く（かく） - kaku | 書きます（かきます） - kakimasu | 書きました（かきました） - kakimashita | 書きません（かきません） - kakimasen | 書きませんでした（かきませんでした） - kakimasen deshita |
+| dormir | sleep | 寝る（ねる） - neru | 寝ます（ねます） - nemasu | 寝ました（ねました） - nemashita | 寝ません（ねません） - nemasen | 寝ませんでした（ねませんでした） - nemasen deshita |
+| despertarse | wake up | 起きる（おきる） - okiru | 起きます（おきます） - okimasu | 起きました（おきました） - okimashita | 起きません（おきません） - okimasen | 起きませんでした（おきませんでした） - okimasen deshita |
+| trabajar | work | 働く（はたらく） - hataraku | 働きます（はたらきます） - hatarakimasu | 働きました（はたらきました） - hatarakimashita | 働きません（はたらきません） - hatarakimasen | 働きませんでした（はたらきませんでした） - hatarakimasen deshita |
+| caminar | walk | 歩く（あるく） - aruku | 歩きます（あるきます） - arukimasu | 歩きました（あるきました） - arukimashita | 歩きません（あるきません） - arukimasen | 歩きませんでした（あるきませんでした） - arukimasen deshita |
+| correr | run | 走る（はしる） - hashiru | 走ります（はしります） - hashirimasu | 走りました（はしりました） - hashirimashita | 走りません（はしりません） - hashirimasen | 走りませんでした（はしりませんでした） - hashirimasen deshita |
 
 No intentes deducir todas las transformaciones de esta tabla. Al principio,
 memoriza cada fila como un bloque y reutiliza los verbos que aparecen en tu
 vida diaria.
+
+## Formas sencillas que vas a oír
+
+Con amistades, en series o en casa oirás formas no corteses. Por ahora el
+objetivo es **reconocerlas**, no sustituir tu forma amable con desconocidos.
+La forma `-て` conecta acciones y permite peticiones como `Vてください`; no es un
+tiempo ni un imperativo por sí sola.
+
+| Verbo | Diccionario | Negativo | Pasado | Forma `-て` |
+|---|---|---|---|---|
+| escribir | かく - kaku | かかない - kakanai | かいた - kaita | かいて - kaite |
+| escuchar / preguntar | きく - kiku | きかない - kikanai | きいた - kiita | きいて - kiite |
+| ir | いく - iku | いかない - ikanai | いった - itta | いって - itte |
+| hablar | はなす - hanasu | はなさない - hanasanai | はなした - hanashita | はなして - hanashite |
+| ver / mirar | みる - miru | みない - minai | みた - mita | みて - mite |
+| dormir | ねる - neru | ねない - nenai | ねた - neta | ねて - nete |
+| venir | くる - kuru | こない - konai | きた - kita | きて - kite |
+
+Dos bloques merecen atención especial: `いく → いった / いって` no sigue el
+patrón que quizá esperarías, y `くる → こない → きた → きて` es irregular.
+Memorízalos completos. Para usar `Vてください` en una petición amable, vuelve a
+[Supervivencia cotidiana](./05-supervivencia-cotidiana.md#pedir-una-acción-sencilla).
 
 ## Hablar, poder hablar y pedir que hablen
 
@@ -65,7 +112,7 @@ Son tres ideas distintas:
 | 話せます（はなせます） | hanasemasu | puedo hablar | can speak |
 | 話してください（はなしてください） | hanashite kudasai | hable, por favor | please speak |
 
-> **えいごを はなせますか。**<br>
+> **えいご を はなせます か。**<br>
 > *eigo o hanasemasu ka?*<br>
 > ¿Puedes hablar inglés?
 > English: Can you speak English?
@@ -80,22 +127,22 @@ alguien puede hablar ahora, usa `はなせますか` (*hanasemasu ka*).
 
 ## Pregunta y respuesta con tiempo
 
-> **きのう なにを しましたか。**<br>
+> **きのう なに を しました か。**<br>
 > *kinou nani o shimashita ka?*<br>
 > ¿Qué hiciste ayer?
 > English: What did you do yesterday?
 
-> **しごとを しました。**<br>
+> **しごと を しました。**<br>
 > *shigoto o shimashita.*<br>
 > Trabajé.
 > English: I worked.
 
-> **あした なにを しますか。**<br>
+> **あした なに を します か。**<br>
 > *ashita nani o shimasu ka?*<br>
 > ¿Qué harás mañana?
 > English: What will you do tomorrow?
 
-> **にほんごを べんきょうします。**<br>
+> **にほんご を べんきょう します。**<br>
 > *nihongo o benkyou shimasu.*<br>
 > Estudiaré japonés.
 > English: I will study Japanese.
@@ -107,6 +154,6 @@ números, hora, peticiones, saludos, pedidos, verbos básicos, trabajo y
 [direcciones y adjetivos](./11-posicion-direcciones-y-adjetivos.md). Lo
 siguiente con buen retorno es [señalar personas, objetos y lugares](./12-senalar-cosas-y-lugares.md)
 con `これ / それ / あれ` (*kore / sore / are*) y
-[partículas de supervivencia](./13-particulas-de-supervivencia.md). Después,
-la forma `-te` completa te hará sonar más natural, pero no es un requisito
-para empezar a resolver situaciones reales.
+[partículas de supervivencia](./13-particulas-de-supervivencia.md). Las formas
+`-て` para reconocer y pedir ya están arriba; cuando completes esta ruta, sigue
+con [Acciones en curso y japonés hablado](./18-acciones-en-curso-y-japones-hablado.md).

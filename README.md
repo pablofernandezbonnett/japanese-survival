@@ -24,7 +24,7 @@ Es un acompañamiento acotado, no una guía sobre Japón ni un curso que pretend
 hacerte hablar japonés. El objetivo es crear suficiente contexto práctico para
 estudiar con intención y usar unas pocas frases seguras en situaciones reales.
 
-> **Course language / Idioma del curso**  
+> **Course language / Idioma del curso**<br>
 > The teaching language is Spanish. Every Japanese expression includes nearby
 > kana, romaji, and a Spanish meaning; many core examples also provide an
 > English translation for comparison.  
@@ -46,7 +46,7 @@ Each example has four layers:
 
 Cada ejemplo muestra cuatro capas:
 
-> **おなまえは なんですか。**  
+> **おなまえ は なん です か。**<br>
 > *onamae wa nan desu ka?*  
 > ¿Cómo te llamas?  
 > English: What is your name?
@@ -58,6 +58,8 @@ Cada ejemplo muestra cuatro capas:
   compare the phrase with English-language materials.
 - Macrons are not used: `とうきょう` (*toukyou*, Tokyo) is written `toukyou`
   in romaji.
+- In Japanese sentences, spaces mark words and particles only as a reading
+  aid: `あした えき に いきます`. Normal Japanese messages usually omit them.
 
 - El japonés aparece en **hiragana**, **katakana** y, más adelante, kanji.
 - El *romaji* es apoyo de pronunciación. Léelo, pero mira también el kana.
@@ -66,6 +68,9 @@ Cada ejemplo muestra cuatro capas:
   comparar la frase con tus materiales en inglés.
 - En estas notas no se usan macrones: `とうきょう` (*toukyou*, Tokio) se escribe
   `toukyou` en romaji.
+- En las frases japonesas usamos espacios entre palabras y partículas solo
+  como ayuda de lectura: `あした えき に いきます`. En un mensaje japonés normal,
+  esos espacios no se escriben.
 
 ## Study route / Ruta de estudio
 
@@ -127,7 +132,11 @@ la pregunta. Aprender una frase aislada no prepara para una conversación.
 17. [Wanting to go and do / Quiero ir y quiero hacer](./17-quiero-ir-y-hacer.md)
     — talk about your own wishes and ask about plans / hablar de tus deseos y
     preguntar por planes.
-18. [Engineering Japanese](./engineering/README.md) *(optional / opcional)* —
+18. [Actions in progress and spoken Japanese / Acciones en curso y japonés hablado](./18-acciones-en-curso-y-japones-hablado.md)
+    — recognise actions happening now, common contractions, and close-sounding
+    words / reconocer acciones en curso, contracciones comunes y palabras de
+    sonido parecido.
+19. [Engineering Japanese](./engineering/README.md) *(optional / opcional)* —
     vocabulary, meetings, and work status for basic participation / vocabulario,
     reuniones y estados de trabajo para entender y participar de forma básica.
 
@@ -158,8 +167,6 @@ Las futuras ampliaciones deben seguir siendo breves, prácticas y validadas:
 - shopping: sizes, colours, and returns / compras: tallas, colores y
   devoluciones;
 - short messages and calls / mensajes cortos y llamadas;
-- spoken Japanese: contractions and common responses / japonés escuchado:
-  contracciones y respuestas habituales;
 - signage kanji and gradual reading / kanji de señalización y lectura gradual;
 - review by *Marugoto A1* units, with original examples / repaso por unidades
   de *Marugoto A1*, con ejemplos propios.

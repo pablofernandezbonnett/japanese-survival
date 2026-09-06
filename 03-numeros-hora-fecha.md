@@ -36,12 +36,12 @@ medias. Por eso 21 es “dos-diez-uno”.
 
 Ejemplo de precio: `21円（にじゅういち えん）` (*nijuuichi en*, 21 yenes).
 
-> **いくらですか。**  
+> **いくら です か。**<br>
 > *ikura desu ka?*  
 > ¿Cuánto cuesta?
 > English: How much is it?
 
-> **さんびゃく えんです。**  
+> **さんびゃく えん です。**<br>
 > *sanbyaku en desu.*  
 > Son 300 yenes.
 > English: It is 300 yen.
@@ -74,24 +74,24 @@ comida o cosas pequeñas.
 | 9 | ここのつ | kokonotsu |
 | 10 | とお | too |
 
-> **いくつに しますか。**  
+> **いくつ に します か。**<br>
 > *ikutsu ni shimasu ka?*  
 > ¿Cuántos quieres?
 > English: How many would you like?
 
-> **ふたつ おねがいします。**  
+> **ふたつ おねがいします。**<br>
 > *futatsu onegaishimasu.*  
 > Dos, por favor.
 > English: Two, please.
 
 ### Personas: `-nin`
 
-> **なんにん ですか。**  
+> **なんにん です か。**<br>
 > *nannin desu ka?*  
 > ¿Cuántas personas son?
 > English: How many people are there?
 
-> **さんにんです。**  
+> **さんにん です。**<br>
 > *sannin desu.*  
 > Somos tres.
 > English: There are three of us.
@@ -109,18 +109,26 @@ comida o cosas pequeñas.
 | 9 | きゅうにん | kyuunin |
 | 10 | じゅうにん | juunin |
 
+`ふたり` (*futari*) cuenta exactamente dos personas. Para decir “ambas
+personas” o “los dos”, añade `とも` (*tomo*): `ふたりとも` (*futari tomo*).
+
+> **ふたり と も きます。**<br>
+> *futari tomo kimasu.*<br>
+> Los dos vendrán.<br>
+> English: Both people will come.
+
 ### Cosas planas: `-mai`
 
 `まい` (*mai*) cuenta objetos planos: hojas, billetes, entradas o platos finos.
 Por tanto, `いちまい` (*ichimai*) significa **una hoja / una entrada**, no
 “primero”.
 
-> **チケットは なんまいですか。**  
+> **チケット は なんまい です か。**<br>
 > *chiketto wa nanmai desu ka?*  
 > ¿Cuántas entradas son?
 > English: How many tickets are there?
 
-> **にまいです。**  
+> **にまい です。**<br>
 > *nimai desu.*  
 > Son dos.
 > English: There are two.
@@ -139,12 +147,12 @@ Para plantas de un edificio se usa `階（かい / がい）` (*kai / gai*, plan
 Aquí hay tres cambios que merece la pena memorizar: planta 1 `いっかい`
 (*ikkai*), planta 3 `さんがい` (*sangai*) y planta 6 `ろっかい` (*rokkai*).
 
-> **ホテルの フロントは なんがいですか。**  
+> **ホテル の フロント は なんがい です か。**<br>
 > *hoteru no furonto wa nangai desu ka?*  
 > ¿En qué piso está la recepción del hotel?
 > English: Which floor is the hotel reception on?
 
-> **よんかいです。**  
+> **よんかい です。**<br>
 > *yonkai desu.*  
 > Está en la planta 4.
 > English: It is on the fourth floor.
@@ -177,12 +185,12 @@ contexto. Para decir “el primero” dentro de un orden, añade `め` (*me*):
 | tercero en orden | さんばんめ | sanbanme | third in sequence |
 | una hoja / una entrada | いちまい | ichimai | one flat item / one ticket |
 
-> **どれが いちばんめですか。**  
+> **どれ が いちばんめ です か。**<br>
 > *dore ga ichibanme desu ka?*  
 > ¿Cuál es el primero?
 > English: Which one is first?
 
-> **これです。**  
+> **これ です。**<br>
 > *kore desu.*  
 > Este.
 > English: This one.
@@ -193,22 +201,22 @@ ser dos, pero `にかい` (*nikai*) es planta 2, `にまい` (*nimai*) son dos h
 
 ## Preguntar y decir la hora
 
-> **いま なんじですか。**  
+> **いま なんじ です か。**<br>
 > *ima nanji desu ka?*  
 > ¿Qué hora es ahora?
 > English: What time is it now?
 
-> **しちじ はんです。**  
+> **しちじ はん です。**<br>
 > *shichiji han desu.*  
 > Son las siete y media.
 > English: It is half past seven.
 
-> **クラスは なんじからですか。**  
+> **クラス は なんじ から です か。**<br>
 > *kurasu wa nanji kara desu ka?*  
 > ¿A qué hora empieza la clase?
 > English: What time does the class start?
 
-> **じゅうじからです。**  
+> **じゅうじ から です。**<br>
 > *juuji kara desu.*  
 > Empieza a las diez.
 > English: It starts at ten.
@@ -219,12 +227,12 @@ Para la hora en que haces una acción, usa `なんじに` (*nanji ni*, “¿a qu
 hora?”). `から` (*kara*) sirve para el inicio de un periodo; `に` (*ni*) marca
 el momento de la acción.
 
-> **あした なんじに しゅっぱつしますか。**<br>
+> **あした なんじ に しゅっぱつします か。**<br>
 > *ashita nanji ni shuppatsu shimasu ka?*<br>
 > ¿A qué hora sales mañana?
 > English: What time are you leaving tomorrow?
 
-> **はちじに しゅっぱつします。**<br>
+> **はちじ に しゅっぱつします。**<br>
 > *hachiji ni shuppatsu shimasu.*<br>
 > Salgo a las ocho.
 > English: I am leaving at eight.
@@ -247,22 +255,22 @@ minutos), `にじゅっぷん` (*nijuppun*, veinte minutos).
 
 ## Días, fecha y rutina
 
-> **きょうは なんがつ なんにちですか。**  
+> **きょう は なんがつ なんにち です か。**<br>
 > *kyou wa nangatsu nannichi desu ka?*  
 > ¿Qué mes y qué día es hoy?
 > English: What month and day is it today?
 
-> **しちがつ じゅうににちです。**  
+> **しちがつ じゅうににち です。**<br>
 > *shichigatsu juuninichi desu.*  
 > Es el 12 de julio.
 > English: It is July 12th.
 
-> **きょうは なんようびですか。**  
+> **きょう は なんようび です か。**<br>
 > *kyou wa nan'youbi desu ka?*  
 > ¿Qué día de la semana es hoy?
 > English: What day of the week is it today?
 
-> **にちようびです。**  
+> **にちようび です。**<br>
 > *nichiyoubi desu.*  
 > Es domingo.
 > English: It is Sunday.

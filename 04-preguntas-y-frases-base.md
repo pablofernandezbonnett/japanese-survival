@@ -6,32 +6,32 @@ una frase amable en pregunta.
 
 ## Presentarte
 
-> **おなまえは なんですか。**  
+> **おなまえ は なん です か。**<br>
 > *onamae wa nan desu ka?*  
 > ¿Cómo te llamas?
 > English: What is your name?
 
-> **わたしは パブロです。**  
+> **わたし は パブロ です。**<br>
 > *watashi wa Paburo desu.*  
 > Soy Pablo.
 > English: I am Pablo.
 
-> **どこの しゅっしんですか。**  
+> **どこの しゅっしん です か。**<br>
 > *doko no shusshin desu ka?*  
 > ¿De dónde eres?
 > English: Where are you from?
 
-> **スペイン しゅっしんです。**  
+> **スペイン しゅっしん です。**<br>
 > *Supein shusshin desu.*  
 > Soy de España.
 > English: I am from Spain.
 
-> **にほんごは できますか。**  
+> **にほんご は できます か。**<br>
 > *nihongo wa dekimasu ka?*  
 > ¿Puedes hablar japonés?
 > English: Can you speak Japanese?
 
-> **すこし できます。**  
+> **すこし できます。**<br>
 > *sukoshi dekimasu.*  
 > Puedo un poco.
 > English: I can speak a little.
@@ -46,22 +46,22 @@ Esta es una presentación natural para clase, conocer a alguien o una
 conversación tranquila. No hace falta decirla entera: empieza por nombre,
 origen y dónde vives; añade trabajo, aficiones o familia solo si apetece.
 
-> **はじめまして。パブロです。スペインじんです。**<br>
+> **はじめまして。パブロ です。スペインじん です。**<br>
 > *hajimemashite. Paburo desu. Supeinjin desu.*<br>
 > Mucho gusto. Soy Pablo. Soy español.
 > English: Nice to meet you. I am Pablo. I am Spanish.
 
-> **がまごおりに すんでいます。IT エンジニアです。**<br>
+> **がまごおり に すんでいます。IT エンジニア です。**<br>
 > *Gamagoori ni sunde imasu. ai tii enjinia desu.*<br>
 > Vivo en Gamagori. Soy ingeniero de IT.
 > English: I live in Gamagori. I am an IT engineer.
 
-> **おんがくと ウォーゲームと やまのぼりが すきです。**<br>
+> **おんがく と ウォーゲーム と やまのぼり が すき です。**<br>
 > *ongaku to woogeemu to yamanobori ga suki desu.*<br>
 > Me gustan la música, los wargames y la montaña / el montañismo.
 > English: I like music, wargames, and mountain climbing.
 
-> **つまは にほんじんです。むすめが うまれた ばかりです。**<br>
+> **つま は にほんじん です。むすめ が うまれた ばかり です。**<br>
 > *tsuma wa nihonjin desu. musume ga umareta bakari desu.*<br>
 > Mi mujer es japonesa. Mi hija acaba de nacer.
 > English: My wife is Japanese. My daughter was just born.
@@ -79,12 +79,12 @@ prepara cinco datos que puedas cambiar: nombre, origen, dónde vives, una
 afición y un dato familiar opcional. El objetivo no es recitar una biografía,
 sino poder continuar cuando te hagan una pregunta.
 
-> **はじめまして。Xです。Y しゅっしんです。**<br>
+> **はじめまして。X です。Y しゅっしん です。**<br>
 > *hajimemashite. X desu. Y shusshin desu.*<br>
 > Mucho gusto. Soy X. Soy de Y.<br>
 > English: Nice to meet you. I am X. I am from Y.
 
-> **Zに すんでいます。Aが すきです。**<br>
+> **Z に すんでいます。A が すき です。**<br>
 > *Z ni sunde imasu. A ga suki desu.*<br>
 > Vivo en Z. Me gusta A.<br>
 > English: I live in Z. I like A.
@@ -132,17 +132,17 @@ es?).
 
 ### Pregunta y respuesta con personas
 
-> **あの ひとは だれですか。**<br>
+> **あの ひと は だれ です か。**<br>
 > *ano hito wa dare desu ka?*<br>
 > ¿Quién es esa persona?
 > English: Who is that person?
 
-> **かれは ともだちです。**<br>
+> **かれ は ともだち です。**<br>
 > *kare wa tomodachi desu.*<br>
 > Él es un amigo.
 > English: He is a friend.
 
-> **パブロさんと わたしは IT エンジニアです。**<br>
+> **パブロさん と わたし は IT エンジニア です。**<br>
 > *Paburo-san to watashi wa ai tii enjinia desu.*<br>
 > Pablo y yo somos ingenieros de IT.
 > English: Pablo and I are IT engineers.
@@ -154,12 +154,12 @@ contexto deja claro que no significa “novia”. Aun así, la forma más natura
 en japonés suele ser omitir “ella” en la segunda frase si no hay duda sobre
 quién hablas.
 
-> **むすめは うまれた ばかりです。かのじょは げんきです。**<br>
+> **むすめ は うまれた ばかり です。かのじょ は げんき です。**<br>
 > *musume wa umareta bakari desu. kanojo wa genki desu.*<br>
 > Mi hija acaba de nacer. Ella está bien.
 > English: My daughter was just born. She is doing well.
 
-> **むすめは うまれた ばかりですが、げんきです。**<br>
+> **むすめ は うまれた ばかり ですが、げんき です。**<br>
 > *musume wa umareta bakari desu ga, genki desu.*<br>
 > Mi hija acaba de nacer, pero está bien.
 > English: My daughter was just born, but she is doing well.
@@ -193,56 +193,56 @@ amigo/a). Ese es el patrón que conviene copiar primero.
 
 ## Plantillas reutilizables
 
-> **X は なんですか。**  
+> **X は なん です か。**<br>
 > *X wa nan desu ka?*  
 > ¿Qué es X?
 > English: What is X?
 
-> **X です。**  
+> **X です。**<br>
 > *X desu.*  
 > Es X.
 > English: It is X.
 
-> **X は どこですか。**  
+> **X は どこ です か。**<br>
 > *X wa doko desu ka?*  
 > ¿Dónde está X?
 > English: Where is X?
 
-> **あそこです。**  
+> **あそこ です。**<br>
 > *asoko desu.*  
 > Está allí.
 > English: It is over there.
 
-> **X は なんじですか。**  
+> **X は なんじ です か。**<br>
 > *X wa nanji desu ka?*  
 > ¿A qué hora es X?
 > English: What time is X?
 
-> **Y じです。**  
+> **Y じ です。**<br>
 > *Y ji desu.*  
 > Es a las Y.
 > English: It is at Y o'clock.
 
 ## Entender sin bloquear la conversación
 
-> **これは なんですか。**  
+> **これ は なん です か。**<br>
 > *kore wa nan desu ka?*  
 > ¿Qué es esto?
 > English: What is this?
 
-> **メニューです。**  
+> **メニュー です。**<br>
 > *menyuu desu.*  
 > Es el menú.
 > English: It is the menu.
 
 Si no entiendes, responde de forma honesta:
 
-> **すみません。わかりません。**  
+> **すみません。わかりません。**<br>
 > *sumimasen. wakarimasen.*  
 > Perdón, no entiendo / no lo sé.
 > English: Sorry, I do not understand / I do not know.
 
-> **もう いちど おねがいします。**  
+> **もう いちど おねがいします。**<br>
 > *mou ichido onegaishimasu.*  
 > Otra vez, por favor.
 > English: One more time, please.

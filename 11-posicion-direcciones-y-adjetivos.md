@@ -23,32 +23,32 @@ Estas palabras suelen ir después de un lugar. Piensa en el patrón “X de Y”
 | むかい | mukai | enfrente / al otro lado | opposite / across from |
 | ちかく | chikaku | cerca de / alrededores de | near / in the vicinity |
 
-> **コンビニは どこですか。**<br>
+> **コンビニ は どこ です か。**<br>
 > *konbini wa doko desu ka?*<br>
 > ¿Dónde está el *konbini*?
 > English: Where is the convenience store?
 
-> **えきの まえです。**<br>
+> **えき の まえ です。**<br>
 > *eki no mae desu.*<br>
 > Está delante de la estación.
 > English: It is in front of the station.
 
-> **トイレは どこですか。**<br>
+> **トイレ は どこ です か。**<br>
 > *toire wa doko desu ka?*<br>
 > ¿Dónde está el baño?
 > English: Where is the restroom?
 
-> **エレベーターの となりです。**<br>
+> **エレベーター の となり です。**<br>
 > *erebeetaa no tonari desu.*<br>
 > Está al lado del ascensor.
 > English: It is next to the lift / elevator.
 
-> **ホテルは えきの ちかくですか。**<br>
+> **ホテル は えき の ちかく です か。**<br>
 > *hoteru wa eki no chikaku desu ka?*<br>
 > ¿El hotel está cerca de la estación?
 > English: Is the hotel near the station?
 
-> **はい、ちかいです。**<br>
+> **はい、ちかい です。**<br>
 > *hai, chikai desu.*<br>
 > Sí, está cerca.
 > English: Yes, it is close.
@@ -71,22 +71,22 @@ cerca). La pareja contraria es `とおいです` (*tooi desu*, está lejos).
 | かど | kado | esquina | corner |
 | ちず | chizu | mapa | map |
 
-> **この みちを まっすぐ いって ください。**<br>
+> **この みち を まっすぐ いって ください。**<br>
 > *kono michi o massugu itte kudasai.*<br>
 > Siga todo recto por este camino, por favor.
 > English: Please go straight along this road.
 
-> **つぎの こうさてんを みぎに まがって ください。**<br>
+> **つぎ の こうさてん を みぎ に まがって ください。**<br>
 > *tsugi no kousaten o migi ni magatte kudasai.*<br>
 > Gire a la derecha en el siguiente cruce, por favor.
 > English: Please turn right at the next intersection.
 
-> **しんごうを ひだりに まがって ください。**<br>
+> **しんごう を ひだり に まがって ください。**<br>
 > *shingou o hidari ni magatte kudasai.*<br>
 > Gire a la izquierda en el semáforo, por favor.
 > English: Please turn left at the traffic light.
 
-> **あるいて いけますか。**<br>
+> **あるいて いけます か。**<br>
 > *aruite ikemasu ka?*<br>
 > ¿Se puede ir andando?
 > English: Can I walk there?
@@ -96,7 +96,7 @@ cerca). La pareja contraria es `とおいです` (*tooi desu*, está lejos).
 > Sí, se puede ir andando.
 > English: Yes, you can walk there.
 
-> **ちずに かいて ください。**<br>
+> **ちず に かいて ください。**<br>
 > *chizu ni kaite kudasai.*<br>
 > Márquelo / escríbalo en el mapa, por favor.
 > English: Please mark it / write it on the map.
@@ -139,32 +139,32 @@ edificio alto), `せが たかい` (*se ga takai*, ser alto de estatura) y `ね�
 estatura usa `せが ひくい` (*se ga hikui*, ser bajo de estatura); para “barato”,
 `やすい` (*yasui*, barato), no `ひくい` (*hikui*, bajo).
 
-> **この かばんは おおきいですか。**<br>
+> **この かばん は おおきい です か。**<br>
 > *kono kaban wa ookii desu ka?*<br>
 > ¿Este bolso es grande?
 > English: Is this bag big?
 
-> **いいえ、ちいさいです。**<br>
+> **いいえ、ちいさい です。**<br>
 > *iie, chiisai desu.*<br>
 > No, es pequeño.
 > English: No, it is small.
 
-> **この レストランは やすいですか。**<br>
+> **この レストラン は やすい です か。**<br>
 > *kono resutoran wa yasui desu ka?*<br>
 > ¿Este restaurante es barato?
 > English: Is this restaurant cheap?
 
-> **はい、やすいです。**<br>
+> **はい、やすい です。**<br>
 > *hai, yasui desu.*<br>
 > Sí, es barato.
 > English: Yes, it is cheap.
 
-> **きょうは さむいですか。**<br>
+> **きょう は さむい です か。**<br>
 > *kyou wa samui desu ka?*<br>
 > ¿Hoy hace frío?
 > English: Is it cold today?
 
-> **はい、すこし さむいです。**<br>
+> **はい、すこし さむい です。**<br>
 > *hai, sukoshi samui desu.*<br>
 > Sí, hace un poco de frío.
 > English: Yes, it is a little cold.

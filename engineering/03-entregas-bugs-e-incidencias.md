@@ -6,7 +6,7 @@ sabes.
 
 ## Investigar y reproducir
 
-> **ふぐあいを さいげん できますか。**<br>
+> **ふぐあい を さいげん できます か。**<br>
 > *fuguai o saigen dekimasu ka?*<br>
 > ¿Se puede reproducir el bug?
 > English: Can the bug be reproduced?
@@ -16,7 +16,7 @@ sabes.
 > Sí, se puede reproducir.
 > English: Yes, it can be reproduced.
 
-> **げんいんは わかりましたか。**<br>
+> **げんいん は わかりました か。**<br>
 > *gen'in wa wakarimashita ka?*<br>
 > ¿Ya se conoce la causa?
 > English: Do we know the cause yet?
@@ -28,7 +28,7 @@ sabes.
 
 ## Corregir, probar y desplegar
 
-> **しゅうせい しましたか。**<br>
+> **しゅうせい しました か。**<br>
 > *shuusei shimashita ka?*<br>
 > ¿Ya lo has corregido?
 > English: Have you fixed it yet?
@@ -38,12 +38,12 @@ sabes.
 > Sí, lo he corregido. Ahora estoy probándolo.
 > English: Yes, I have fixed it. I am testing it now.
 
-> **リリースは いつですか。**<br>
+> **リリース は いつ です か。**<br>
 > *ririisu wa itsu desu ka?*<br>
 > ¿Cuándo es el release?
 > English: When is the release?
 
-> **あしたの よていです。**<br>
+> **あした の よてい です。**<br>
 > *ashita no yotei desu.*<br>
 > Está previsto para mañana.
 > English: It is scheduled for tomorrow.
@@ -55,7 +55,7 @@ y `リリース` (*ririisu*, release).
 
 ## Atender una incidencia sin prometer demasiado
 
-> **この しょうがいに たいおう できますか。**<br>
+> **この しょうがい に たいおう できます か。**<br>
 > *kono shougai ni taiou dekimasu ka?*<br>
 > ¿Puedes hacerte cargo de esta incidencia?
 > English: Can you handle this incident?
@@ -65,7 +65,7 @@ y `リリース` (*ririisu*, release).
 > Sí, me haré cargo / actuaré sobre ello.
 > English: Yes, I will handle it.
 
-> **もんだいは ありますか。**<br>
+> **もんだい は あります か。**<br>
 > *mondai wa arimasu ka?*<br>
 > ¿Hay algún problema?
 > English: Is there a problem?

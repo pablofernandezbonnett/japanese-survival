@@ -24,12 +24,12 @@ una forma corta; al preguntar por la de otra persona, usa la forma con `お` o
 `こども` (*kodomo*, hijo/a o hijos/as) es una palabra general útil cuando no
 necesitas precisar género o número.
 
-> **わたしは あねが います。**<br>
+> **わたし は あね が います。**<br>
 > *watashi wa ane ga imasu.*<br>
 > Tengo una hermana mayor.<br>
 > English: I have an older sister.
 
-> **おかあさんは おげんきですか。**<br>
+> **おかあさん は おげんき です か。**<br>
 > *okaasan wa ogenki desu ka?*<br>
 > ¿Su madre está bien?<br>
 > English: Is your mother well?
@@ -45,24 +45,24 @@ Las personas se cuentan con `-にん` (*-nin*). Las dos primeras son especiales:
 `ひとり` (*hitori*, una persona) y `ふたり` (*futari*, dos personas). Consulta
 la tabla completa en [Números, hora y fecha](./03-numeros-hora-fecha.md#personas--nin).
 
-> **かぞくは なんにんですか。**<br>
+> **かぞく は なんにん です か。**<br>
 > *kazoku wa nannin desu ka?*<br>
 > ¿Cuántas personas hay en tu familia?<br>
 > English: How many people are in your family?
 
-> **さんにんです。**<br>
+> **さんにん です。**<br>
 > *sannin desu.*<br>
 > Somos tres.<br>
 > English: There are three of us.
 
 ## Edad: útil en clase, no una pregunta automática
 
-> **なんさいですか。**<br>
+> **なんさい です か。**<br>
 > *nansai desu ka?*<br>
 > ¿Cuántos años tienes?<br>
 > English: How old are you?
 
-> **ろくさいです。**<br>
+> **ろくさい です。**<br>
 > *rokusai desu.*<br>
 > Tiene / tengo seis años.<br>
 > English: I am / they are six years old.
@@ -73,7 +73,7 @@ Fuera de ese contexto, deja que la otra persona saque el tema.
 
 ## Respuesta mínima reutilizable
 
-> **かぞくは さんにんです。つまと むすめが います。**<br>
+> **かぞく は さんにん です。つま と むすめ が います。**<br>
 > *kazoku wa sannin desu. tsuma to musume ga imasu.*<br>
 > Somos tres en mi familia. Tengo esposa e hija.<br>
 > English: There are three people in my family. I have a wife and a daughter.

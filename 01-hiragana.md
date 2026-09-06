@@ -52,12 +52,12 @@ Combinaciones frecuentes: `きゃ kya`, `きゅ kyu`, `きょ kyo`; `しゃ sha`
 
 ## Pregunta y respuesta
 
-> **おなまえは なんですか。**  
+> **おなまえ は なん です か。**<br>
 > *onamae wa nan desu ka?*  
 > ¿Cómo te llamas?
 > English: What is your name?
 
-> **わたしは パブロ です。**  
+> **わたし は パブロ です。**<br>
 > *watashi wa paburo desu.*  
 > Soy Pablo.
 > English: I am Pablo.

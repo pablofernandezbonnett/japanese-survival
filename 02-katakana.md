@@ -45,22 +45,22 @@ También existen los cambios de sonido: `ガ ga`, `ザ za`, `ダ da`, `バ ba`,
 
 ## Pregunta y respuesta
 
-> **これは なんですか。**  
+> **これ は なん です か。**<br>
 > *kore wa nan desu ka?*  
 > ¿Qué es esto?
 > English: What is this?
 
-> **コーヒーです。**  
+> **コーヒー です。**<br>
 > *koohii desu.*  
 > Es café.
 > English: It is coffee.
 
-> **トイレは どこですか。**  
+> **トイレ は どこ です か。**<br>
 > *toire wa doko desu ka?*  
 > ¿Dónde está el baño?
 > English: Where is the restroom?
 
-> **あそこです。**  
+> **あそこ です。**<br>
 > *asoko desu.*  
 > Está allí.
 > English: It is over there.
