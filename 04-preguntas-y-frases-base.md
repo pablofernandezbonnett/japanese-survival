@@ -108,6 +108,39 @@ por la familia de otra persona. La pregunta se oye mucho en formato corto:
 
 ## Pronombres personales: reconocerlos y usarlos con cuidado
 
+### Hablar de tu lugar de origen
+
+> **しゅっしん は どんな ところ です か。**<br>
+> *shusshin wa donna tokoro desu ka?*<br>
+> ¿Cómo es tu lugar de origen?
+> English: What is your hometown like?
+
+> **しずか な まち です。**<br>
+> *shizuka na machi desu.*<br>
+> Es una ciudad tranquila.
+> English: It is a quiet town.
+
+> **なに が ゆうめい です か。**<br>
+> *nani ga yuumei desu ka?*<br>
+> ¿Qué es famoso allí?
+> English: What is famous there?
+
+> **たこ りょうり が ゆうめい です。**<br>
+> *tako ryouri ga yuumei desu.*<br>
+> Los platos de pulpo son famosos.
+> English: Octopus dishes are famous.
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| しずか | shizuka | tranquilo | quiet |
+| にぎやか | nigiyaka | animado, concurrido | lively |
+| ゆうめい | yuumei | famoso | famous |
+| おおきい / ちいさい | ookii / chiisai | grande / pequeño | big / small |
+| あたらしい / ふるい | atarashii / furui | nuevo / antiguo | new / old |
+
+Ante un sustantivo, `しずか` (*shizuka*, tranquilo) y `ゆうめい` (*yuumei*,
+famoso) llevan `な` (*na*), como en el ejemplo de la ciudad.
+
 El japonés omite el sujeto cuando ya se entiende por el contexto. Por eso no
 necesitas repetir “yo”, “tú”, “él” o “ella” como en español. Aprende estas
 palabras sobre todo para reconocerlas; usa el nombre de la persona cuando

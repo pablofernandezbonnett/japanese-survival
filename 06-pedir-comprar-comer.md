@@ -6,6 +6,55 @@ para empezar.
 
 ## En una tienda o restaurante
 
+### Buscar un artículo y hablar de las compras
+
+> **すみません、ぼうし は どこ です か。**<br>
+> *sumimasen, boushi wa doko desu ka?*<br>
+> Disculpa, ¿dónde están los sombreros?
+> English: Excuse me, where are the hats?
+
+> **あそこ です よ。**<br>
+> *asoko desu yo.*<br>
+> Están allí.
+> English: They are over there.
+
+> **いつも どこ で かいもの を します か。**<br>
+> *itsumo doko de kaimono o shimasu ka?*<br>
+> ¿Dónde sueles hacer la compra?
+> English: Where do you usually shop?
+
+> **スーパー で おこめ や パン を かいます。**<br>
+> *suupaa de okome ya pan o kaimasu.*<br>
+> Compro arroz, pan y otras cosas en el supermercado.
+> English: I buy rice, bread and other things at the supermarket.
+
+`で` (*de*) indica el lugar de la acción. `や` (*ya*) enumera ejemplos sin
+cerrar la lista. `おこめ` (*okome*) es arroz crudo; `ごはん` (*gohan*) puede
+ser arroz cocido o una comida.
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| ぼうし | boushi | sombrero / gorra | hat / cap |
+| かさ | kasa | paraguas | umbrella |
+| くつ | kutsu | zapatos | shoes |
+| ズボン | zubon | pantalones | trousers |
+| Tシャツ | tiishatsu | camiseta | T-shirt |
+| さいふ | saifu | cartera | wallet |
+| かばん | kaban | bolso / bolsa | bag |
+| ゆびわ | yubiwa | anillo | ring |
+| すいとう | suitou | cantimplora / botella reutilizable | reusable water bottle |
+| たかい / やすい | takai / yasui | caro / barato | expensive / cheap |
+
+> **これ は いくら です か。**<br>
+> *kore wa ikura desu ka?*<br>
+> ¿Cuánto cuesta esto?
+> English: How much is this?
+
+> **せんえん です。**<br>
+> *sen'en desu.*<br>
+> Cuesta mil yenes.
+> English: It costs one thousand yen.
+
 > **なに に します か。**<br>
 > *nani ni shimasu ka?*  
 > ¿Qué vas a tomar / elegir?

@@ -79,6 +79,48 @@ lleva una hora.
 > Estudio japonés.<br>
 > English: I study Japanese.
 
+## Día de descanso y trabajo
+
+> **おやすみ は いつ です か。**<br>
+> *oyasumi wa itsu desu ka?*<br>
+> ¿Cuándo tienes días libres?
+> English: When are your days off?
+
+> **どようび と にちようび です。**<br>
+> *doyoubi to nichiyoubi desu.*<br>
+> Los sábados y domingos.
+> English: Saturdays and Sundays.
+
+> **やすみ の ひ は なに を します か。**<br>
+> *yasumi no hi wa nani o shimasu ka?*<br>
+> ¿Qué haces en tus días libres?
+> English: What do you do on your days off?
+
+> **いえ で ほん を よみます。こども と あそびます。**<br>
+> *ie de hon o yomimasu. kodomo to asobimasu.*<br>
+> Leo en casa. Juego con mi hija o mis hijos.
+> English: I read at home. I play with my child or children.
+
+> **なんじ から なんじ まで はたらきます か。**<br>
+> *nanji kara nanji made hatarakimasu ka?*<br>
+> ¿De qué hora a qué hora trabajas?
+> English: What hours do you work?
+
+> **くじ から ろくじ まで はたらきます。**<br>
+> *kuji kara rokuji made hatarakimasu.*<br>
+> Trabajo de nueve a seis.
+> English: I work from nine to six.
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| まいあさ / まいばん | maiasa / maiban | cada mañana / cada noche | every morning / every night |
+| まいしゅう | maishuu | cada semana | every week |
+| いつも / ときどき | itsumo / tokidoki | siempre o normalmente / a veces | always or usually / sometimes |
+| せんしゅう / らいしゅう | senshuu / raishuu | la semana pasada / la próxima | last week / next week |
+| せんたくします | sentaku shimasu | hago la colada | do the laundry |
+| そうじします | souji shimasu | limpio | clean |
+| おんがく を ききます | ongaku o kikimasu | escucho música | listen to music |
+
 ## Plantilla para tu clase
 
 Escribe primero solo cuatro líneas y léelas en voz alta:

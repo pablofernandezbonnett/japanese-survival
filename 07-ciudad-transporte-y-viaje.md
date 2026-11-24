@@ -180,3 +180,25 @@ Muestra el mapa al decirlo. `まで` (*made*) significa “hasta”.
 
 Regla práctica: guarda el nombre del destino, la hora y la vía en el teléfono.
 Incluso si pierdes una palabra, esos tres datos permiten pedir ayuda de nuevo.
+
+## Hablar del transporte habitual
+
+> **いつも なに で いきます か。**<br>
+> *itsumo nani de ikimasu ka?*<br>
+> ¿En qué medio de transporte vas normalmente?
+> English: How do you usually travel?
+
+> **くるま で スーパー に いきます。**<br>
+> *kuruma de suupaa ni ikimasu.*<br>
+> Voy al supermercado en coche.
+> English: I go to the supermarket by car.
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| でんしゃ | densha | tren | train |
+| バス | basu | autobús | bus |
+| じてんしゃ | jitensha | bicicleta | bicycle |
+| ひこうき | hikouki | avión | airplane |
+| あるいて | aruite | a pie | on foot |
+
+Para ir a pie se dice `あるいて いきます` (*aruite ikimasu*, voy andando).
