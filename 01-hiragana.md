@@ -50,6 +50,28 @@ Combinaciones frecuentes: `きゃ kya`, `きゅ kyu`, `きょ kyo`; `しゃ sha`
 - Una vocal repetida se alarga: `おかあさん` (*okaasan*, madre).
 - `ん` es una `n` independiente: `にほん` (*nihon*, Japón).
 
+## Escuchar vocales largas y vocales muy suaves
+
+Da dos tiempos a una vocal larga. En `きょう` (*kyou*, hoy) y `らいしゅう`
+(*raishuu*, la próxima semana), mantén la vocal final un tiempo más. La `っ`
+pequeña también ocupa un tiempo: en `みっつ` (*mittsu*, tres unidades), espera
+un instante antes de soltar la `ts`. En katakana, busca `ー` y `ッ` en las
+[señales visuales](./02-katakana.md#dos-señales-visuales-esenciales).
+
+Al escuchar japonés, a veces cuesta oír la *i* o la *u*. Se llama
+**ensordecimiento** y es frecuente entre ciertas consonantes o al final de
+frase, como en `です` (*desu*, forma cortés de «ser») y la terminación `ます`
+(*masu*, terminación verbal cortés). Conserva el kana y el romaji completos
+al leer. Escucha primero y repite el ritmo con los [ejemplos de audio de la Universidad de Estudios Extranjeros de Tokio](https://www.coelang.tufs.ac.jp/ja/en/pmod/practical/02-11-01.php).
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| にほんご が すき です。 | nihongo ga suki desu. | Me gusta el japonés. | I like Japanese. |
+| にほんご を べんきょうします。 | nihongo o benkyou shimasu. | Estudio japonés. | I study Japanese. |
+
+Escucha el final de cada frase y la *u* de `すき` (*suki*, gustar). `が`
+(*ga*) marca lo que te gusta y `を` (*o*) marca lo que estudias.
+
 ## Pregunta y respuesta
 
 > **おなまえ は なん です か。**<br>

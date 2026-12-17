@@ -54,7 +54,8 @@ memorizar más números grandes aún.
 
 En japonés se añade una palabra después del número según lo que cuentes. Esa
 palabra se llama **contador**: evita aprender “dos” de memoria y usarlo para
-todo. Empieza con los cuatro de abajo, que cubren muchas situaciones reales.
+todo. Empieza por objetos generales, personas y cosas planas. Para pedir
+bebidas, también te sirven los contadores de botellas y tazas.
 
 ### Objetos generales: `-tsu`
 
@@ -78,6 +79,9 @@ comida o cosas pequeñas.
 > *ikutsu ni shimasu ka?*  
 > ¿Cuántos quieres?
 > English: How many would you like?
+
+`に` (*ni*) marca la cantidad elegida. Es el mismo patrón que se usa al
+decidir [qué pedir](./06-pedir-comprar-comer.md#buscar-un-artículo-y-hablar-de-las-compras).
 
 > **ふたつ おねがいします。**<br>
 > *futatsu onegaishimasu.*  
@@ -141,21 +145,96 @@ Por tanto, `いちまい` (*ichimai*) significa **una hoja / una entrada**, no
 | 4 | よんまい | yonmai |
 | 5 | ごまい | gomai |
 
+### Botellas y tazas: `-hon` y `-hai`
+
+`本（ほん）` (*hon*, contador de objetos alargados) sirve para botellas.
+`杯（はい）` (*hai*, contador de tazas o vasos) cuenta las tazas o los vasos de
+una bebida. Aprende el número y el contador juntos.
+Para empezar, fíjate en cómo se pide una cantidad de dos. Puedes consultar
+las demás lecturas en la tabla de abajo.
+
+> **みず は なんぼん です か。**<br>
+> *mizu wa nanbon desu ka?*<br>
+> ¿Cuántas botellas de agua quiere?<br>
+> English: How many bottles of water would you like?
+
+> **みず を にほん ください。**<br>
+> *mizu o nihon kudasai.*<br>
+> Dos botellas de agua, por favor.<br>
+> English: Two bottles of water, please.
+
+> **コーヒー は なんばい です か。**<br>
+> *koohii wa nanbai desu ka?*<br>
+> ¿Cuántas tazas de café quiere?<br>
+> English: How many cups of coffee would you like?
+
+> **コーヒー を にはい ください。**<br>
+> *koohii o nihai kudasai.*<br>
+> Dos tazas de café, por favor.<br>
+> English: Two cups of coffee, please.
+
+En las preguntas, `は` (*wa*, tema) indica de qué bebida se habla y `か`
+(*ka*, pregunta) cierra la pregunta. En los pedidos, `を` (*o*, objeto)
+marca qué pides. La cantidad va después de ese bloque, antes de `ください`
+(*kudasai*, por favor, deme).
+
+### Otros contadores para consultar
+
+| Qué cuentas | Contador | Dos | ¿Cuántos? |
+|---|---|---|---|
+| Piezas, como manzanas | 個（こ）, *ko* | にこ, *niko* | なんこ, *nanko* |
+| Libros y cuadernos | 冊（さつ）, *satsu* | にさつ, *nisatsu* | なんさつ, *nansatsu* |
+| Vehículos y máquinas | 台（だい）, *dai* | にだい, *nidai* | なんだい, *nandai* |
+| Veces | 回（かい）, *kai* | にかい, *nikai* | なんかい, *nankai* |
+| Animales pequeños | 匹（ひき）, *hiki* | にひき, *nihiki* | なんびき, *nanbiki* |
+| Animales grandes | 頭（とう）, *tou* | にとう, *nitou* | なんとう, *nantou* |
+| Pares de zapatos o calcetines | 足（そく）, *soku* | にそく, *nisoku* | なんぞく, *nanzoku* |
+
+| Cantidad / Quantity | Piezas / Items | Botellas / Bottles | Tazas o vasos / Cups or glasses |
+|---:|---|---|---|
+| 1 | いっこ (*ikko*) | いっぽん (*ippon*) | いっぱい (*ippai*) |
+| 2 | にこ (*niko*) | にほん (*nihon*) | にはい (*nihai*) |
+| 3 | さんこ (*sanko*) | さんぼん (*sanbon*) | さんばい (*sanbai*) |
+| 4 | よんこ (*yonko*) | よんほん (*yonhon*) | よんはい (*yonhai*) |
+| 5 | ごこ (*goko*) | ごほん (*gohon*) | ごはい (*gohai*) |
+| 6 | ろっこ (*rokko*) | ろっぽん (*roppon*) | ろっぱい (*roppai*) |
+| 7 | ななこ (*nanako*) | ななほん (*nanahon*) | ななはい (*nanahai*) |
+| 8 | はっこ (*hakko*) | はっぽん (*happon*) | はっぱい (*happai*) |
+| 9 | きゅうこ (*kyuuko*) | きゅうほん (*kyuuhon*) | きゅうはい (*kyuuhai*) |
+| 10 | じゅっこ (*jukko*) | じゅっぽん (*juppon*) | じゅっぱい (*juppai*) |
+
+Fíjate en la consonante doble con 1, 6, 8 y 10 en estos tres contadores, y en
+el cambio a *bon* y *bai* con 3. La tabla muestra una forma de uso común por
+cantidad.
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| りんご を にこ ください。 | ringo o niko kudasai. | Dos manzanas, por favor. | Two apples, please. |
+| ほん を にさつ ください。 | hon o nisatsu kudasai. | Dos libros, por favor. | Two books, please. |
+| ここ に くるま が にだい あります。 | koko ni kuruma ga nidai arimasu. | Aquí hay dos coches. | There are two cars here. |
+
+`を` (*o*) marca el objeto que pides. En la última frase, `に` (*ni*) indica
+dónde están los coches y `が` (*ga*) marca qué hay. `にだい` (*nidai*, dos
+vehículos) dice cuántos coches hay.
+
 ### Pisos: `-kai` / `-gai`
 
 Para plantas de un edificio se usa `階（かい / がい）` (*kai / gai*, planta).
 Aquí hay tres cambios que merece la pena memorizar: planta 1 `いっかい`
 (*ikkai*), planta 3 `さんがい` (*sangai*) y planta 6 `ろっかい` (*rokkai*).
 
-> **ホテル の フロント は なんがい です か。**<br>
-> *hoteru no furonto wa nangai desu ka?*  
-> ¿En qué piso está la recepción del hotel?
-> English: Which floor is the hotel reception on?
+> **カフェ は なんがい です か。**<br>
+> *kafe wa nangai desu ka?*<br>
+> ¿En qué piso está la cafetería?<br>
+> English: Which floor is the café on?
 
-> **よんかい です。**<br>
-> *yonkai desu.*  
-> Está en la planta 4.
-> English: It is on the fourth floor.
+> **さんがい です。**<br>
+> *sangai desu.*<br>
+> Está en la tercera planta.<br>
+> English: It's on the third floor.
+
+`は` (*wa*) presenta la cafetería como el lugar que buscas y `か` (*ka*)
+cierra la pregunta.
 
 | Planta / Floor | Japonés | Romaji |
 |---:|---|---|
@@ -169,6 +248,10 @@ Aquí hay tres cambios que merece la pena memorizar: planta 1 `いっかい`
 | 8.º | はっかい | hakkai |
 | 9.º | きゅうかい | kyuukai |
 | 10.º | じゅっかい | jukkai |
+
+`二階（にかい）` (*nikai*, segunda planta) y `二回（にかい）` (*nikai*, dos veces)
+comparten la lectura en kana. El kanji y el contexto distinguen un piso de
+una frecuencia.
 
 ## Número, orden y posición: `ばん` (*ban*) no es `まい` (*mai*)
 
@@ -290,11 +373,62 @@ minutos), `にじゅっぷん` (*nijuppun*, veinte minutos).
 | hoy | きょう | kyou | today |
 | mañana | あした | ashita | tomorrow |
 | ayer | きのう | kinou | yesterday |
+| anteayer | おととい | ototoi | the day before yesterday |
+| pasado mañana | あさって | asatte | the day after tomorrow |
 | cada día | まいにち | mainichi | every day |
-| cada semana | まいしゅう | maishuu | every week |
 | por la mañana | あさ | asa | in the morning |
-| por la tarde | ひる | hiru | in the afternoon / daytime |
+| al mediodía / durante el día | ひる | hiru | at noon / during the day |
 | por la noche | ばん | ban | in the evening / at night |
+
+| Periodo | Japonés | Romaji | English |
+|---|---|---|---|
+| la semana pasada | せんしゅう | senshuu | last week |
+| esta semana | こんしゅう | konshuu | this week |
+| la próxima semana | らいしゅう | raishuu | next week |
+| cada semana | まいしゅう | maishuu | every week |
+| el mes pasado | せんげつ | sengetsu | last month |
+| este mes | こんげつ | kongetsu | this month |
+| el próximo mes | らいげつ | raigetsu | next month |
+| cada mes | まいつき | maitsuki | every month |
+| el año pasado | きょねん | kyonen | last year |
+| este año | ことし | kotoshi | this year |
+| el próximo año | らいねん | rainen | next year |
+| cada año | まいとし | maitoshi | every year |
+
+> **いつ しゅっぱつします か。**<br>
+> *itsu shuppatsu shimasu ka?*<br>
+> ¿Cuándo sales?<br>
+> English: When are you leaving?
+
+> **らいしゅう の げつようび に しゅっぱつします。**<br>
+> *raishuu no getsuyoubi ni shuppatsu shimasu.*<br>
+> Salgo el lunes de la semana que viene.<br>
+> English: I’m leaving on Monday next week.
+
+`か` (*ka*, pregunta) cierra la pregunta. En la respuesta, `の` (*no*, relación)
+une la semana con el día. `に` (*ni*, momento) sitúa la salida en ese lunes.
+Si solo dices `らいしゅう しゅっぱつします` (*raishuu shuppatsu shimasu*, salgo la
+semana que viene; English: I’m leaving next week), basta con `らいしゅう`.
+En [Rutina diaria](./14-rutina-diaria.md#el-patrón-que-más-usarás) tienes
+el mismo patrón con una hora concreta.
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| おととい はたらきました。 | ototoi hatarakimashita. | Anteayer trabajé. | I worked the day before yesterday. |
+| あさって ともだち と あいます。 | asatte tomodachi to aimasu. | Pasado mañana me veré con un amigo. | I'm meeting a friend the day after tomorrow. |
+| せんげつ きょうと に いきました。 | sengetsu Kyouto ni ikimashita. | El mes pasado fui a Kioto. | I went to Kyoto last month. |
+| らいねん にほんご を べんきょうします。 | rainen nihongo o benkyou shimasu. | El año que viene estudiaré japonés. | I'll study Japanese next year. |
+
+El tiempo relativo va por sí solo en estas frases. `と` (*to*) indica con
+quién te ves, `に` (*ni*) adónde fuiste y `を` (*o*) qué vas a estudiar.
+
+Estas palabras también sirven para despedirse. `また` (*mata*, de nuevo)
+acompaña al momento en que esperas volver a ver a la otra persona.
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| また あした。 | mata ashita. | Hasta mañana. | See you tomorrow. |
+| また らいしゅう。 | mata raishuu. | Hasta la semana que viene. | See you next week. |
 
 Los meses se forman con número + `がつ` (*gatsu*). Memoriza la tabla como una
 serie; julio usa `しちがつ` (*shichigatsu*), no una lectura con `nana`.

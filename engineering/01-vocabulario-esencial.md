@@ -86,5 +86,25 @@ sinónimo automático de cualquier bug pequeño.
 > Es sobre el release.
 > English: It is about the release.
 
+`の` (*no*) vincula a la persona responsable con la tarea, `は` (*wa*) la
+presenta como tema y `か` (*ka*) cierra la pregunta. `について` (*ni tsuite*,
+sobre) funciona como un bloque para indicar el asunto del que se habla.
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| うちあわせ で ようけん を かくにんします。 | uchiawase de youken o kakunin shimasu. | Revisaremos los requisitos en la reunión de coordinación. | We'll review the requirements in the coordination meeting. |
+| API の せっけい を きょうゆうします。 | eepiiai no sekkei o kyouyuu shimasu. | Compartiré el diseño de la API. | I'll share the API design. |
+| いま、API を かいはつ しています。 | ima, eepiiai o kaihatsu shite imasu. | Ahora estamos desarrollando una API. | We're developing an API now. |
+| じっそう は かんりょうしました。 | jissou wa kanryou shimashita. | La implementación ya está terminada. | The implementation is complete. |
+| サーバー で データベース の もんだい が おきました。 | saabaa de deetabeesu no mondai ga okimashita. | Ocurrió un problema de base de datos en el servidor. | A database issue occurred on the server. |
+| こきゃく に しんちょく を きょうゆうします。 | kokyaku ni shinchoku o kyouyuu shimasu. | Compartiré el avance con el cliente. | I'll share the progress with the client. |
+| クラウド で システム を テストします。 | kuraudo de shisutemu o tesuto shimasu. | Probaré el sistema en la nube. | I'll test the system in the cloud. |
+
+`で` (*de*) sitúa la acción o el problema en la reunión, el servidor o la
+nube. `の` (*no*) indica de qué es el diseño o el problema. `は` (*wa*)
+introduce el trabajo del que das el estado, y `が` (*ga*) señala qué ocurrió.
+`に` (*ni*) indica quién recibe el avance y `を` (*o*) qué revisas, desarrollas,
+compartes o pruebas.
+
 Regla práctica: al principio, entender el sustantivo clave suele bastar para
 saber si se habla de una reunión, un requisito, una tarea o una incidencia.

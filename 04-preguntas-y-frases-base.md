@@ -136,10 +136,11 @@ por la familia de otra persona. La pregunta se oye mucho en formato corto:
 | にぎやか | nigiyaka | animado, concurrido | lively |
 | ゆうめい | yuumei | famoso | famous |
 | おおきい / ちいさい | ookii / chiisai | grande / pequeño | big / small |
-| あたらしい / ふるい | atarashii / furui | nuevo / antiguo | new / old |
 
 Ante un sustantivo, `しずか` (*shizuka*, tranquilo) y `ゆうめい` (*yuumei*,
 famoso) llevan `な` (*na*), como en el ejemplo de la ciudad.
+Puedes practicar «nuevo» y «antiguo» con los
+[adjetivos cotidianos](./11-posicion-direcciones-y-adjetivos.md#adjetivos-que-más-desbloquean-situaciones).
 
 El japonés omite el sujeto cuando ya se entiende por el contexto. Por eso no
 necesitas repetir “yo”, “tú”, “él” o “ella” como en español. Aprende estas
@@ -197,6 +198,9 @@ quién hablas.
 > Mi hija acaba de nacer, pero está bien.
 > English: My daughter was just born, but she is doing well.
 
+El `が` (*ga*) de `ですが` (*desu ga*, pero) enlaza las dos ideas. Aquí
+introduce el contraste entre «acaba de nacer» y «está bien».
+
 La segunda versión es la que más probablemente oirás: la hija ya es el tema,
 así que `かのじょ` (*kanojo*, ella) no hace falta. Úsalo cuando quieras
 contrastar a dos mujeres o cuando, sin el pronombre, no esté claro quién hace
@@ -223,6 +227,17 @@ amigo/a). Ese es el patrón que conviene copiar primero.
 | どんな | donna | qué tipo de | what kind of | アイス コーヒーです (*aisu koohii desu*, café frío; **English:** iced coffee) |
 | どう | dou | cómo | how | だいじょうぶです (*daijoubu desu*, bien; **English:** it is okay) |
 | どうして | doushite | por qué | why | しごとです (*shigoto desu*, por trabajo; **English:** because of work) |
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| コーヒー と みず、どっち が いい です か。 | koohii to mizu, docchi ga ii desu ka? | ¿Qué prefieres, café o agua? | Which would you prefer, coffee or water? |
+| みず が いい です。 | mizu ga ii desu. | Prefiero agua. | I'd prefer water. |
+| どうして にほん に きました か。 | doushite Nihon ni kimashita ka? | ¿Por qué viniste a Japón? | Why did you come to Japan? |
+| しごと です。 | shigoto desu. | Por trabajo. | For work. |
+
+`と` (*to*) enumera las dos opciones y `が` (*ga*) marca la opción que se
+prefiere. `に` (*ni*) indica el destino al que llegó la persona. `か` (*ka*)
+cierra las preguntas.
 
 ## Plantillas reutilizables
 

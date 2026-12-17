@@ -58,6 +58,16 @@ Estas palabras suelen ir después de un lugar. Piensa en el patrón “X de Y”
 (*chikai*, cerca) sirve bien para contestar: `ちかいです` (*chikai desu*, está
 cerca). La pareja contraria es `とおいです` (*tooi desu*, está lejos).
 
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| こうえん は えき の うしろ です。 | kouen wa eki no ushiro desu. | El parque está detrás de la estación. | The park is behind the station. |
+| カフェ は えき と ホテル の あいだ です。 | kafe wa eki to hoteru no aida desu. | La cafetería está entre la estación y el hotel. | The café is between the station and the hotel. |
+| ゆうびんきょく は スーパー の むかい です。 | yuubinkyoku wa suupaa no mukai desu. | Correos está enfrente del supermercado. | The post office is across from the supermarket. |
+
+`は` (*wa*) presenta el lugar que quieres ubicar. `の` (*no*) une el punto
+de referencia con la posición. Para decir «entre», `と` (*to*) une los dos
+puntos de referencia antes de `の あいだ` (*no aida*, entre).
+
 ## Entender y pedir una indicación
 
 | Japonés | Romaji | Español | English |
@@ -86,6 +96,11 @@ cerca). La pareja contraria es `とおいです` (*tooi desu*, está lejos).
 > Gire a la izquierda en el semáforo, por favor.
 > English: Please turn left at the traffic light.
 
+En estas indicaciones, `を` (*o*) marca el camino que sigues o el punto
+donde giras. `に` (*ni*) indica hacia qué lado giras. En `つぎ の こうさてん`
+(*tsugi no kousaten*, el siguiente cruce), `の` (*no*) une «siguiente» con
+«cruce».
+
 > **あるいて いけます か。**<br>
 > *aruite ikemasu ka?*<br>
 > ¿Se puede ir andando?
@@ -100,6 +115,9 @@ cerca). La pareja contraria es `とおいです` (*tooi desu*, está lejos).
 > *chizu ni kaite kudasai.*<br>
 > Márquelo / escríbalo en el mapa, por favor.
 > English: Please mark it / write it on the map.
+
+Con `かいて ください` (*kaite kudasai*, escriba por favor), `に` (*ni*) señala
+la superficie donde va la marca, el mapa.
 
 `あるいて いけますか` (*aruite ikemasu ka*, ¿se puede ir andando?) es un
 bloque útil: úsalo tal cual, aunque todavía no estudies la forma que expresa
@@ -168,6 +186,18 @@ estatura usa `せが ひくい` (*se ga hikui*, ser bajo de estatura); para “b
 > *hai, sukoshi samui desu.*<br>
 > Sí, hace un poco de frío.
 > English: Yes, it is a little cold.
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| この みち は ながい です。 | kono michi wa nagai desu. | Este camino es largo. | This road is long. |
+| あの みち は みじかい です。 | ano michi wa mijikai desu. | Aquel camino es corto. | That road over there is short. |
+| この ホテル は あたらしい です。 | kono hoteru wa atarashii desu. | Este hotel es nuevo. | This hotel is new. |
+| あの ホテル は ふるい です。 | ano hoteru wa furui desu. | Aquel hotel es antiguo. | That hotel over there is old. |
+| みず は つめたい です。 | mizu wa tsumetai desu. | El agua está fría. | The water is cold. |
+
+`は` (*wa*) indica qué estás describiendo. `つめたい` (*tsumetai*, frío al
+tacto) describe el agua. `さむい` (*samui*, hace frío) describe el tiempo en
+el diálogo anterior.
 
 ## Qué sigue
 

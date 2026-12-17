@@ -130,6 +130,10 @@ perdón) cuando corresponda.
 
 ## Mini conversaciones para responder, no solo reconocer
 
+Al final de una reacción, `ね` (*ne*) invita a compartirla. En `よかったですね`
+(*yokatta desu ne*, qué bien, me alegro por ti) acompaña una buena noticia.
+En `たいへんですね` (*taihen desu ne*, vaya, qué duro) muestra empatía.
+
 > **でんしゃ が きました。**<br>
 > *densha ga kimashita.*<br>
 > Ha llegado el tren.
@@ -179,6 +183,18 @@ perdón) cuando corresponda.
 > *hontou desu ka. yokatta desu ne.*<br>
 > ¿De verdad? Qué bien, me alegro.
 > English: Really? That’s great; I’m happy for you.
+
+En «llegó el tren», `が` (*ga*) indica qué llegó. En «aprobé el examen»,
+`に` (*ni*) indica qué examen se aprobó con `ごうかくしました`
+(*goukaku shimashita*, aprobé).
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| らいしゅう かぞく と きょうと に いきます。 | raishuu kazoku to Kyouto ni ikimasu. | La semana que viene voy a Kioto con mi familia. | I'm going to Kyoto with my family next week. |
+| いい です ね。 | ii desu ne. | ¡Suena bien! | That sounds nice! |
+
+`と` (*to*) indica con quién viajas y `に` (*ni*) adónde. `ね` (*ne*) hace
+que la reacción suene como un comentario dirigido a quien te contó el plan.
 
 ## Pregunta y respuesta con contexto
 

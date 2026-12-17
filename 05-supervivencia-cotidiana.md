@@ -93,6 +93,17 @@ inglés?”), no `はなせました` (*hanasemashita*), que tiene otro tiempo.
 > Sí, entendido.
 > English: Yes, understood.
 
+En `ローマじ で かいて ください` (*roomaji de kaite kudasai*, escríbelo en romaji,
+por favor), `で` (*de*) indica el sistema de escritura que quieres que usen.
+
+| Situación | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Enseñas el menú | この メニュー を みて ください。 | kono menyuu o mite kudasai. | Mire este menú, por favor. | Please look at this menu. |
+| Pides verlo | メニュー を みせて ください。 | menyuu o misete kudasai. | Muéstreme el menú, por favor. | Please show me the menu. |
+
+En ambas frases, `を` (*o*) marca el objeto. El verbo indica si le pides a
+la otra persona que lo mire o que te lo muestre.
+
 ## Necesidades simples
 
 > **トイレ は どこ です か。**<br>

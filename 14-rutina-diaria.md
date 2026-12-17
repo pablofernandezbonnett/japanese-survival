@@ -11,9 +11,23 @@ frases reales; no intentes describir cada minuto del día.
 > Cada día me levanto a las siete.<br>
 > English: I get up at seven every day.
 
-`に` marca la hora concreta de una acción. `まいにち` (*mainichi*, cada día)
-da la idea de hábito. Para una franja, usa `から` (*kara*, desde) y `まで`
-(*made*, hasta).
+`に` (*ni*, momento) marca la hora concreta de una acción. `まいにち`
+(*mainichi*, cada día) ya indica la frecuencia y va por sí solo. El mismo
+patrón funciona con `まいあさ` (*maiasa*, cada mañana).
+
+> **まいあさ なんじ に コーヒー を のみます か。**<br>
+> *maiasa nanji ni koohii o nomimasu ka?*<br>
+> ¿A qué hora tomas café cada mañana?<br>
+> English: What time do you drink coffee every morning?
+
+> **まいあさ はちじ に コーヒー を のみます。**<br>
+> *maiasa hachiji ni koohii o nomimasu.*<br>
+> Cada mañana tomo café a las ocho.<br>
+> English: I drink coffee at eight every morning.
+
+`に` acompaña a la hora, tanto al preguntar como al responder. `を` (*o*,
+objeto) marca qué bebes y `か` (*ka*, pregunta) cierra la pregunta. Para una
+franja, usa `から` (*kara*, desde) y `まで` (*made*, hasta).
 
 > **くじ から ごじ まで はたらきます。**<br>
 > *kuji kara goji made hatarakimasu.*<br>
@@ -57,6 +71,38 @@ que lo sitúe: `きょう` (*kyou*, hoy), `あした` (*ashita*, mañana) o `し
 (*shuumatsu*, fin de semana). No llames “rutina” a un plan puntual solo porque
 lleva una hora.
 
+## Partes del día y comidas
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| 朝（あさ） | asa | mañana, parte del día | morning |
+| 昼（ひる） | hiru | mediodía / durante el día | noon / daytime |
+| 夕方（ゆうがた） | yuugata | final de la tarde | late afternoon / early evening |
+| 晩（ばん） | ban | tarde-noche | evening |
+| 夜（よる） | yoru | noche | night |
+| 今朝（けさ） | kesa | esta mañana | this morning |
+| 今晩（こんばん） / 今夜（こんや） | konban / kon'ya | esta noche | tonight |
+| 毎朝（まいあさ） / 毎晩（まいばん） | maiasa / maiban | cada mañana / cada noche | every morning / every evening |
+
+`ご飯（ごはん）` (*gohan*, arroz cocido o comida) aparece en estos nombres
+de comidas. Aprende cada nombre como un bloque.
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| 朝ご飯（あさごはん） | asagohan | desayuno | breakfast |
+| 昼ご飯（ひるごはん） | hirugohan | almuerzo | lunch |
+| 晩ご飯（ばんごはん） / 夜ご飯（よるごはん） | bangohan / yorugohan | cena | dinner |
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| けさ パン を たべました。 | kesa pan o tabemashita. | Esta mañana comí pan. | I ate bread this morning. |
+| こんばん うち で ばんごはん を たべます。 | konban uchi de bangohan o tabemasu. | Esta noche ceno en casa. | I'm having dinner at home tonight. |
+| まいばん おんがく を ききます。 | maiban ongaku o kikimasu. | Escucho música cada noche. | I listen to music every evening. |
+
+`けさ` (*kesa*, esta mañana), `こんばん` (*konban*, esta noche) y `まいばん`
+(*maiban*, cada noche) sitúan las acciones por sí solos. `で` (*de*) marca
+dónde cenas y `を` (*o*) qué comes o escuchas.
+
 ## Preguntar y responder
 
 > **なんじ に おきます か。**<br>
@@ -74,10 +120,20 @@ lleva una hora.
 > ¿Qué haces cada día?<br>
 > English: What do you do every day?
 
-> **にほんご を べんきょうします。**<br>
-> *nihongo o benkyou shimasu.*<br>
-> Estudio japonés.<br>
-> English: I study Japanese.
+> **へや を そうじします。**<br>
+> *heya o souji shimasu.*<br>
+> Limpio mi habitación.<br>
+> English: I clean my room.
+
+También puedes decir qué haces cada semana.
+
+> **まいしゅう うち で せんたくします。**<br>
+> *maishuu uchi de sentaku shimasu.*<br>
+> Cada semana hago la colada en casa.<br>
+> English: I do laundry at home every week.
+
+`を` (*o*) marca lo que limpias y `で` (*de*) indica dónde haces la colada.
+`まいしゅう` (*maishuu*, cada semana) ya indica la frecuencia.
 
 ## Día de descanso y trabajo
 
@@ -113,7 +169,6 @@ lleva una hora.
 
 | Japonés | Romaji | Español | English |
 |---|---|---|---|
-| まいあさ / まいばん | maiasa / maiban | cada mañana / cada noche | every morning / every night |
 | まいしゅう | maishuu | cada semana | every week |
 | いつも / ときどき | itsumo / tokidoki | siempre o normalmente / a veces | always or usually / sometimes |
 | せんしゅう / らいしゅう | senshuu / raishuu | la semana pasada / la próxima | last week / next week |

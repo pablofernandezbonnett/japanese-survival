@@ -142,10 +142,41 @@ alguien puede hablar ahora, usa `はなせますか` (*hanasemasu ka*).
 > ¿Qué harás mañana?
 > English: What will you do tomorrow?
 
-> **にほんご を べんきょう します。**<br>
-> *nihongo o benkyou shimasu.*<br>
-> Estudiaré japonés.
-> English: I will study Japanese.
+> **ほん を よみます。**<br>
+> *hon o yomimasu.*<br>
+> Leeré un libro.<br>
+> English: I'll read a book.
+
+`を` (*o*) marca lo que vas a leer. «Mañana», en la pregunta, ya sitúa la
+acción en el futuro.
+
+## Practica con palabras que ya conoces
+
+Di cada frase en japonés y explica qué marca cada partícula. Usa el tiempo
+de la frase para decidir la forma del verbo.
+
+1. Mañana trabajo.
+2. Estudio japonés todos los días.
+3. Ayer no trabajé.
+4. Mañana tengo el día libre.
+5. En casa bebo café.
+6. Tres entradas, por favor.
+7. Somos dos personas.
+
+<details>
+<summary>Soluciones</summary>
+
+| Japonés | Romaji | Español | English | Cómo se construye |
+|---|---|---|---|---|
+| あした はたらきます。 | ashita hatarakimasu. | Mañana trabajo. | I'm working tomorrow. | `あした` sitúa en el futuro la forma cortés no pasada. |
+| まいにち にほんご を べんきょうします。 | mainichi nihongo o benkyou shimasu. | Estudio japonés todos los días. | I study Japanese every day. | `まいにち` indica el hábito y `を` (*o*) marca lo que estudio. |
+| きのう はたらきませんでした。 | kinou hatarakimasen deshita. | Ayer no trabajé. | I didn't work yesterday. | `きのう` sitúa la acción en el pasado y el verbo lleva la forma negativa pasada. |
+| あした は やすみ です。 | ashita wa yasumi desu. | Mañana tengo el día libre. | Tomorrow is my day off. | `は` (*wa*) presenta el día del que voy a hablar. |
+| うち で コーヒー を のみます。 | uchi de koohii o nomimasu. | En casa bebo café. | I drink coffee at home. | `で` (*de*) marca dónde bebo y `を` (*o*) qué bebo. |
+| チケット を さんまい ください。 | chiketto o sanmai kudasai. | Tres entradas, por favor. | Three tickets, please. | `を` (*o*) marca lo que pido y `さんまい` (*sanmai*, tres unidades planas) indica la cantidad. |
+| ふたり です。 | futari desu. | Somos dos personas. | There are two of us. | En un restaurante, `ふたり` ya da el número de personas del grupo. |
+
+</details>
 
 ## Qué falta, pero puede esperar
 

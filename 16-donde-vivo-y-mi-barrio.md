@@ -18,7 +18,7 @@ solo uno o dos sitios cercanos; un mapa y un gesto hacen el resto.
 
 `すんでいる ところ` (*sunde iru tokoro*) significa literalmente “el lugar en
 el que vivo” y es un buen título de tema. Para contestar, la forma corta y
-natural es `Xに すんでいます`.
+natural es `Xに すんでいます`. `に` (*ni*) marca el lugar donde vives.
 
 | Japonés | Romaji | Español | English |
 |---|---|---|---|
@@ -27,6 +27,15 @@ natural es `Xに すんでいます`.
 | へや | heya | habitación | room |
 | まち | machi | ciudad / barrio | town / neighbourhood |
 | ちかく | chikaku | cerca de / alrededores | near |
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| えき の ちかく の アパート に すんでいます。 | eki no chikaku no apaato ni sunde imasu. | Vivo en un apartamento cerca de la estación. | I live in an apartment near the station. |
+| へや に ほん が あります。 | heya ni hon ga arimasu. | Hay libros en la habitación. | There are books in the room. |
+
+En la primera frase, el primer `の` (*no*) une la estación con sus alrededores
+y el segundo ubica el apartamento en esa zona. `に` (*ni*) indica dónde vives
+o dónde están los libros. `が` (*ga*) indica qué hay en la habitación.
 
 ## Qué hay en el barrio
 
@@ -49,10 +58,24 @@ te evita decir que una estación “vive” en tu barrio.
 > Hay un *konbini* cerca de mi casa.<br>
 > English: There is a convenience store near my home.
 
+`の` (*no*) une la casa con sus alrededores, `に` (*ni*) marca dónde está
+el *konbini* y `が` (*ga*) marca qué hay allí. Mira cómo cambia `に` cuando
+hablas de ir o de esperar en el mismo sitio en
+[Partículas de supervivencia](./13-particulas-de-supervivencia.md#en-la-estación-destino-acción-y-qué-hay).
+
 > **こうえん は えき の ちかく です。**<br>
 > *kouen wa eki no chikaku desu.*<br>
 > El parque está cerca de la estación.<br>
 > English: The park is near the station.
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| えき の ちかく に びょういん と ゆうびんきょく が あります。 | eki no chikaku ni byouin to yuubinkyoku ga arimasu. | Cerca de la estación hay un hospital y una oficina de correos. | There's a hospital and a post office near the station. |
+| スーパー の となり に カフェ が あります。 | suupaa no tonari ni kafe ga arimasu. | Al lado del supermercado hay una cafetería. | There's a café next to the supermarket. |
+| こうえん に こども が います。 | kouen ni kodomo ga imasu. | Hay niños en el parque. | There are children in the park. |
+
+`と` (*to*) une los dos lugares que hay cerca de la estación. `に` marca
+el sitio y `が` lo que hay, también cuando usamos `います` para los niños.
 
 ## Distancia que puedes decir sin precisión falsa
 

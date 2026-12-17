@@ -12,17 +12,14 @@ Al funcionar como partículas, **は** (*wa*, tema) se pronuncia *wa*, **を**
 | Partícula | Romaji | Para qué sirve | Ejemplo | English |
 |---|---|---|---|---|
 | は | wa | tema: “en cuanto a…” | わたしは パブロです (*watashi wa Paburo desu*, soy Pablo) | topic: “as for…”; “I am Pablo.” |
-| が | ga | lo que gusta o lo que destaca | ねこが すきです (*neko ga suki desu*, me gustan los gatos) | what is liked or emphasised; “I like cats.” |
+| が | ga | lo que gusta o lo que hay en un lugar | ねこが すきです (*neko ga suki desu*, me gustan los gatos) | what is liked or what is present; “I like cats.” |
 | を | o | cosa sobre la que haces una acción | コーヒーを おねがいします (*koohii o onegaishimasu*, un café, por favor) | direct object; “A coffee, please.” |
-| に | ni | destino, momento o persona receptora | はちじに しゅっぱつします (*hachiji ni shuppatsu shimasu*, salgo a las ocho) | destination, time, or recipient; “I leave at eight.” |
+| に | ni | destino, momento, lugar donde algo está o persona receptora | はちじに しゅっぱつします (*hachiji ni shuppatsu shimasu*, salgo a las ocho) | destination, time, location of something, or recipient; “I leave at eight.” |
 | で | de | lugar donde haces algo o medio | レストランで たべます (*resutoran de tabemasu*, como en el restaurante) | place of action or means; “I eat at the restaurant.” |
 | の | no | relación, posesión o “de” | わたしの かばん (*watashi no kaban*, mi bolso) | relation, possession, or “of”; “my bag” |
 
-No busques todavía una definición perfecta de **が** (*ga*). Para empezar,
-memoriza **Xが すきです** (*X ga suki desu*, me gusta X) como un bloque. Para una
-acción, recuerda el contraste útil: **えきに いきます** (*eki ni ikimasu*, voy a
-la estación) indica destino; **えきで まちます** (*eki de machimasu*, espero en la
-estación) indica dónde ocurre la acción.
+Con **X が すきです** (*X ga suki desu*, me gusta X), **が** (*ga*) marca
+lo que te gusta. En el ejemplo de la tabla, son los gatos.
 
 > **なに を のみます か。**<br>
 > *nani o nomimasu ka?*<br>
@@ -44,7 +41,35 @@ estación) indica dónde ocurre la acción.
 > Es mi bolso.
 > English: It is my bag.
 
+## En la estación: destino, acción y qué hay
+
+Fíjate en el verbo para elegir la partícula que sigue al lugar.
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| あした えき **に** いきます。 | ashita eki ni ikimasu. | Mañana voy a la estación. | I'm going to the station tomorrow. |
+| えき **で** ともだち **を** まちます。 | eki de tomodachi o machimasu. | Espero a un amigo en la estación. | I'm waiting for a friend at the station. |
+| えき **に** コンビニ **が** あります。 | eki ni konbini ga arimasu. | Hay un konbini en la estación. | There's a convenience store at the station. |
+
+- Al **ir**, `に` (*ni*, destino) marca adónde vas. `あした` (*ashita*, mañana)
+  ya indica cuándo.
+- Al **esperar**, `で` (*de*, lugar de la acción) marca dónde esperas y `を`
+  (*o*, objeto) marca a quién esperas.
+- Al decir **qué hay**, `に` (*ni*, lugar) marca dónde está la tienda y `が`
+  (*ga*, lo que hay) marca qué hay allí. Con `あります` (*arimasu*, hay / está),
+  puedes reutilizar el patrón para cosas y lugares del
+  [barrio](./16-donde-vivo-y-mi-barrio.md#qué-hay-en-el-barrio).
+
 ## Ir, venir y hacer algo con alguien
+
+> **バス で えき に いきます。**<br>
+> *basu de eki ni ikimasu.*<br>
+> Voy a la estación en autobús.<br>
+> English: I go to the station by bus.
+
+`で` (*de*, medio) indica cómo vas y `に` (*ni*, destino) indica adónde vas.
+El mismo uso de `で` aparece al preguntar si puedes pagar
+[con tarjeta](./06-pedir-comprar-comer.md#cantidad-precio-y-pago).
 
 | Partícula | Romaji | Uso práctico | Ejemplo | English |
 |---|---|---|---|---|
@@ -114,6 +139,10 @@ y **なんじから** (*nanji kara*, desde qué hora) se detallan en
 | だけ | dake | solo / solamente | これだけで おねがいします (*kore dake de onegaishimasu*, solo esto, por favor) | only / just; “Just this, please.” |
 | や | ya | lista abierta: “X, Y y cosas así” | りんごや バナナ (*ringo ya banana*, manzanas, plátanos y cosas así) | open list: “X, Y, and things like that”; “apples, bananas, and so on” |
 | など | nado | etcétera / entre otras cosas | くだものなど (*kudamono nado*, frutas, etcétera) | etcetera / among other things; “fruit, etc.” |
+
+En `これだけで おねがいします` (*kore dake de onegaishimasu*, solo esto, por
+favor), `だけ` (*dake*) limita el pedido a «esto» y `で` (*de*) presenta esa
+opción como suficiente.
 
 **と** (*to*, y) enumera una lista cerrada: **りんごと バナナ** (*ringo to banana*,
 manzanas y plátanos). **や** (*ya*, y cosas así) deja abierta la lista:

@@ -29,15 +29,26 @@ necesitas precisar género o número.
 > Tengo una hermana mayor.<br>
 > English: I have an older sister.
 
+`は` (*wa*) presenta a la persona de la que hablas, en este caso tú. Con
+`います` (*imasu*, hay / está), `が` (*ga*) marca a la persona que forma
+parte de tu familia, en este caso tu hermana mayor.
+
 > **おかあさん は おげんき です か。**<br>
 > *okaasan wa ogenki desu ka?*<br>
 > ¿Su madre está bien?<br>
 > English: Is your mother well?
 
-Una idea débil sería usar siempre `おかあさん` para hablar de tu madre. En
-clase te entenderán, pero `はは` es la opción segura al hablar de la tuya;
-`おかあさん` se reserva para la madre de la otra persona o para dirigirte a una
-madre.
+Al hablar con alguien de fuera de tu familia, usa `はは` (*haha*, mi madre)
+para hablar de tu madre y `おかあさん` (*okaasan*, su madre) para preguntar
+por la de la otra persona. Puedes practicar la misma diferencia con el padre.
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| おとうさん は おげんき です か。 | otousan wa ogenki desu ka? | ¿Su padre está bien? | Is your father well? |
+| はい、ちち は げんき です。 | hai, chichi wa genki desu. | Sí, mi padre está bien. | Yes, my father is well. |
+
+`は` (*wa*) señala de quién hablas en ambos turnos. `か` (*ka*) convierte
+el primer turno en pregunta.
 
 ## Cuántas personas hay
 
@@ -77,6 +88,10 @@ Fuera de ese contexto, deja que la otra persona saque el tema.
 > *kazoku wa sannin desu. tsuma to musume ga imasu.*<br>
 > Somos tres en mi familia. Tengo esposa e hija.<br>
 > English: There are three people in my family. I have a wife and a daughter.
+
+`は` (*wa*) presenta la familia como tema. `と` (*to*) une a la esposa y la
+hija en una lista, y `が` (*ga*) marca a ambas personas con `います`
+(*imasu*, hay / está).
 
 Si no quieres dar detalles, `かぞくは さんにんです` ya es una respuesta
 completa. La información personal es opcional, no un ejercicio de precisión.

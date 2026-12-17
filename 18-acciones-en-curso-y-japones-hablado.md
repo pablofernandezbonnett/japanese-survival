@@ -25,7 +25,7 @@ se contrae con frecuencia a `てる`.
 > English: Both people are sleeping.
 
 `ふたり` (*futari*) es “dos personas”; `ふたり とも` (*futari tomo*) añade la
-idea de “los dos / ambos”. Consulta también [Números, hora y fecha](./03-numeros-hora-fecha.md#personas-nin).
+idea de “los dos / ambos”. Consulta también [Números, hora y fecha](./03-numeros-hora-fecha.md#personas--nin).
 
 Regla útil: empieza usando `Vています` con desconocidos y reconoce `Vてる` al
 escuchar. No conviertas automáticamente todos los verbos con `-ている` en
@@ -50,6 +50,18 @@ suenan igual: el contexto aclara si alguien debe venir o ponerse una prenda.
 `切って` aparece, por ejemplo, al cocinar; consulta [Pedir, comprar, comer y
 hablar de comida](./06-pedir-comprar-comer.md#acciones-de-una-receta-mínima).
 
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| この おんがく を きいて ください。 | kono ongaku o kiite kudasai. | Escuche esta música, por favor. | Please listen to this music. |
+| ここ に きて ください。 | koko ni kite kudasai. | Venga aquí, por favor. | Please come here. |
+| やさい を きって ください。 | yasai o kitte kudasai. | Corte las verduras, por favor. | Please cut the vegetables. |
+| この Tシャツ を きて ください。 | kono tiishatsu o kite kudasai. | Póngase esta camiseta, por favor. | Please put on this T-shirt. |
+| ゆうびんきょく で きって を かいます。 | yuubinkyoku de kitte o kaimasu. | Compro sellos en correos. | I buy stamps at the post office. |
+
+`に` (*ni*) señala adónde tiene que venir la persona y `で` (*de*) dónde
+compras. `を` (*o*) marca lo que escuchas, cortas, te pones o compras. Fíjate
+en qué palabra aparece antes de `を` para distinguir los significados.
+
 ## Tres bloques cotidianos
 
 Apréndelos como expresiones completas. Son útiles para reconocer conversación
@@ -67,6 +79,8 @@ profesorado o en un primer contacto laboral.
 > *toriaezu, koko de machimasu.*<br>
 > Por ahora, esperaré aquí.<br>
 > English: For now, I will wait here.
+
+`で` (*de*) marca el sitio donde esperarás.
 
 `つかれた` tiene forma de pasado, pero en una conversación cotidiana suele ser
 la manera natural de decir que ahora te sientes cansado. `めっちゃ` intensifica

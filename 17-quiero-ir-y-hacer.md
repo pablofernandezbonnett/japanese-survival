@@ -37,10 +37,10 @@ de una forma verbal se escribe unido: `ikitai`, `tabetai`, `shitai`.
 > ¿Adónde quieres ir?<br>
 > English: Where do you want to go?
 
-> **きょうと に いきたい です。**<br>
-> *Kyouto ni ikitai desu.*<br>
-> Quiero ir a Kioto.<br>
-> English: I want to go to Kyoto.
+> **とうきょう に いきたい です。**<br>
+> *Toukyou ni ikitai desu.*<br>
+> Quiero ir a Tokio.<br>
+> English: I want to go to Tokyo.
 
 > **だれ と いきたい です か。**<br>
 > *dare to ikitai desu ka?*<br>
@@ -71,6 +71,20 @@ de una forma verbal se escribe unido: `ikitai`, `tabetai`, `shitai`.
 > *yama ni noboritai desu.*<br>
 > Quiero subir a la montaña / hacer montañismo.<br>
 > English: I want to climb a mountain.
+
+`と` (*to*) indica con quién quieres ir. En «comida japonesa», `の` (*no*)
+relaciona la comida con Japón, y `を` (*o*) marca lo que quieres comer.
+`に` (*ni*) indica adónde quieres ir o qué montaña quieres subir.
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| うち で ほん を よみたい です。 | uchi de hon o yomitai desu. | Quiero leer un libro en casa. | I want to read a book at home. |
+| コーヒー を のみたい です。 | koohii o nomitai desu. | Quiero tomar café. | I want to drink coffee. |
+| ともだち と うたいたい です。 | tomodachi to utaitai desu. | Quiero cantar con un amigo. | I want to sing with a friend. |
+| こうえん で こども と あそびたい です。 | kouen de kodomo to asobitai desu. | Quiero jugar con mi hijo en el parque. | I want to play with my child in the park. |
+
+`で` (*de*) marca dónde quieres hacer la actividad. `を` (*o*) indica qué
+quieres leer o beber, y `と` (*to*) con quién quieres cantar o jugar.
 
 ## Límite útil: tu deseo, no una suposición sobre otra persona
 

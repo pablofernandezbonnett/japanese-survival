@@ -75,6 +75,19 @@ y `リリース` (*ririisu*, release).
 > Ahora lo estoy comprobando.
 > English: I am checking it now.
 
+Con `たいおうします` (*taiou shimasu*, atender / gestionar), `に` (*ni*) marca
+el asunto que atiendes. En «¿Hay algún problema?», `は` (*wa*) presenta el
+problema como el tema de la pregunta.
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| テスト で ふぐあい が みつかりました。 | tesuto de fuguai ga mitsukarimashita. | Se detectó un fallo durante las pruebas. | A bug was found during testing. |
+| いま、げんいん を ちょうさ しています。 | ima, gen'in o chousa shite imasu. | Ahora estamos investigando la causa. | We're investigating the cause now. |
+| この ふぐあい に たいおうします。 | kono fuguai ni taiou shimasu. | Me haré cargo de este fallo. | I'll handle this bug. |
+
+`で` (*de*) sitúa el hallazgo en las pruebas y `が` (*ga*) marca qué se
+encontró. `を` (*o*) marca qué investigas: la causa.
+
 `たいおうします` (*taiou shimasu*) promete que atenderás el asunto, no que ya
 esté solucionado. Tras actuar, di qué hiciste y qué falta: investigar,
 corregir, probar o desplegar.
@@ -87,6 +100,14 @@ corregir, probar o desplegar.
 | corregido | 修正済み（しゅうせいずみ） | shuusei-zumi | cambio aplicado | fixed |
 | probado | テスト済み（テストずみ） | tesuto-zumi | prueba completada | tested |
 | desplegado | リリース済み（リリースずみ） | ririisu-zumi | release realizado | released / deployed |
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| げんいん は ちょうさちゅう です。 | gen'in wa chousa-chuu desu. | La causa está en investigación. | The cause is under investigation. |
+| この ふぐあい は しゅうせいずみ です。 | kono fuguai wa shuusei-zumi desu. | Este fallo ya está corregido. | This bug has been fixed. |
+
+`は` (*wa*) indica de qué das el estado. `中（ちゅう）` (*chuu*) indica que el
+trabajo sigue en curso. `済み（ずみ）` (*zumi*) indica que ese paso ya se completó.
 
 Regla práctica: usa el estado más preciso que puedas defender. Es mejor decir
 “investigando” que afirmar “sin problema” antes de verificarlo.

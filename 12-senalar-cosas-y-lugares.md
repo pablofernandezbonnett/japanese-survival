@@ -37,6 +37,20 @@ Para pedir señalando, usa el bloque que ya aparece en
 [Pedir, comprar y comer](./06-pedir-comprar-comer.md): `これをください`
 (*kore o kudasai*, esto, por favor).
 
+> **あれ は なん です か。**<br>
+> *are wa nan desu ka?*<br>
+> ¿Qué es aquello?<br>
+> English: What's that over there?
+
+> **ホテル です。**<br>
+> *hoteru desu.*<br>
+> Es un hotel.<br>
+> English: It's a hotel.
+
+`は` (*wa*) presenta lo que señalas a lo lejos y `か` (*ka*) cierra la
+pregunta. Si ya sabes que es un hotel, puedes decir `あの ホテル` (*ano hoteru*,
+aquel hotel).
+
 ## Antes de un nombre
 
 `これ` (*kore*, esto) va solo. Si después dices el nombre, usa `この`
@@ -58,6 +72,17 @@ Para pedir señalando, usa el bloque que ya aparece en
 > *kono menyuu ga ii desu.*<br>
 > Prefiero este menú / este menú está bien.
 > English: I prefer this menu / this menu is good.
+
+Aquí `が` (*ga*) marca la opción que se prefiere. La pregunta pide
+identificarla y la respuesta elige este menú. `か` (*ka*) cierra la pregunta.
+
+> **その メニュー を みせて ください。**<br>
+> *sono menyuu o misete kudasai.*<br>
+> Muéstreme ese menú, por favor.<br>
+> English: Please show me that menu.
+
+`その` (*sono*, ese) va delante del menú que tiene la otra persona. `を`
+(*o*) marca lo que le pides que te muestre.
 
 No digas `これ メニュー` (*kore menyuu*): `これ` (*kore*, esto) ya ocupa el
 lugar del nombre. Di `この メニュー` (*kono menyuu*, este menú).
@@ -90,6 +115,15 @@ lugar del nombre. Di `この メニュー` (*kono menyuu*, este menú).
 > *hai, ii desu.*<br>
 > Sí, aquí está bien.
 > English: Yes, it is okay here.
+
+En `ここ で いい です か` (*koko de ii desu ka?*, ¿aquí está bien?), `で`
+(*de*) presenta el lugar que propones. Si pides que alguien espere en un
+sitio, `で` indica dónde ocurre esa acción.
+
+> **そこ で まって ください。**<br>
+> *soko de matte kudasai.*<br>
+> Espere ahí, por favor.<br>
+> English: Please wait there.
 
 ## Regla corta para no mezclarlo
 

@@ -65,6 +65,14 @@ También existen los cambios de sonido: `ガ ga`, `ザ za`, `ダ da`, `バ ba`,
 > Está allí.
 > English: It is over there.
 
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| タクシー で ホテル に いきます。 | takushii de hoteru ni ikimasu. | Voy al hotel en taxi. | I'm going to the hotel by taxi. |
+| ビール を ください。 | biiru o kudasai. | Una cerveza, por favor. | A beer, please. |
+
+`で` (*de*) indica el medio de transporte y `に` (*ni*) el destino.
+En el pedido, `を` (*o*) marca la bebida que pides.
+
 ## Cuidado útil
 
 No todo katakana es idéntico a la palabra original. Por ejemplo, `マンション`

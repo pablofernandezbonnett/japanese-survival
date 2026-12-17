@@ -92,6 +92,15 @@ lejos). Para posiciones, cruces y frases completas de indicación, sigue con
 > Es la vía 3.
 > English: It is platform 3.
 
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| バス の のりば は どこ です か。 | basu no noriba wa doko desu ka? | ¿Dónde se toma el autobús? | Where do I board the bus? |
+| さんばん ホーム で まちます。 | sanban hoomu de machimasu. | Espero en el andén tres. | I'll wait on platform three. |
+
+`の` (*no*) especifica de qué transporte es el lugar de embarque. `は`
+(*wa*) presenta ese lugar como tema y `か` (*ka*) cierra la pregunta.
+En la segunda frase, `で` (*de*) indica dónde esperas.
+
 ## Contar un viaje que ya hiciste
 
 Para relatar un viaje, separa tres datos: **a dónde**, **en qué medio** y
@@ -131,6 +140,15 @@ La idea débil es memorizar `で いきました` como si significara por sí so
 en autobús). Para el destino, `きょうとに いきました` y `きょうとへ いきました`
 funcionan; usa `に` como opción por defecto, igual que en las demás notas.
 
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| じてんしゃ で スーパー に いきます。 | jitensha de suupaa ni ikimasu. | Voy al supermercado en bicicleta. | I go to the supermarket by bicycle. |
+| ふね で にほん に きました。 | fune de Nihon ni kimashita. | Vine a Japón en barco. | I came to Japan by boat. |
+| かぞく と ひこうき で きました。 | kazoku to hikouki de kimashita. | Vine en avión con mi familia. | I came by plane with my family. |
+
+`で` (*de*) indica el medio, `に` (*ni*) el destino y `と` (*to*) con quién
+viajas. Puedes combinar esos bloques en una misma frase.
+
 > **がまごおり に いきました。**<br>
 > *Gamagoori ni ikimashita.*<br>
 > Fui a Gamagori.
@@ -154,7 +172,7 @@ quieres decir que fuiste a Gamagori. La forma pasada `いきました` se explic
 > English: It is on the second floor.
 
 La tabla completa de pisos y sus pronunciaciones especiales está en
-[Números, hora y fecha](./03-numeros-hora-fecha.md#pisos--kai--gai).
+[Números, hora y fecha](./03-numeros-hora-fecha.md#pisos--kai---gai).
 
 > **ここ まで おねがいします。**<br>
 > *koko made onegaishimasu.*  
@@ -167,6 +185,9 @@ Muestra el mapa al decirlo. `まで` (*made*) significa “hasta”.
 > *yoyaku ga arimasu.*  
 > Tengo una reserva.
 > English: I have a reservation.
+
+Con `あります` (*arimasu*, hay / tengo), `が` (*ga*) marca lo que tienes,
+en este caso la reserva.
 
 > **おなまえ は。**<br>
 > *onamae wa?*  

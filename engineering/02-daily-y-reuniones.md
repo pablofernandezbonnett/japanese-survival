@@ -35,8 +35,16 @@ Estas frases son cortas y prudentes.
 
 > **あした まで に かくにんします。**<br>
 > *ashita made ni kakunin shimasu.*<br>
-> Lo confirmaré antes de mañana.
+> Lo comprobaré para mañana.
 > English: I will check it by tomorrow.
+
+`まで に` (*made ni*, para) marca el plazo para completar una acción. Con
+`まで` (*made*, hasta), das la hora hasta la que continúa una actividad.
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| ごじ まで に しよう を かくにんします。 | goji made ni shiyou o kakunin shimasu. | Revisaré la especificación para las cinco. | I'll check the specification by five. |
+| ごじ まで テスト します。 | goji made tesuto shimasu. | Haré pruebas hasta las cinco. | I'll test until five. |
 
 > **この しよう を かくにん できます か。**<br>
 > *kono shiyou o kakunin dekimasu ka?*<br>
@@ -51,6 +59,8 @@ Estas frases son cortas y prudentes.
 La última respuesta no significa “está aprobado”. Significa que has recibido
 la petición y vas a comprobarlo. Es más segura que afirmar algo que aún no has
 verificado.
+
+`を` (*o*) señala lo que compruebas, en este caso la especificación.
 
 ## Pedir claridad y compartir el estado
 
@@ -78,6 +88,16 @@ verificado.
 > *hai, kakunin shite kara kyouyuu shimasu.*<br>
 > Sí, lo compartiré después de comprobarlo.
 > English: Yes, I will share it after checking it.
+
+Con `て から` (*te kara*, después de), la acción en forma `-te` ocurre
+primero. Aquí compruebas la información y después la compartes.
+
+> **テスト して から、しんちょく を きょうゆうします。**<br>
+> *tesuto shite kara, shinchoku o kyouyuu shimasu.*<br>
+> Después de hacer las pruebas, compartiré el avance.<br>
+> English: I'll share the progress after testing.
+
+`を` (*o*) marca qué compartes, el avance.
 
 ## Respuestas de estado que debes usar con cuidado
 

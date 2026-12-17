@@ -45,6 +45,18 @@ ser arroz cocido o una comida.
 | すいとう | suitou | cantimplora / botella reutilizable | reusable water bottle |
 | たかい / やすい | takai / yasui | caro / barato | expensive / cheap |
 
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| かさ は どこ です か。 | kasa wa doko desu ka? | ¿Dónde están los paraguas? | Where are the umbrellas? |
+| さいふ や ゆびわ を さがしています。 | saifu ya yubiwa o sagashite imasu. | Estoy buscando cosas como carteras y anillos. | I'm looking for things like wallets and rings. |
+| この すいとう を みせて ください。 | kono suitou o misete kudasai. | Muéstreme esta cantimplora, por favor. | Please show me this water bottle. |
+| この くつ と ズボン は いくら です か。 | kono kutsu to zubon wa ikura desu ka? | ¿Cuánto cuestan estos zapatos y los pantalones? | How much are these shoes and the trousers? |
+| この Tシャツ は やすい です。 | kono tiishatsu wa yasui desu. | Esta camiseta es barata. | This T-shirt is cheap. |
+
+`は` (*wa*) presenta el artículo del que hablas y `を` (*o*) lo que buscas
+o pides ver. `や` (*ya*) da ejemplos de lo que buscas; `と` (*to*) enumera
+los dos artículos cuyo precio quieres saber. `か` (*ka*) cierra la pregunta.
+
 > **これ は いくら です か。**<br>
 > *kore wa ikura desu ka?*<br>
 > ¿Cuánto cuesta esto?
@@ -69,6 +81,9 @@ ser arroz cocido o una comida.
 > *koohii o onegaishimasu.*  
 > Un café, por favor.
 > English: A coffee, please.
+
+Con `X に します` (*X ni shimasu*, me quedo con X), `に` (*ni*) marca la
+opción que eliges. En los pedidos de arriba, `を` (*o*) marca qué pides.
 
 `ください` (*kudasai*) y `おねがいします` (*onegaishimasu*) son opciones amables.
 Para empezar, usa una de las dos; no hace falta combinarlas en cada frase.
@@ -116,6 +131,9 @@ algunas cafeterías usan `S`, `M`, `L` y otras `R`, `L`.
 `店内（てんない）` (*tennai*) significa dentro del local y `お持ち帰り
 （おもちかえり）` (*omochikaeri*) significa para llevar. En algunos sitios
 también oirás `テイクアウト` (*teikuauto*, takeout).
+
+En `X で おねがいします` (*X de onegaishimasu*, X, por favor), `で` (*de*)
+presenta la opción que pides, como el tamaño M o el servicio para llevar.
 
 ## Preguntas automáticas de caja
 
@@ -183,6 +201,9 @@ En cafeterías, supermercados y tiendas oirás estas preguntas. Responder con
 > *hai, tsukaemasu.*  
 > Sí, se puede usar.
 > English: Yes, you can.
+
+`で` (*de*) marca el medio de pago, la tarjeta. `か` (*ka*) cierra la
+pregunta.
 
 Para contar, el número cambia según el tipo de cosa. La guía de `-tsu`,
 entradas (`-mai`), personas y pisos está en
@@ -254,6 +275,16 @@ conjugar un verbo nuevo para cada ingrediente.
 | pelar | たまねぎを むきます | tamanegi o mukimasu | pelo una cebolla |
 | cocinar / hacer | カレーを つくります | karee o tsukurimasu | hago curry |
 | hornear / asar | さかなを やきます | sakana o yakimasu | cocino pescado a la plancha / al horno |
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| だいどころ で カレー を つくります。 | daidokoro de karee o tsukurimasu. | Hago curry en la cocina. | I make curry in the kitchen. |
+| ほうちょう で やさい を きります。 | houchou de yasai o kirimasu. | Corto las verduras con un cuchillo de cocina. | I cut the vegetables with a kitchen knife. |
+| なべ で カレー を つくります。 | nabe de karee o tsukurimasu. | Hago curry en una olla. | I make curry in a pot. |
+| フライパン で たまご を やきます。 | furaipan de tamago o yakimasu. | Cocino un huevo en la sartén. | I cook an egg in a frying pan. |
+
+`で` (*de*) marca el lugar cuando nombras la cocina y el utensilio cuando
+dices qué usas para cocinar. `を` (*o*) marca lo que preparas o cortas.
 
 > **わたし の おすすめ は カレーライス です。**<br>
 > *watashi no osusume wa karee raisu desu.*<br>
