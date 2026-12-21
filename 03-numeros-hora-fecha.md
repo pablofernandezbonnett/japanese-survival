@@ -454,3 +454,29 @@ Algunas fechas son especiales: día 1 `ついたち` (*tsuitachi*), día 2
 
 Regla práctica: para una cita importante, escribe la cifra en el teléfono y
 di también la hora. Reduce errores de pronunciación.
+
+## Comprar entradas para dos
+
+Cambia el número de entradas según cuántas necesites.
+
+| Quién | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Taquilla | なんまい です か。 | nanmai desu ka? | ¿Cuántas entradas? | How many tickets? |
+| Tú | にまい おねがいします。 | nimai onegaishimasu. | Dos, por favor. | Two, please. |
+| Taquilla | せんにひゃくえん です。 | sen nihyaku en desu. | Son 1.200 yenes. | That's 1,200 yen. |
+
+### Mini roleplay
+
+Lee lo que te dicen y responde en voz alta antes de abrir las soluciones.
+
+1. **Necesitas una entrada para ti y otra para la persona que te acompaña.**\
+   Te dicen **なんまい です か。** (*nanmai desu ka?*, «¿Cuántas entradas?»)\
+   **A.** **にまい おねがいします。** (*nimai onegaishimasu.*, «Dos, por favor.»)\
+   **B.** **いちまい おねがいします。** (*ichimai onegaishimasu.*, «Una, por favor.»)
+
+<details>
+<summary>Soluciones</summary>
+
+1. **A.** **にまい おねがいします。** (*nimai onegaishimasu.*, «Dos, por favor.»)
+
+</details>

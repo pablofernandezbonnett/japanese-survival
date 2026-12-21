@@ -135,3 +135,29 @@ aquí / ahí / allí) son para lugares.
 Con estas tres filas y un gesto ya puedes resolver muchas conversaciones. No
 intentes elegir una expresión perfecta cuando tienes el objeto, el menú o el
 mapa delante: señala y usa la frase corta.
+
+## Pedir un dulce del expositor
+
+Señala la pieza que quieres. Si el personal confirma señalándola desde su lado, quizá oigas un demostrativo distinto.
+
+| Quién | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Tú | すみません、それ を ひとつ おねがいします。 | sumimasen, sore o hitotsu onegaishimasu. | Perdón, uno de esos, por favor. | Excuse me, one of those, please. |
+| Personal, junto al dulce | こちら です か。 | kochira desu ka? | ¿Este de aquí? | This one here? |
+| Tú | はい、それ です。 | hai, sore desu. | Sí, ese. | Yes, that one. |
+
+### Mini roleplay
+
+Lee lo que te dicen y responde en voz alta antes de abrir las soluciones.
+
+1. **El personal señala el dulce que querías.**\
+   Te dicen **こちら です か。** (*kochira desu ka?*, «¿Este de aquí?»)\
+   **A.** **いいえ、となり の です。** (*iie, tonari no desu.*, «No, el de al lado.»)\
+   **B.** **はい、それ です。** (*hai, sore desu.*, «Sí, ese.»)
+
+<details>
+<summary>Soluciones</summary>
+
+1. **B.** **はい、それ です。** (*hai, sore desu.*, «Sí, ese.»)
+
+</details>

@@ -89,6 +89,29 @@ ser exacto, no lo inventes: `ちかいです` (*chikai desu*, está cerca) o `�
 です` (*tooi desu*, está lejos) bastan. Las posiciones y las indicaciones se
 amplían en [Posición, direcciones y adjetivos](./11-posicion-direcciones-y-adjetivos.md).
 
+## El tiempo en el barrio
+
+| Forma ます (lectura y romaji) | Uso | Ejemplo | Romaji | Español | English |
+|---|---|---|---|---|---|
+| 降ります（ふります） · furimasu | llover / nevar, según lo que cae | あした は あめ が ふります。 | ashita wa ame ga furimasu. | Mañana lloverá. | It will rain tomorrow. |
+| 晴れます（はれます） · haremasu | despejarse | ごご は はれます。 | gogo wa haremasu. | Por la tarde se despejará. | It will clear up in the afternoon. |
+| 曇ります（くもります） · kumorimasu | nublarse | ゆうがた に くもります。 | yuugata ni kumorimasu. | Se nublará al atardecer. | It will cloud over in the evening. |
+
+El kanji `降` aparece en `降ります（ふります）` (*furimasu*, llover o nevar) y
+`降ります（おります）` (*orimasu*, bajarse de un transporte). La lectura
+depende de la acción.
+
+## Horarios de tiendas
+
+| Forma ます (lectura y romaji) | Uso | Ejemplo | Romaji | Español | English |
+|---|---|---|---|---|---|
+| 開きます（あきます） · akimasu | abrir / abrirse | スーパー は くじ に あきます。 | suupaa wa kuji ni akimasu. | El supermercado abre a las nueve. | The supermarket opens at nine. |
+| 閉まります（しまります） · shimarimasu | cerrar / cerrarse | スーパー は はちじ に しまります。 | suupaa wa hachiji ni shimarimasu. | El supermercado cierra a las ocho. | The supermarket closes at eight. |
+
+En el horario, la tienda va con `は` (*wa*, tema). Para decir que alguien
+abre o cierra algo con `を` (*o*, objeto), vuelve a
+[abrir y cerrar una ventana o puerta](./05-supervivencia-cotidiana.md#pedir-ayuda-y-manejar-objetos).
+
 ## Práctica con un mapa
 
 Señala un mapa y completa estas tres frases:
@@ -99,3 +122,30 @@ Señala un mapa y completa estas tres frases:
 
 El mapa es parte de la comunicación. No intentes sustituirlo con una frase
 larga si aún no puedes describir todas las calles.
+
+## Preguntar al vecino por la tienda más cercana
+
+Si el supermercado queda lejos, pregunta por una alternativa a pie.
+
+| Quién | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Tú | この ちかく に スーパー は あります か。 | kono chikaku ni suupaa wa arimasu ka? | ¿Hay algún supermercado por aquí? | Is there a supermarket nearby? |
+| Vecino | スーパー は とおい です が、コンビニ は ちかい です。 | suupaa wa tooi desu ga, konbini wa chikai desu. | El supermercado queda lejos, pero el konbini está cerca. | The supermarket is far, but the convenience store is close. |
+| Tú | あるいて なんぷん です か。 | aruite nanpun desu ka? | ¿A cuántos minutos andando queda? | How many minutes away is it on foot? |
+| Vecino | ごふん ぐらい です。 | gofun gurai desu. | A unos cinco minutos. | About five minutes. |
+
+### Mini roleplay
+
+Lee lo que te dicen y responde en voz alta antes de abrir las soluciones.
+
+1. **Vas a ir al konbini a pie. Pregunta cuánto tardarás.**\
+   Te dicen **スーパー は とおい です が、コンビニ は ちかい です。** (*suupaa wa tooi desu ga, konbini wa chikai desu.*, «El supermercado queda lejos, pero el konbini está cerca.»)\
+   **A.** **なんじ です か。** (*nanji desu ka?*, «¿Qué hora es?»)\
+   **B.** **あるいて なんぷん です か。** (*aruite nanpun desu ka?*, «¿A cuántos minutos andando queda?»)
+
+<details>
+<summary>Soluciones</summary>
+
+1. **B.** **あるいて なんぷん です か。** (*aruite nanpun desu ka?*, «¿A cuántos minutos andando queda?»)
+
+</details>

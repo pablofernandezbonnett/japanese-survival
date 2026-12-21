@@ -79,3 +79,28 @@ No todo katakana es idéntico a la palabra original. Por ejemplo, `マンショ�
 (*manshon*, apartamento o edificio de apartamentos; **English:** apartment
 building) suele significar eso, no una mansión. Aprende el significado japonés
 de la palabra que ves.
+
+## Reconocer un pedido en la barra
+
+Has pedido un café con leche. Busca **カフェラテ** (*kaferate*, café latte) en el vaso o en la pantalla y escucha la misma palabra.
+
+| Quién | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Personal | カフェラテ の おきゃくさま。 | kaferate no okyakusama. | ¿Quién pidió el café latte? | Who ordered the latte? |
+| Tú | はい、わたし です。 | hai, watashi desu. | Sí, soy yo. | Yes, that's me. |
+
+### Mini roleplay
+
+Lee lo que te dicen y responde en voz alta antes de abrir las soluciones.
+
+1. **El café latte es el que pediste tú.**\
+   Te dicen **カフェラテ の おきゃくさま。** (*kaferate no okyakusama.*, «¿Quién pidió el café latte?»)\
+   **A.** **いいえ、ちがいます。** (*iie, chigaimasu.*, «No, es otro.»)\
+   **B.** **はい、わたし です。** (*hai, watashi desu.*, «Sí, soy yo.»)
+
+<details>
+<summary>Soluciones</summary>
+
+1. **B.** **はい、わたし です。** (*hai, watashi desu.*, «Sí, soy yo.»)
+
+</details>

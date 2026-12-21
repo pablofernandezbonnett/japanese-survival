@@ -85,3 +85,42 @@ profesorado o en un primer contacto laboral.
 `つかれた` tiene forma de pasado, pero en una conversación cotidiana suele ser
 la manera natural de decir que ahora te sientes cansado. `めっちゃ` intensifica
 mucho y suena casual; usa `すごく` si no sabes qué registro encaja.
+
+## Averías y cambios de estado
+
+| Forma ます (lectura y romaji) | Uso | Ejemplo | Romaji | Español | English |
+|---|---|---|---|---|---|
+| 壊れます（こわれます） · kowaremasu | romperse / estropearse | おとす と、スマホ が こわれます。 | otosu to, sumaho ga kowaremasu. | Si se cae, el móvil se estropea. | If you drop it, the phone will break. |
+| 直します（なおします） · naoshimasu | reparar / arreglar | じてんしゃ を なおします。 | jitensha o naoshimasu. | Arreglo la bicicleta. | I fix the bicycle. |
+| 壊します（こわします） · kowashimasu | romper algo | この ハンマー で はこ を こわします。 | kono hanmaa de hako o kowashimasu. | Rompo la caja con este martillo. | I break the box with this hammer. |
+| 汚れます（よごれます） · yogoremasu | ensuciarse | あめ の ひ は くつ が よごれます。 | ame no hi wa kutsu ga yogoremasu. | Los zapatos se ensucian cuando llueve. | Shoes get dirty on rainy days. |
+
+Con `壊れます（こわれます）` (*kowaremasu*, estropearse), la cosa que se rompe
+lleva `が` (*ga*, sujeto). Con `壊します（こわします）` (*kowashimasu*, romper
+algo), lo que alguien rompe lleva `を` (*o*, objeto).
+
+## Una llamada cuando estás cocinando
+
+Entre amigos puedes oír la forma corta. Para responder con cortesía, usa la forma completa.
+
+| Quién | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Otra persona, informal | いま、なに してる？ | ima, nani shiteru? | ¿Qué haces ahora? | What are you doing now? |
+| Tú, cortés | いま、りょうり しています。 | ima, ryouri shite imasu. | Estoy cocinando. | I'm cooking right now. |
+| Tú, con un amigo | いま、りょうり してる。 | ima, ryouri shiteru. | Estoy cocinando. | I'm cooking right now. |
+
+### Mini roleplay
+
+Lee lo que te dicen y responde en voz alta antes de abrir las soluciones.
+
+1. **Te llama un amigo. Estás cocinando y quieres responder con la forma informal.**\
+   Te dicen **いま、なに してる？** (*ima, nani shiteru?*, «¿Qué haces ahora?»)\
+   **A.** **いま、りょうり しています。** (*ima, ryouri shite imasu.*, «Estoy cocinando.»)\
+   **B.** **いま、りょうり してる。** (*ima, ryouri shiteru.*, «Estoy cocinando.»)
+
+<details>
+<summary>Soluciones</summary>
+
+1. **B.** **いま、りょうり してる。** (*ima, ryouri shiteru.*, «Estoy cocinando.»)
+
+</details>

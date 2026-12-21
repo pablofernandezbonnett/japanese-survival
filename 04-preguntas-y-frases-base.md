@@ -106,6 +106,20 @@ la respuesta sobre tu familia, consulta [Familia y edades](./15-familia-y-edades
 por la familia de otra persona. La pregunta se oye mucho en formato corto:
 `ごかぞくは？` (*gokazoku wa?*, ¿y tu familia?).
 
+#### Mini roleplay
+
+Estás presentándote en clase y te toca hablar de dónde vives.\
+Te dicen **どこ に すんでいます か。** (*doko ni sunde imasu ka?*, «¿Dónde vives?»).\
+**A.** **がまごおり に すんでいます。** (*Gamagoori ni sunde imasu*, «Vivo en Gamagori»).\
+**B.** **IT エンジニア です。** (*ai tii enjinia desu*, «Soy ingeniero de IT»).
+
+<details>
+<summary>Solución</summary>
+
+**A.** La pregunta pide dónde vives. Cambia **がまごおり** (*Gamagoori*, Gamagori) por tu ciudad.
+
+</details>
+
 ## Pronombres personales: reconocerlos y usarlos con cuidado
 
 ### Hablar de tu lugar de origen

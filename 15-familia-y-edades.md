@@ -95,3 +95,43 @@ hija en una lista, y `が` (*ga*) marca a ambas personas con `います`
 
 Si no quieres dar detalles, `かぞくは さんにんです` ya es una respuesta
 completa. La información personal es opcional, no un ejercicio de precisión.
+
+## Regalos y acontecimientos familiares
+
+| Forma ます (lectura y romaji) | Uso | Ejemplo | Romaji | Español | English |
+|---|---|---|---|---|---|
+| もらいます · moraimasu | recibir | あね に プレゼント を もらいます。 | ane ni purezento o moraimasu. | Recibo un regalo de mi hermana mayor. | I get a present from my older sister. |
+| あげます · agemasu | dar a otra persona | あね に プレゼント を あげます。 | ane ni purezento o agemasu. | Le doy un regalo a mi hermana mayor. | I give my older sister a present. |
+| くれます · kuremasu | darme / darnos | あね が プレゼント を くれます。 | ane ga purezento o kuremasu. | Mi hermana mayor me da un regalo. | My older sister gives me a present. |
+| 結婚します（けっこんします） · kekkon shimasu | casarse | あね は らいねん けっこんします。 | ane wa rainen kekkon shimasu. | Mi hermana mayor se casa el año que viene. | My older sister is getting married next year. |
+| 死にます（しにます） · shinimasu | morir | みず が ない と、さかな は しにます。 | mizu ga nai to, sakana wa shinimasu. | Sin agua, los peces mueren. | Without water, fish die. |
+
+Con `もらいます` (*moraimasu*, recibir), la frase parte de quien recibe. Con
+`くれます` (*kuremasu*, darme o darnos), parte de quien da. Para hablar de la
+muerte de una persona con tacto, puedes usar `亡くなりました（なくなりました）`
+(*nakunarimashita*, falleció).
+
+## Hablar de un regalo en familia
+
+Si te preguntan de quién es el regalo, contesta desde la perspectiva de quien lo recibió.
+
+| Quién | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Otra persona | それ、だれ に もらいました か。 | sore, dare ni moraimashita ka? | Eso, ¿quién te lo regaló? | Who gave you that? |
+| Tú | あね に もらいました。 | ane ni moraimashita. | Me lo regaló mi hermana mayor. | My older sister gave it to me. |
+
+### Mini roleplay
+
+Lee lo que te dicen y responde en voz alta antes de abrir las soluciones.
+
+1. **La persona que te hizo el regalo fue tu hermana mayor.**\
+   Te dicen **それ、だれ に もらいました か。** (*sore, dare ni moraimashita ka?*, «Eso, ¿quién te lo regaló?»)\
+   **A.** **あね に もらいました。** (*ane ni moraimashita.*, «Me lo regaló mi hermana mayor.»)\
+   **B.** **あね に あげました。** (*ane ni agemashita.*, «Se lo di a mi hermana mayor.»)
+
+<details>
+<summary>Soluciones</summary>
+
+1. **A.** **あね に もらいました。** (*ane ni moraimashita.*, «Me lo regaló mi hermana mayor.»)
+
+</details>

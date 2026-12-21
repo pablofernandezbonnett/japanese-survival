@@ -207,3 +207,29 @@ El siguiente complemento natural es
 preguntar “¿qué es esto?” y señalar objetos antes de conocer su nombre. No
 hace falta estudiarlo junto con este bloque; usa primero las indicaciones y dos
 o tres pares de adjetivos en situaciones reales.
+
+## Orientarte al salir de la estación
+
+Si solo entiendes la dirección, confírmala antes de echar a andar.
+
+| Quién | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Tú | すみません、コンビニ は どこ です か。 | sumimasen, konbini wa doko desu ka? | Perdón, ¿dónde hay un konbini? | Excuse me, where's a convenience store? |
+| Otra persona | まっすぐ いって、みぎ です。 | massugu itte, migi desu. | Sigue recto y queda a la derecha. | Go straight and it's on the right. |
+| Tú | みぎ ですね。ありがとう ございます。 | migi desu ne. Arigatou gozaimasu. | A la derecha, vale. Gracias. | On the right, got it. Thank you. |
+
+### Mini roleplay
+
+Lee lo que te dicen y responde en voz alta antes de abrir las soluciones.
+
+1. **Confirma que tienes que mirar a la derecha después de seguir recto.**\
+   Te dicen **まっすぐ いって、みぎ です。** (*massugu itte, migi desu.*, «Sigue recto y queda a la derecha.»)\
+   **A.** **みぎ ですね。ありがとう ございます。** (*migi desu ne. Arigatou gozaimasu.*, «A la derecha, vale. Gracias.»)\
+   **B.** **ひだり ですね。** (*hidari desu ne.*, «A la izquierda, ¿verdad?»)
+
+<details>
+<summary>Soluciones</summary>
+
+1. **A.** **みぎ ですね。ありがとう ございます。** (*migi desu ne. Arigatou gozaimasu.*, «A la derecha, vale. Gracias.»)
+
+</details>

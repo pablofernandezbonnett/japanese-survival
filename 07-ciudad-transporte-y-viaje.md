@@ -101,6 +101,57 @@ lejos). Para posiciones, cruces y frases completas de indicación, sigue con
 (*wa*) presenta ese lugar como tema y `か` (*ka*) cierra la pregunta.
 En la segunda frase, `で` (*de*) indica dónde esperas.
 
+## Preguntar antes de subir al tren
+
+Di el destino que aparece en tu ruta. La respuesta te puede confirmar el tren o indicar otro andén.
+
+| Quién | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Tú | この でんしゃ は なごや に いきます か。 | kono densha wa Nagoya ni ikimasu ka? | ¿Este tren va a Nagoya? | Does this train go to Nagoya? |
+| Personal, sí | はい、いきます。 | hai, ikimasu. | Sí, va allí. | Yes, it does. |
+| Personal, otro andén | いいえ、さんばんせん です。 | iie, sanbansen desu. | No, es en el andén 3. | No, it's on platform 3. |
+
+### Mini roleplay
+
+Lee lo que te dicen y responde en voz alta antes de abrir las soluciones.
+
+1. **Te indican otro andén. Confirma el número antes de moverte.**\
+   Te dicen **いいえ、さんばんせん です。** (*iie, sanbansen desu.*, «No, es en el andén 3.»)\
+   **A.** **さんばんせん ですね。** (*sanbansen desu ne.*, «El andén 3, ¿verdad?»)\
+   **B.** **にばんせん ですね。** (*nibansen desu ne.*, «El andén 2, ¿verdad?»)
+
+<details>
+<summary>Soluciones</summary>
+
+1. **A.** **さんばんせん ですね。** (*sanbansen desu ne.*, «El andén 3, ¿verdad?»)
+
+</details>
+
+## Subir, bajar y moverse
+
+| Forma ます (lectura y romaji) | Uso | Ejemplo | Romaji | Español | English |
+|---|---|---|---|---|---|
+| 乗ります（のります） · norimasu | subir a un transporte | えき で でんしゃ に のります。 | eki de densha ni norimasu. | Subo al tren en la estación. | I get on the train at the station. |
+| 降ります（おります） · orimasu | bajarse de un transporte | つぎ の えき で おります。 | tsugi no eki de orimasu. | Me bajo en la próxima estación. | I get off at the next station. |
+| 立ちます（たちます） · tachimasu | ponerse de pie | ドア の ちかく に たちます。 | doa no chikaku ni tachimasu. | Me pongo de pie cerca de la puerta. | I stand up near the door. |
+| 止めます（とめます） · tomemasu | detener algo | ここ で タクシー を とめます。 | koko de takushii o tomemasu. | Paro el taxi aquí. | I stop the taxi here. |
+| 急ぎます（いそぎます） · isogimasu | darse prisa | じかん が ありません。いそぎます。 | jikan ga arimasen. Isogimasu. | No tengo tiempo. Me doy prisa. | I have no time. I'll hurry. |
+| 運転します（うんてんします） · unten shimasu | conducir | えき まで うんてんします。 | eki made unten shimasu. | Conduzco hasta la estación. | I drive to the station. |
+
+## Equipaje y objetos perdidos
+
+| Forma ます (lectura y romaji) | Uso | Ejemplo | Romaji | Español | English |
+|---|---|---|---|---|---|
+| 持ちます（もちます） · mochimasu | llevar / sostener | にもつ は わたし が もちます。 | nimotsu wa watashi ga mochimasu. | Yo llevo el equipaje. | I'll carry the luggage. |
+| 置きます（おきます） · okimasu | poner / dejar algo | かばん を いす の した に おきます。 | kaban o isu no shita ni okimasu. | Pongo la mochila debajo de la silla. | I put my bag under the chair. |
+| 見つけます（みつけます） · mitsukemasu | encontrar | ちず で ホテル を みつけます。 | chizu de hoteru o mitsukemasu. | Localizo el hotel en el mapa. | I find the hotel on the map. |
+| なくします · nakushimasu | perder un objeto | よく かぎ を なくします。 | yoku kagi o nakushimasu. | Suelo perder las llaves. | I often lose my keys. |
+
+Las dos formas que se leen *okimasu* se distinguen por el kanji y la frase.
+
+- `置きます（おきます）` (*okimasu*, pongo algo) lleva el objeto con `を` (*o*).
+- `起きます（おきます）` (*okimasu*, me levanto) aparece en la [rutina diaria](./14-rutina-diaria.md).
+
 ## Contar un viaje que ya hiciste
 
 Para relatar un viaje, separa tres datos: **a dónde**, **en qué medio** y
@@ -201,6 +252,41 @@ en este caso la reserva.
 
 Regla práctica: guarda el nombre del destino, la hora y la vía en el teléfono.
 Incluso si pierdes una palabra, esos tres datos permiten pedir ayuda de nuevo.
+
+## Llegar al hotel con una reserva
+
+En recepción di que tienes reserva y da el apellido que figura en ella.
+
+| Quién | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Tú | すみません、よやく が あります。 | sumimasen, yoyaku ga arimasu. | Hola, tengo una reserva. | Hello, I have a reservation. |
+| Recepción | おなまえ を おねがいします。 | onamae o onegaishimasu. | Tu nombre, por favor. | Your name, please. |
+| Tú | ガルシア です。 | Garushia desu. | García. | It's García. |
+
+### Mini roleplay
+
+Lee lo que te dicen y responde en voz alta antes de abrir las soluciones.
+
+1. **Ya has dicho que tienes reserva. Tu apellido es García.**\
+   Te dicen **おなまえ を おねがいします。** (*onamae o onegaishimasu.*, «Tu nombre, por favor.»)\
+   **A.** **よやく が あります。** (*yoyaku ga arimasu.*, «Tengo una reserva.»)\
+   **B.** **ガルシア です。** (*Garushia desu.*, «García.»)
+
+<details>
+<summary>Soluciones</summary>
+
+1. **B.** **ガルシア です。** (*Garushia desu.*, «García.»)
+
+</details>
+
+## Llegada, duración y reservas
+
+| Forma ます | Romaji | Uso | Ejemplo | Romaji del ejemplo | Español | English |
+|---|---|---|---|---|---|---|
+| 着きます（つきます） | tsukimasu | llegar | はちじ に えき に つきます。 | hachiji ni eki ni tsukimasu. | Llego a la estación a las ocho. | I arrive at the station at eight. |
+| かかります | kakarimasu | tardar | えき まで じゅっぷん かかります。 | eki made juppun kakarimasu. | Se tarda diez minutos hasta la estación. | It takes ten minutes to get to the station. |
+| 予約します（よやくします） | yoyaku shimasu | reservar | ホテル の へや を よやくします。 | hoteru no heya o yoyaku shimasu. | Reservo una habitación de hotel. | I book a hotel room. |
+| 乗り換えます（のりかえます） | norikaemasu | hacer transbordo | なごや で しんかんせん に のりかえます。 | Nagoya de shinkansen ni norikaemasu. | En Nagoya hago transbordo al tren bala. | I change to the bullet train in Nagoya. |
 
 ## Hablar del transporte habitual
 

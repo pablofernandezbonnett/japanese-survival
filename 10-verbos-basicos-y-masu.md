@@ -150,6 +150,56 @@ alguien puede hablar ahora, usa `はなせますか` (*hanasemasu ka*).
 `を` (*o*) marca lo que vas a leer. «Mañana», en la pregunta, ya sitúa la
 acción en el futuro.
 
+## Contar qué hiciste ayer
+
+La palabra de tiempo te ayuda a elegir la terminación al responder.
+
+| Quién | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Otra persona | きのう は なに を しました か。 | kinou wa nani o shimashita ka? | ¿Qué hiciste ayer? | What did you do yesterday? |
+| Tú | うち で りょうりしました。 | uchi de ryouri shimashita. | Cociné en casa. | I cooked at home. |
+| Otra persona | かいもの も しました か。 | kaimono mo shimashita ka? | ¿También hiciste la compra? | Did you go shopping too? |
+| Tú | いいえ、しませんでした。 | iie, shimasen deshita. | No, no fui a comprar. | No, I didn't. |
+
+### Mini roleplay
+
+Lee lo que te dicen y responde en voz alta antes de abrir las soluciones.
+
+1. **Ayer cocinaste en casa. Te preguntan qué hiciste.**\
+   Te dicen **きのう は なに を しました か。** (*kinou wa nani o shimashita ka?*, «¿Qué hiciste ayer?»)\
+   **A.** **うち で りょうりします。** (*uchi de ryouri shimasu.*, «Cocino en casa.»)\
+   **B.** **うち で りょうりしました。** (*uchi de ryouri shimashita.*, «Cociné en casa.»)
+
+<details>
+<summary>Soluciones</summary>
+
+1. **B.** **うち で りょうりしました。** (*uchi de ryouri shimashita.*, «Cociné en casa.»)
+
+</details>
+
+## Verbos cotidianos que ya puedes practicar
+
+- **Existencia:** `あります` (*arimasu*, hay cosas) y `います` (*imasu*, hay personas o animales) en [el barrio](./16-donde-vivo-y-mi-barrio.md#qué-hay-en-el-barrio).
+- **Compras:** `かいます` (*kaimasu*, comprar) y `いります` (*irimasu*, necesitar) en [tiendas y restaurantes](./06-pedir-comprar-comer.md).
+- **Capacidad:** `できます` (*dekimasu*, poder hacer algo) en [preguntas y frases base](./04-preguntas-y-frases-base.md).
+- **Direcciones:** `まがって ください` (*magatte kudasai*, gire, por favor) en [posición y direcciones](./11-posicion-direcciones-y-adjetivos.md).
+- **Rutina:** `あそびます` (*asobimasu*, jugar o divertirse) en [la rutina diaria](./14-rutina-diaria.md#acciones-de-alto-uso).
+
+## Empezar, terminar y organizar planes
+
+| Forma ます (lectura y romaji) | Uso | Ejemplo | Romaji | Español | English |
+|---|---|---|---|---|---|
+| 始めます（はじめます） · hajimemasu | empezar algo | くじ に かいぎ を はじめます。 | kuji ni kaigi o hajimemasu. | Empezamos la reunión a las nueve. | We start the meeting at nine. |
+| 終わります（おわります） · owarimasu | terminar / acabarse | かいぎ は じゅうじ に おわります。 | kaigi wa juuji ni owarimasu. | La reunión termina a las diez. | The meeting ends at ten. |
+| 忘れます（わすれます） · wasuremasu | olvidar | ときどき パスワード を わすれます。 | tokidoki pasuwaado o wasuremasu. | A veces olvido la contraseña. | I sometimes forget my password. |
+| 思います（おもいます） · omoimasu | pensar / creer que | いい と おもいます。 | ii to omoimasu. | Creo que está bien. | I think it's fine. |
+| 考えます（かんがえます） · kangaemasu | reflexionar / considerar | すこし かんがえます。 | sukoshi kangaemasu. | Me lo pensaré un poco. | I'll think about it for a bit. |
+| 決めます（きめます） · kimemasu | decidir | きょう ひにち を きめます。 | kyou hinichi o kimemasu. | Hoy decidimos la fecha. | We'll pick a date today. |
+| 送ります（おくります） · okurimasu | enviar | メール で しゃしん を おくります。 | meeru de shashin o okurimasu. | Envío la foto por correo. | I send the photo by email. |
+| 申し込みます（もうしこみます） · moushikomimasu | inscribirse / solicitar | にほんご の クラス に もうしこみます。 | nihongo no kurasu ni moushikomimasu. | Me inscribo en un curso de japonés. | I sign up for a Japanese class. |
+| 変えます（かえます） · kaemasu | cambiar algo | かいぎ の じかん を かえます。 | kaigi no jikan o kaemasu. | Cambio la hora de la reunión. | I change the meeting time. |
+| 頑張ります（がんばります） · ganbarimasu | esforzarse / dar lo mejor | あした の テスト、がんばります。 | ashita no tesuto, ganbarimasu. | Daré lo mejor de mí en el examen de mañana. | I'll do my best on tomorrow's test. |
+
 ## Practica con palabras que ya conoces
 
 Di cada frase en japonés y explica qué marca cada partícula. Usa el tiempo
@@ -175,6 +225,39 @@ de la frase para decidir la forma del verbo.
 | うち で コーヒー を のみます。 | uchi de koohii o nomimasu. | En casa bebo café. | I drink coffee at home. | `で` (*de*) marca dónde bebo y `を` (*o*) qué bebo. |
 | チケット を さんまい ください。 | chiketto o sanmai kudasai. | Tres entradas, por favor. | Three tickets, please. | `を` (*o*) marca lo que pido y `さんまい` (*sanmai*, tres unidades planas) indica la cantidad. |
 | ふたり です。 | futari desu. | Somos dos personas. | There are two of us. | En un restaurante, `ふたり` ya da el número de personas del grupo. |
+
+</details>
+
+## Repaso corto de la forma ます
+
+Completa las frases con un verbo en forma cortés. Para el primer bloque,
+elige entre `借ります（かります）` (*karimasu*, tomar prestado),
+`貸します（かします）` (*kashimasu*, prestar),
+`乗ります（のります）` (*norimasu*, subir a un transporte) y
+`降ります（おります）` (*orimasu*, bajarse de un transporte).
+
+1. `ともだち に ペン を ___。` (*tomodachi ni pen o ___*). Le pido prestado un boli a un amigo.
+2. `ともだち に ペン を ___。` (*tomodachi ni pen o ___*). Le presto un boli a un amigo.
+3. `えき で でんしゃ に ___。` (*eki de densha ni ___*). Subo al tren en la estación.
+4. `つぎ の えき で ___。` (*tsugi no eki de ___*). Me bajo en la próxima estación.
+
+Ahora cambia la terminación de `払います（はらいます）` (*haraimasu*, pagar)
+según el sentido de la frase.
+
+5. `きのう カード で ___。` (*kinou kaado de ___*). Ayer pagué con tarjeta.
+6. `きょう は カード で ___。` (*kyou wa kaado de ___*). Hoy no pago con tarjeta.
+
+<details>
+<summary>Soluciones</summary>
+
+| Nº | Frase completa | Romaji | Español |
+|---|---|---|---|
+| 1 | ともだち に ペン を かります。 | tomodachi ni pen o karimasu. | Le pido prestado un boli a un amigo. |
+| 2 | ともだち に ペン を かします。 | tomodachi ni pen o kashimasu. | Le presto un boli a un amigo. |
+| 3 | えき で でんしゃ に のります。 | eki de densha ni norimasu. | Subo al tren en la estación. |
+| 4 | つぎ の えき で おります。 | tsugi no eki de orimasu. | Me bajo en la próxima estación. |
+| 5 | きのう カード で はらいました。 | kinou kaado de haraimashita. | Ayer pagué con tarjeta. |
+| 6 | きょう は カード で はらいません。 | kyou wa kaado de haraimasen. | Hoy no pago con tarjeta. |
 
 </details>
 

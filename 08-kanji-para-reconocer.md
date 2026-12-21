@@ -4,6 +4,221 @@ Los kanji son caracteres que representan ideas o palabras. Al principio no
 necesitas escribirlos de memoria: reconocerlos en una señal, un horario o un
 menú ya da mucho valor. Cada uno aparece con su lectura en kana y romaji.
 
+## Tus primeros diez kanji
+
+Empieza por reconocer estos diez en precios, fechas, mapas y letreros. Lee
+primero el carácter y después el ejemplo entero. La lectura puede cambiar
+dentro de una palabra.
+
+| Kanji | Lectura de inicio | Romaji | Español / English | Ejemplo para reconocer |
+|---|---|---|---|---|
+| 一 | いち | ichi | uno / one | 一番（いちばん, *ichiban*） · número uno / number one |
+| 二 | に | ni | dos / two | 二階（にかい, *nikai*） · planta 2 / second floor |
+| 三 | さん | san | tres / three | 三百円（さんびゃくえん, *sanbyakuen*） · 300 yenes / 300 yen |
+| 人 | ひと | hito | persona / person | 三人（さんにん, *sannin*） · tres personas / three people |
+| 日 | ひ | hi | sol, día / sun, day | 日曜日（にちようび, *nichiyoubi*） · domingo / Sunday |
+| 月 | つき | tsuki | luna, mes / moon, month | 三月（さんがつ, *sangatsu*） · marzo / March |
+| 山 | やま | yama | montaña / mountain | 山（やま, *yama*） · montaña en un mapa / mountain on a map |
+| 川 | かわ | kawa | río / river | 川（かわ, *kawa*） · río en un mapa / river on a map |
+| 木 | き | ki | árbol / tree | 木曜日（もくようび, *mokuyoubi*） · jueves / Thursday |
+| 口 | くち | kuchi | boca / mouth | 出口（でぐち, *deguchi*） · salida / exit |
+
+### Repaso de los primeros diez
+
+Lee cada elemento y di qué significa. Prueba a decirlo en voz alta antes de
+abrir las respuestas.
+
+1. En un edificio ves **二階** y **出口**. ¿Qué indica cada cartel?
+2. En un grupo sois **三人**. ¿Cuántos sois?
+3. En una lista aparece **一番**. ¿Qué número es?
+4. En un calendario ves **三月**, **日曜日** y **木曜日**. Identifica el mes y los dos días.
+5. En un mapa aparecen **山** y **川**. ¿Cuál señala una montaña y cuál un río?
+
+<details>
+<summary>Soluciones</summary>
+
+| Nº | Lectura y significado |
+|---|---|
+| 1 | 二階（にかい, *nikai*）, planta 2. 出口（でぐち, *deguchi*）, salida. |
+| 2 | 三人（さんにん, *sannin*）, tres personas. |
+| 3 | 一番（いちばん, *ichiban*）, número uno. |
+| 4 | 三月（さんがつ, *sangatsu*）, marzo. 日曜日（にちようび, *nichiyoubi*）, domingo. 木曜日（もくようび, *mokuyoubi*）, jueves. |
+| 5 | 山（やま, *yama*）, montaña. 川（かわ, *kawa*）, río. |
+
+</details>
+
+Si quieres practicar más cantidades, sigue con
+[Números, hora y fecha](./03-numeros-hora-fecha.md).
+
+## Ruta hasta 100 kanji
+
+Los primeros diez y los nueve bloques de abajo suman 100 caracteres. Abre
+un bloque cuando te sirva para leer algo concreto, como un horario o un
+menú. Practica cada kanji con la palabra y la lectura de su fila. Otros
+compuestos pueden tener otra lectura.
+
+<details>
+<summary>Números y precios</summary>
+
+| Kanji | Palabra | Lectura | Romaji | Español |
+|---|---|---|---|---|
+| 四 | 四時 | よじ | yoji | las cuatro |
+| 五 | 五月 | ごがつ | gogatsu | mayo |
+| 六 | 六時 | ろくじ | rokuji | las seis |
+| 七 | 七月 | しちがつ | shichigatsu | julio |
+| 八 | 八時 | はちじ | hachiji | las ocho |
+| 九 | 九時 | くじ | kuji | las nueve |
+| 十 | 十分 | じゅっぷん | juppun | diez minutos |
+| 百 | 百円 | ひゃくえん | hyakuen | cien yenes |
+| 千 | 千円 | せんえん | sen'en | mil yenes |
+| 円 | 円 | えん | en | yen |
+
+</details>
+
+<details>
+<summary>Semana y horarios</summary>
+
+| Kanji | Palabra | Lectura | Romaji | Español |
+|---|---|---|---|---|
+| 火 | 火曜日 | かようび | kayoubi | martes |
+| 水 | 水曜日 | すいようび | suiyoubi | miércoles |
+| 金 | 金曜日 | きんようび | kin'youbi | viernes |
+| 土 | 土曜日 | どようび | doyoubi | sábado |
+| 年 | 来年 | らいねん | rainen | el año que viene |
+| 時 | 何時 | なんじ | nanji | qué hora |
+| 分 | 五分 | ごふん | gofun | cinco minutos |
+| 午 | 午前 | ごぜん | gozen | antes del mediodía, a. m. |
+| 前 | 駅前 | えきまえ | ekimae | delante de la estación |
+| 後 | 午後 | ごご | gogo | después del mediodía, p. m. |
+
+</details>
+
+<details>
+<summary>Calendario y rutina</summary>
+
+| Kanji | Palabra | Lectura | Romaji | Español |
+|---|---|---|---|---|
+| 今 | 今週 | こんしゅう | konshuu | esta semana |
+| 毎 | 毎日 | まいにち | mainichi | todos los días |
+| 週 | 来週 | らいしゅう | raishuu | la semana que viene |
+| 朝 | 朝 | あさ | asa | mañana, primera parte del día |
+| 昼 | 昼ごはん | ひるごはん | hirugohan | almuerzo |
+| 夜 | 今夜 | こんや | kon'ya | esta noche |
+| 休 | 休み | やすみ | yasumi | descanso, día libre |
+| 半 | 七時半 | しちじはん | shichijihan | las siete y media |
+| 間 | 時間 | じかん | jikan | tiempo, duración |
+| 曜 | 何曜日 | なんようび | nan'youbi | qué día de la semana |
+
+</details>
+
+<details>
+<summary>Señales y ubicación</summary>
+
+| Kanji | Palabra | Lectura | Romaji | Español |
+|---|---|---|---|---|
+| 入 | 入口 | いりぐち | iriguchi | entrada |
+| 出 | 出口 | でぐち | deguchi | salida |
+| 上 | 上 | うえ | ue | arriba, encima |
+| 下 | 下 | した | shita | abajo, debajo |
+| 右 | 右 | みぎ | migi | derecha |
+| 左 | 左 | ひだり | hidari | izquierda |
+| 中 | 中 | なか | naka | dentro, interior |
+| 外 | 外 | そと | soto | fuera |
+| 北 | 北口 | きたぐち | kitaguchi | salida norte |
+| 南 | 南口 | みなみぐち | minamiguchi | salida sur |
+
+</details>
+
+<details>
+<summary>Mapas y transporte</summary>
+
+| Kanji | Palabra | Lectura | Romaji | Español |
+|---|---|---|---|---|
+| 東 | 東口 | ひがしぐち | higashiguchi | salida este |
+| 西 | 西口 | にしぐち | nishiguchi | salida oeste |
+| 駅 | 駅 | えき | eki | estación |
+| 電 | 電車 | でんしゃ | densha | tren eléctrico |
+| 車 | 車 | くるま | kuruma | coche |
+| 道 | 道 | みち | michi | camino, calle |
+| 行 | 東京行き | とうきょういき | toukyou iki | con destino a Tokio |
+| 来 | 来ます | きます | kimasu | venir, forma cortés |
+| 帰 | 帰ります | かえります | kaerimasu | volver a casa, forma cortés |
+| 階 | 三階 | さんがい | sangai | planta 3 |
+
+</details>
+
+<details>
+<summary>Tiendas y comida</summary>
+
+| Kanji | Palabra | Lectura | Romaji | Español |
+|---|---|---|---|---|
+| 店 | 店 | みせ | mise | tienda |
+| 買 | 買います | かいます | kaimasu | comprar, forma cortés |
+| 売 | 売り場 | うりば | uriba | sección de venta |
+| 食 | 食べます | たべます | tabemasu | comer, forma cortés |
+| 飲 | 飲み物 | のみもの | nomimono | bebida |
+| 物 | 買い物 | かいもの | kaimono | compras |
+| 魚 | 魚 | さかな | sakana | pescado, pez |
+| 肉 | 肉 | にく | niku | carne |
+| 米 | お米 | おこめ | okome | arroz sin cocinar |
+| 茶 | お茶 | おちゃ | ocha | té |
+
+</details>
+
+<details>
+<summary>Clase y comunicación</summary>
+
+| Kanji | Palabra | Lectura | Romaji | Español |
+|---|---|---|---|---|
+| 学 | 学校 | がっこう | gakkou | escuela |
+| 校 | 小学校 | しょうがっこう | shougakkou | escuela primaria |
+| 先 | 先生 | せんせい | sensei | profesor, profesora |
+| 生 | 学生 | がくせい | gakusei | estudiante |
+| 本 | 本 | ほん | hon | libro |
+| 名 | 名前 | なまえ | namae | nombre |
+| 語 | 日本語 | にほんご | nihongo | japonés, el idioma |
+| 話 | 話します | はなします | hanashimasu | hablar, forma cortés |
+| 聞 | 聞きます | ききます | kikimasu | escuchar o preguntar, forma cortés |
+| 読 | 読みます | よみます | yomimasu | leer, forma cortés |
+
+</details>
+
+<details>
+<summary>Acciones, personas y familia</summary>
+
+| Kanji | Palabra | Lectura | Romaji | Español |
+|---|---|---|---|---|
+| 書 | 書きます | かきます | kakimasu | escribir, forma cortés |
+| 見 | 見ます | みます | mimasu | ver, forma cortés |
+| 会 | 会います | あいます | aimasu | verse con alguien, forma cortés |
+| 手 | 手 | て | te | mano |
+| 目 | 目 | め | me | ojo |
+| 子 | 子ども | こども | kodomo | niño, niña |
+| 父 | 父 | ちち | chichi | mi padre, al hablar con otros |
+| 母 | 母 | はは | haha | mi madre, al hablar con otros |
+| 友 | 友だち | ともだち | tomodachi | amigo, amiga |
+| 家 | 家 | いえ | ie | casa |
+
+</details>
+
+<details>
+<summary>Descripciones y palabras útiles</summary>
+
+| Kanji | Palabra | Lectura | Romaji | Español |
+|---|---|---|---|---|
+| 大 | 大きい | おおきい | ookii | grande |
+| 小 | 小さい | ちいさい | chiisai | pequeño |
+| 新 | 新しい | あたらしい | atarashii | nuevo |
+| 古 | 古い | ふるい | furui | antiguo, viejo |
+| 高 | 高い | たかい | takai | caro, alto |
+| 安 | 安い | やすい | yasui | barato |
+| 白 | 白い | しろい | shiroi | blanco |
+| 黒 | 黒い | くろい | kuroi | negro |
+| 雨 | 雨 | あめ | ame | lluvia |
+| 何 | 何を | なにを | nani o | qué, como objeto de la acción |
+
+</details>
+
 ## Tiempo, calendario y dinero
 
 | Kanji | Lectura | Romaji | Español / dónde verlo | English |
@@ -52,6 +267,31 @@ menú ya da mucho valor. Cada uno aparece con su lectura en kana y romaji.
 
 Reconocer `出口（でぐち）` (*deguchi*, salida) te permite hacer la pregunta
 aunque aún no sepas escribir sus dos kanji.
+
+## Leer el cartel antes de buscar ayuda
+
+Ves **東口** (*higashiguchi*, salida este) en un cartel. Si no encuentras la flecha, usa esa palabra entera.
+
+| Quién | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Tú | すみません、ひがしぐち は どこ です か。 | sumimasen, higashiguchi wa doko desu ka? | Perdón, ¿dónde está la salida este? | Excuse me, where is the east exit? |
+| Personal | あちら です。 | achira desu. | Por allí. | That way. |
+
+### Mini roleplay
+
+Lee lo que te dicen y responde en voz alta antes de abrir las soluciones.
+
+1. **Te indican con la mano dónde está la salida este. Da las gracias.**\
+   Te dicen **あちら です。** (*achira desu.*, «Por allí.»)\
+   **A.** **ありがとう ございます。** (*arigatou gozaimasu.*, «Gracias.»)\
+   **B.** **ひがしぐち は どこ です か。** (*higashiguchi wa doko desu ka?*, «¿Dónde está la salida este?»)
+
+<details>
+<summary>Soluciones</summary>
+
+1. **A.** **ありがとう ございます。** (*arigatou gozaimasu.*, «Gracias.»)
+
+</details>
 
 ## Dos lecturas no son un error
 

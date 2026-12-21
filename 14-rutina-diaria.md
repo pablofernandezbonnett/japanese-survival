@@ -176,6 +176,36 @@ También puedes decir qué haces cada semana.
 | そうじします | souji shimasu | limpio | clean |
 | おんがく を ききます | ongaku o kikimasu | escucho música | listen to music |
 
+## Descanso, ocio y tareas de casa
+
+| Forma ます (lectura y romaji) | Uso | Ejemplo | Romaji | Español | English |
+|---|---|---|---|---|---|
+| 休みます（やすみます） · yasumimasu | descansar / tomarse el día libre | にちようび は うち で やすみます。 | nichiyoubi wa uchi de yasumimasu. | El domingo descanso en casa. | I rest at home on Sunday. |
+| 踊ります（おどります） · odorimasu | bailar | パーティー で おどります。 | paatii de odorimasu. | Bailo en la fiesta. | I dance at the party. |
+| 消します（けします） · keshimasu | apagar / borrar | ねる まえ に でんき を けします。 | neru mae ni denki o keshimasu. | Apago la luz antes de dormir. | I turn off the light before bed. |
+| つけます · tsukemasu | encender | へや の でんき を つけます。 | heya no denki o tsukemasu. | Enciendo la luz de la habitación. | I turn on the light in the room. |
+| 片付けます（かたづけます） · katazukemasu | ordenar / recoger | へや を かたづけます。 | heya o katazukemasu. | Ordeno la habitación. | I tidy up the room. |
+
+## Vestirse y ducharse
+
+| Forma ます (lectura y romaji) | Uso | Ejemplo | Romaji | Español | English |
+|---|---|---|---|---|---|
+| 着ます（きます） · kimasu | ponerse ropa en la parte superior del cuerpo | シャツ を きます。 | shatsu o kimasu. | Me pongo una camisa. | I put on a shirt. |
+| 履きます（はきます） · hakimasu | ponerse calzado o ropa en la parte inferior del cuerpo | くつ を はきます。 | kutsu o hakimasu. | Me pongo los zapatos. | I put on my shoes. |
+| 脱ぎます（ぬぎます） · nugimasu | quitarse ropa o calzado | げんかん で くつ を ぬぎます。 | genkan de kutsu o nugimasu. | Me quito los zapatos en la entrada. | I take off my shoes in the entryway. |
+| かぶります · kaburimasu | ponerse algo en la cabeza | ぼうし を かぶります。 | boushi o kaburimasu. | Me pongo un sombrero. | I put on a hat. |
+| 浴びます（あびます） · abimasu | ducharse, con シャワー (*shawaa*, ducha) | あさ シャワー を あびます。 | asa shawaa o abimasu. | Me ducho por la mañana. | I take a shower in the morning. |
+
+## Otras acciones de cada día
+
+| Forma ます | Romaji | Uso | Ejemplo | Romaji del ejemplo | Español | English |
+|---|---|---|---|---|---|---|
+| 磨きます（みがきます） | migakimasu | cepillar, pulir | あさ、は を みがきます。 | asa, ha o migakimasu. | Me cepillo los dientes por la mañana. | I brush my teeth in the morning. |
+| 着替えます（きがえます） | kigaemasu | cambiarse de ropa | うち に かえって から きがえます。 | uchi ni kaette kara kigaemasu. | Me cambio de ropa al volver a casa. | I change clothes after getting home. |
+| 捨てます（すてます） | sutemasu | tirar, desechar | ごみ を すてます。 | gomi o sutemasu. | Tiro la basura. | I throw away the trash. |
+| 撮ります（とります） | torimasu | hacer una foto | こうえん で しゃしん を とります。 | kouen de shashin o torimasu. | Hago una foto en el parque. | I take a photo in the park. |
+| 持って行きます（もっていきます） | motte ikimasu | llevar consigo a otro lugar | がっこう に おべんとう を もっていきます。 | gakkou ni obentou o motte ikimasu. | Llevo la comida preparada a la escuela. | I take a packed lunch to school. |
+
 ## Plantilla para tu clase
 
 Escribe primero solo cuatro líneas y léelas en voz alta:
@@ -187,3 +217,29 @@ Escribe primero solo cuatro líneas y léelas en voz alta:
 
 La mejor primera versión es una que puedas decir sin mirar. Cuando la tengas,
 añade una actividad de la tarde o del fin de semana.
+
+## Organizar la mañana antes de salir
+
+Si vais a desayunar juntos, pregunta a qué hora se levanta la otra persona.
+
+| Quién | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Casa | あした、なんじ に おきます か。 | ashita, nanji ni okimasu ka? | ¿A qué hora te levantas mañana? | What time are you getting up tomorrow? |
+| Tú | しちじ に おきます。 | shichiji ni okimasu. | Me levanto a las siete. | I'll get up at seven. |
+| Casa | じゃあ、しちじはん に あさごはん を たべましょう。 | jaa, shichiji han ni asagohan o tabemashou. | Vale, desayunemos a las siete y media. | Okay, let's have breakfast at seven thirty. |
+
+### Mini roleplay
+
+Lee lo que te dicen y responde en voz alta antes de abrir las soluciones.
+
+1. **Mañana tienes que levantarte a las siete, aunque normalmente lo haces a las ocho.**\
+   Te dicen **あした、なんじ に おきます か。** (*ashita, nanji ni okimasu ka?*, «¿A qué hora te levantas mañana?»)\
+   **A.** **はちじ に おきます。** (*hachiji ni okimasu.*, «Me levanto a las ocho.»)\
+   **B.** **しちじ に おきます。** (*shichiji ni okimasu.*, «Me levanto a las siete.»)
+
+<details>
+<summary>Soluciones</summary>
+
+1. **B.** **しちじ に おきます。** (*shichiji ni okimasu.*, «Me levanto a las siete.»)
+
+</details>

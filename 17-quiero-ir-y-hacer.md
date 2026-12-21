@@ -97,3 +97,29 @@ pregunta directamente: `たなかさんは どこに いきたいですか`.
 `いっしょに いきたいです` (*issho ni ikitai desu*) significa “quiero ir
 juntos”. La lectura es *issho*, no *ishio*. Empieza con un deseo real y una
 pregunta: es más útil que memorizar una lista larga de verbos.
+
+## Elegir qué hacer el fin de semana
+
+Di qué te apetece. Si coincidís, puedes proponer hacerlo juntos.
+
+| Quién | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Otra persona | しゅうまつ、なに を したい です か。 | shuumatsu, nani o shitai desu ka? | ¿Qué te apetece hacer el fin de semana? | What would you like to do this weekend? |
+| Tú | きょうと に いきたい です。 | Kyouto ni ikitai desu. | Me apetece ir a Kioto. | I'd like to go to Kyoto. |
+| Otra persona | いい ですね。いっしょ に いきましょう。 | ii desu ne. Issho ni ikimashou. | Buena idea. Vamos juntos. | Sounds good. Let's go together. |
+
+### Mini roleplay
+
+Lee lo que te dicen y responde en voz alta antes de abrir las soluciones.
+
+1. **Todavía estáis valorando planes. Di que te apetece ir a Kioto.**\
+   Te dicen **しゅうまつ、なに を したい です か。** (*shuumatsu, nani o shitai desu ka?*, «¿Qué te apetece hacer el fin de semana?»)\
+   **A.** **きょうと に いきたい です。** (*Kyouto ni ikitai desu.*, «Me apetece ir a Kioto.»)\
+   **B.** **きょうと に いきました。** (*Kyouto ni ikimashita.*, «Fui a Kioto.»)
+
+<details>
+<summary>Soluciones</summary>
+
+1. **A.** **きょうと に いきたい です。** (*Kyouto ni ikitai desu.*, «Me apetece ir a Kioto.»)
+
+</details>

@@ -95,3 +95,28 @@ Lee sin romaji, luego comprueba:
 - `すみません` - *sumimasen* - disculpa / para llamar la atención -
   **English:** excuse me / sorry.
 - `にほんご` - *nihongo* - japonés - **English:** Japanese.
+
+## Leer el té que te acaban de ofrecer
+
+En casa te ofrecen algo y ves **おちゃ** en el paquete. Busca el bloque pequeño **ちゃ** en la palabra.
+
+| Quién | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Casa | おちゃ、のみます か。 | ocha, nomimasu ka? | ¿Quieres té? | Would you like some tea? |
+| Tú | はい、おねがいします。 | hai, onegaishimasu. | Sí, por favor. | Yes, please. |
+
+### Mini roleplay
+
+Lee lo que te dicen y responde en voz alta antes de abrir las soluciones.
+
+1. **Te apetece el té.**\
+   Te dicen **おちゃ、のみます か。** (*ocha, nomimasu ka?*, «¿Quieres té?»)\
+   **A.** **はい、おねがいします。** (*hai, onegaishimasu.*, «Sí, por favor.»)\
+   **B.** **いいえ、だいじょうぶ です。** (*iie, daijoubu desu.*, «No, gracias.»)
+
+<details>
+<summary>Soluciones</summary>
+
+1. **A.** **はい、おねがいします。** (*hai, onegaishimasu.*, «Sí, por favor.»)
+
+</details>

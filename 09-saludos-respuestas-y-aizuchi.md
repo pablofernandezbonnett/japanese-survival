@@ -41,6 +41,26 @@ te lo dicen antes de que hables, responde `ただいま` (*tadaima*); no necesit
 una tercera fórmula fija. Una sonrisa o `ありがとう` (*arigatou*, gracias) basta
 después si encaja con el tono.
 
+### Mini roleplay
+
+1. **Te quedas en casa y otra persona se va.**\
+   Te dicen **いってきます。** (*ittekimasu*, «Me voy, luego vuelvo»).\
+   **A.** **おかえり。** (*okaeri*, «Bienvenido de vuelta»).\
+   **B.** **いってらっしゃい。** (*itterasshai*, «Que te vaya bien»).
+
+2. **Acabas de volver y alguien se te adelanta con el saludo.**\
+   Te dicen **おかえり。** (*okaeri*, «Bienvenido de vuelta»).\
+   **A.** **ただいま。** (*tadaima*, «Ya he vuelto»).\
+   **B.** **いってきます。** (*ittekimasu*, «Me voy, luego vuelvo»).
+
+<details>
+<summary>Soluciones</summary>
+
+1. **B.** Usa **いってらっしゃい。** (*itterasshai*, «Que te vaya bien») cuando despides a quien sale.
+2. **A.** Di **ただいま。** (*tadaima*, «Ya he vuelto») al regresar.
+
+</details>
+
 ## No confundir dos saludos parecidos
 
 | Situación | Japonés | Romaji | Qué haces tú | English |
@@ -53,6 +73,10 @@ después si encaja con el tono.
 `いらっしゃいませ` (*irasshaimase*) es lo que suele decir el personal de una
 tienda. No contestes `いってらっしゃい` (*itterasshai*): son expresiones distintas
 aunque suenen parecidas.
+
+Para practicar lo que viene después del saludo, sigue el
+[guion de caja del konbini](./06-pedir-comprar-comer.md#en-la-caja-del-konbini)
+o el de [entrar y pedir en una cafetería](./06-pedir-comprar-comer.md#entras-y-pides-en-una-cafetería).
 
 ## Trabajo: reconocer el esfuerzo
 

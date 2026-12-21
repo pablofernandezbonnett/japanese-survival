@@ -165,3 +165,29 @@ bloques: **Xを ください** (*X o kudasai*, X, por favor), **Xに いきま�
 ikimasu*, voy a X), **Xで たべます** (*X de tabemasu*, como en X) y **Xから Yまで**
 (*X kara Y made*, desde X hasta Y). Con eso ya puedes preguntar, pedir,
 moverte y responder con seguridad.
+
+## Quedar con alguien en la estación
+
+Usa la estación con la partícula de destino al hablar de ir y con la de lugar de la acción al hablar de quedar.
+
+| Quién | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Otra persona | どこ で あいます か。 | doko de aimasu ka? | ¿Dónde quedamos? | Where shall we meet? |
+| Tú | えき で あいましょう。 | eki de aimashou. | Quedemos en la estación. | Let's meet at the station. |
+| Otra persona | じゃあ、ろくじ に えき に いきます。 | jaa, rokuji ni eki ni ikimasu. | Vale, voy a la estación a las seis. | Okay, I'll go to the station at six. |
+
+### Mini roleplay
+
+Lee lo que te dicen y responde en voz alta antes de abrir las soluciones.
+
+1. **Queréis encontraros en la estación. Propón ese lugar.**\
+   Te dicen **どこ で あいます か。** (*doko de aimasu ka?*, «¿Dónde quedamos?»)\
+   **A.** **えき で あいましょう。** (*eki de aimashou.*, «Quedemos en la estación.»)\
+   **B.** **じゃあ、ろくじ に えき に いきます。** (*jaa, rokuji ni eki ni ikimasu.*, «Vale, voy a la estación a las seis.»)
+
+<details>
+<summary>Soluciones</summary>
+
+1. **A.** **えき で あいましょう。** (*eki de aimashou.*, «Quedemos en la estación.»)
+
+</details>
