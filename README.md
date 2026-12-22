@@ -103,8 +103,8 @@ la pregunta. Aprender una frase aislada no prepara para una conversación.
 7. [07 City, transport, and travel / Ciudad, transporte y viaje](./07-ciudad-transporte-y-viaje.md)
    — finding your way and getting around / localizarte y moverte.
 8. [08 Kanji recognition / Kanji para reconocer](./08-kanji-para-reconocer.md)
-   — ten to start, followed by a 100-kanji recognition route / diez para
-   empezar y una ruta de reconocimiento hasta 100 kanji.
+   — ten to start, a 100-kanji core, and twenty extra for N5 practice /
+   diez para empezar, un bloque de 100 y veinte más para repasar N5.
 9. [09 Greetings, responses, and listening / Saludos, respuestas y escucha](./09-saludos-respuestas-y-aizuchi.md)
    — everyday exchanges and brief “I’m following you” signals / intercambios
    cotidianos y señales breves de «te sigo».

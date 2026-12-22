@@ -219,6 +219,35 @@ compuestos pueden tener otra lectura.
 
 </details>
 
+## Veinte kanji más para repasar N5
+
+Después del bloque de 100, practica estos caracteres con palabras que puedes
+encontrar en presentaciones, precios, horarios y avisos. Aprende la lectura
+de la palabra completa en cada fila.
+
+| Kanji | Palabra | Lectura | Romaji | Español |
+|---|---|---|---|---|
+| 私 | 私 | わたし | watashi | yo |
+| 長 | 長い | ながい | nagai | largo |
+| 女 | 女の人 | おんなのひと | onna no hito | mujer |
+| 田 | 田んぼ | たんぼ | tanbo | arrozal |
+| 力 | 力 | ちから | chikara | fuerza |
+| 男 | 男の人 | おとこのひと | otoko no hito | hombre |
+| 交 | 交番 | こうばん | kouban | puesto de policía del barrio |
+| 国 | 国 | くに | kuni | país |
+| 万 | 一万円 | いちまんえん | ichiman'en | diez mil yenes |
+| 夕 | 夕方 | ゆうがた | yuugata | últimas horas de la tarde |
+| 多 | 多い | おおい | ooi | haber mucho o muchos |
+| 明 | 明日 | あした | ashita | mañana |
+| 晩 | 今晩 | こんばん | konban | esta noche |
+| 切 | 切符 | きっぷ | kippu | billete de transporte |
+| 言 | 言います | いいます | iimasu | decir, forma cortés |
+| 門 | 正門 | せいもん | seimon | entrada principal de un recinto |
+| 着 | 着きます | つきます | tsukimasu | llegar, forma cortés |
+| 元 | 元気 | げんき | genki | estar bien, tener energía |
+| 気 | 天気 | てんき | tenki | tiempo atmosférico |
+| 天 | 天気予報 | てんきよほう | tenki yohou | pronóstico del tiempo |
+
 ## Tiempo, calendario y dinero
 
 | Kanji | Lectura | Romaji | Español / dónde verlo | English |
