@@ -253,6 +253,27 @@ amigo/a). Ese es el patrón que conviene copiar primero.
 prefiere. `に` (*ni*) indica el destino al que llegó la persona. `か` (*ka*)
 cierra las preguntas.
 
+## Preguntar por alguien con だれ (*dare*, quién)
+
+| Combinación | Romaji | Español | English | Ejemplo |
+|---|---|---|---|---|
+| だれ が | dare ga | quién (hace la acción) | who (subject) | だれ が きます か。(*dare ga kimasu ka?*, ¿Quién viene?; **English:** Who is coming?) |
+| だれ を | dare o | a quién (objeto directo) | who (direct object) | だれ を まちます か。(*dare o machimasu ka?*, ¿A quién esperas?; **English:** Who are you waiting for?) |
+| だれ に | dare ni | a quién (destinatario) | to whom | だれ に ほん を あげます か。(*dare ni hon o agemasu ka?*, ¿A quién le das el libro?; **English:** Who are you giving the book to?) |
+| だれ と | dare to | con quién | with whom | だれ と いきます か。(*dare to ikimasu ka?*, ¿Con quién vas?; **English:** Who are you going with?) |
+| だれ の | dare no | de quién (posesión) | whose | だれ の ほん です か。(*dare no hon desu ka?*, ¿De quién es el libro?; **English:** Whose book is it?) |
+| だれ から | dare kara | de quién (origen) | from whom | だれ から ほん を もらいました か。(*dare kara hon o moraimashita ka?*, ¿De quién recibiste el libro?; **English:** Who did you get the book from?) |
+
+Con `もらいます` (*moraimasu*, recibir), tanto `から` (*kara*, de) como
+`に` (*ni*, de en este caso) pueden marcar a la persona que te dio algo.
+En [Hablar de un regalo en familia](./15-familia-y-edades.md#hablar-de-un-regalo-en-familia)
+puedes ver una pregunta y respuesta con `に` (*ni*).
+
+> **きのう えき で ともだち から ほん を もらいました。**<br>
+> *kinou eki de tomodachi kara hon o moraimashita.*<br>
+> Ayer recibí un libro de un amigo en la estación.<br>
+> English: Yesterday I got a book from a friend at the station.
+
 ## Plantillas reutilizables
 
 > **X は なん です か。**<br>
