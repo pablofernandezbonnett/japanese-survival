@@ -77,6 +77,20 @@ hablas de ir o de esperar en el mismo sitio en
 `と` (*to*) une los dos lugares que hay cerca de la estación. `に` marca
 el sitio y `が` lo que hay, también cuando usamos `います` para los niños.
 
+## Estar, vivir y tener
+
+| Situación | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| ¿Dónde estás ahora? | いま、がまごおり に います。 | ima, Gamagoori ni imasu. | Ahora estoy en Gamagori. | I'm in Gamagori now. |
+| ¿Dónde vives? | がまごおり に すんでいます。 | Gamagoori ni sunde imasu. | Vivo en Gamagori. | I live in Gamagori. |
+| ¿Tienes hijos? | むすめ が います。 | musume ga imasu. | Tengo una hija. | I have a daughter. |
+| ¿Puedes hablar un momento? | はい、じかん が あります。 | hai, jikan ga arimasu. | Sí, tengo tiempo. | Yes, I have time. |
+
+**English.** On its own, *imasu* can correspond to “be” for a person's
+location or “have” when talking about family. *Arimasu* can also mean
+“have,” as in “I have time.” In *sunde imasu*, the whole verb phrase means
+“live.” See [Actions in progress and spoken Japanese](./18-acciones-en-curso-y-japones-hablado.md#algo-que-está-ocurriendo-vている).
+
 ## Distancia que puedes decir sin precisión falsa
 
 > **うち から えき まで あるいて ごふん です。**<br>

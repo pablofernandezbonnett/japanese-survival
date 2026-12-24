@@ -32,6 +32,44 @@ escuchar. No conviertas automáticamente todos los verbos con `-ている` en
 “estar + gerundio”: con `すんでいます` (*sunde imasu*), por ejemplo, se expresa
 “vivir / residir”. Aprende primero el significado del bloque completo.
 
+| Situación | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Te llaman y preguntan qué haces ahora. | ごはん を たべています。 | gohan o tabete imasu. | Estoy comiendo. | I'm eating. |
+| Te preguntan qué haces en la estación. | えき で まっています。 | eki de matte imasu. | Estoy esperando en la estación. | I'm waiting at the station. |
+| Te preguntan dónde trabajas. | がまごおり で はたらいています。 | Gamagoori de hataraite imasu. | Trabajo en Gamagori. | I work in Gamagori. |
+| Te preguntan si estás casado/a. | けっこん しています。 | kekkon shite imasu. | Estoy casado/a. | I'm married. |
+| Te preguntan si sabes dónde está la tienda. | はい、しっています。 | hai, shitte imasu. | Sí, lo sé. | Yes, I know. |
+
+**English.** Depending on the verb and context, *-te imasu* can describe
+something happening now, an ongoing activity or a state. English may use
+“I'm waiting,” “I work,” “I'm married” or “I know.”
+
+## Decir que estudias japonés
+
+| Situación | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| ¿Qué vas a hacer esta tarde? | にほんご を べんきょうします。 | nihongo o benkyou shimasu. | Voy a estudiar japonés. | I'm going to study Japanese. |
+| ¿Qué estás estudiando últimamente? | にほんご を べんきょうしています。 | nihongo o benkyou shite imasu. | Estoy estudiando japonés. | I'm studying Japanese. |
+| Te llaman en mitad de la sesión. ¿Qué haces ahora? | いま、にほんご の べんきょうちゅう です。 | ima, nihongo no benkyouchuu desu. | Ahora mismo estoy en mitad de una sesión de japonés. | I'm in the middle of studying Japanese. |
+
+La segunda respuesta también sirve si estás estudiando en ese mismo
+momento. La tercera pone el foco en que estás en plena actividad. Aprende
+**べんきょうちゅう** (*benkyouchuu*, en pleno estudio) como un bloque y fíjate
+en el cambio de **を** (*o*, objeto directo) a **の** (*no*, «de»).
+
+**English.** With a time cue, *benkyou shimasu* can mean “I study” as a
+habit or “I'm going to study” as a plan. *Benkyou shite imasu* can cover
+both studying right now and studying as an ongoing activity.
+*Benkyouchuu desu* means “I'm in the middle of studying.”
+
+Al escuchar **して** (*shite*, forma en *-te* de «hacer»), la *sh* se
+parece a la *x* gallega de «xente». La *i* puede sonar muy suave entre
+la *sh* y la *t*. Conserva las dos sílabas al practicar la lectura.
+Consulta [Escuchar vocales largas y vocales muy suaves](./01-hiragana.md#escuchar-vocales-largas-y-vocales-muy-suaves).
+
+**English.** The first sound in *shite* is close to the *sh* in “ship.”
+The *i* between *sh* and *t* is often devoiced and can be hard to hear.
+
 ## Sonidos cercanos que conviene separar
 
 Una vocal repetida y una `っ` pequeña cambian el ritmo. La primera mantiene dos

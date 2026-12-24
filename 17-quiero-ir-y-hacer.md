@@ -9,23 +9,30 @@ que el plan ya esté confirmado.
 > Quiero ir a Kioto.<br>
 > English: I want to go to Kyoto.
 
-Contraste importante: `あした きょうとに いきます` significa “mañana iré a
-Kioto”; `あした きょうとに いきたいです` significa “mañana quiero ir a Kioto”. El
-primero comunica una decisión o plan; el segundo, un deseo.
+| Uso | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Plan | あした きょうと に いきます。 | ashita Kyouto ni ikimasu. | Mañana voy a Kioto. | I'm going to Kyoto tomorrow. |
+| Deseo | あした きょうと に いきたい です。 | ashita Kyouto ni ikitai desu. | Mañana quiero ir a Kioto. | I want to go to Kyoto tomorrow. |
+| Intención | あした きょうと に いく つもり です。 | ashita Kyouto ni iku tsumori desu. | Tengo intención de ir a Kioto mañana. | I intend to go to Kyoto tomorrow. |
+| Previsión | あした きょうと に いく よてい です。 | ashita Kyouto ni iku yotei desu. | Tengo previsto ir a Kioto mañana. | I'm scheduled to go to Kyoto tomorrow. |
+
+**English.** “I'm going to go” expresses a plan, which you can convey
+with *ikimasu* and a time cue. “I want to go” expresses a wish. Japanese
+uses *ikitai* in casual speech and *ikitai desu* in polite speech.
 
 ## La transformación práctica
 
 Parte de la forma amable que ya conoces. Quita `ます` y añade `たいです`.
 
-| Forma `-ます` | Quiero… | Romaji | Español |
-|---|---|---|---|
-| いきます | いきたいです | ikitai desu | quiero ir |
-| よみます | よみたいです | yomitai desu | quiero leer |
-| あそびます | あそびたいです | asobitai desu | quiero jugar / divertirme |
-| のみます | のみたいです | nomitai desu | quiero beber |
-| うたいます | うたいたいです | utaitai desu | quiero cantar |
-| たべます | たべたいです | tabetai desu | quiero comer |
-| します | したいです | shitai desu | quiero hacer |
+| Forma `-ます` | Quiero… | Romaji | Español | English |
+|---|---|---|---|---|
+| いきます | いきたいです | ikitai desu | quiero ir | I want to go |
+| よみます | よみたいです | yomitai desu | quiero leer | I want to read |
+| あそびます | あそびたいです | asobitai desu | quiero jugar / divertirme | I want to play / have fun |
+| のみます | のみたいです | nomitai desu | quiero beber | I want to drink |
+| うたいます | うたいたいです | utaitai desu | quiero cantar | I want to sing |
+| たべます | たべたいです | tabetai desu | quiero comer | I want to eat |
+| します | したいです | shitai desu | quiero hacer | I want to do |
 
 No escribas las dos partes separadas como *iki tai*. En estas notas el romaji
 de una forma verbal se escribe unido: `ikitai`, `tabetai`, `shitai`.

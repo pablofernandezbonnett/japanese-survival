@@ -12,8 +12,8 @@ Al funcionar como partículas, **は** (*wa*, tema) se pronuncia *wa*, **を**
 | Partícula | Romaji | Para qué sirve | Ejemplo | English |
 |---|---|---|---|---|
 | は | wa | tema: “en cuanto a…” | わたしは パブロです (*watashi wa Paburo desu*, soy Pablo) | topic: “as for…”; “I am Pablo.” |
-| が | ga | lo que gusta o lo que hay en un lugar | ねこが すきです (*neko ga suki desu*, me gustan los gatos) | what is liked or what is present; “I like cats.” |
-| を | o | cosa sobre la que haces una acción | コーヒーを おねがいします (*koohii o onegaishimasu*, un café, por favor) | direct object; “A coffee, please.” |
+| が | ga | sujeto, por ejemplo quién llega o qué hay en un lugar | ねこが すきです (*neko ga suki desu*, me gustan los gatos) | subject marker; “I like cats.” |
+| を | o | objeto directo de la acción | コーヒーを おねがいします (*koohii o onegaishimasu*, un café, por favor) | direct object; “A coffee, please.” |
 | に | ni | destino, momento, lugar donde algo está o persona receptora | はちじに しゅっぱつします (*hachiji ni shuppatsu shimasu*, salgo a las ocho) | destination, time, location of something, or recipient; “I leave at eight.” |
 | で | de | lugar donde haces algo o medio | レストランで たべます (*resutoran de tabemasu*, como en el restaurante) | place of action or means; “I eat at the restaurant.” |
 | の | no | relación, posesión o “de” | わたしの かばん (*watashi no kaban*, mi bolso) | relation, possession, or “of”; “my bag” |
@@ -40,6 +40,32 @@ lo que te gusta. En el ejemplo de la tabla, son los gatos.
 > *watashi no kaban desu.*<br>
 > Es mi bolso.
 > English: It is my bag.
+
+## Elegir entre は, が y を
+
+Imagina que estás contando quién va a venir a una comida familiar. Usa
+**むすめ** (*musume*, mi hija) en las tres respuestas y fíjate en qué cambia.
+
+| Situación o pregunta | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Estamos hablando de tu hija. ¿Va a venir? | むすめ は きます。 | musume wa kimasu. | Mi hija viene. | My daughter is coming. |
+| ¿Quién viene? | むすめ が きます。 | musume ga kimasu. | Viene mi hija. | My daughter is the one coming. |
+| ¿A quién vas a llevar a la comida? | むすめ を つれて いきます。 | musume o tsurete ikimasu. | Voy a llevar a mi hija. | I'm taking my daughter with me. |
+
+En la primera respuesta, **は** (*wa*) presenta a tu hija como tema.
+En la segunda, **が** (*ga*) identifica quién viene. En la tercera,
+**を** (*o*) marca a la persona que llevas. Si ya está claro que habláis
+de tu hija, con **きます** (*kimasu*, viene) suele bastar.
+
+**English.** Here *wa* sets the topic, *ga* identifies who is coming, and
+*o* marks the direct object of “take.” English can signal the same emphasis
+with the surrounding question or by saying “She's the one coming.”
+
+Al presentarte, **わたし は スペインじん です** (*watashi wa supeinjin desu*,
+soy español/a) introduce información sobre ti. Si alguien pregunta quién
+es de España, **わたし が スペインじん です** (*watashi ga supeinjin desu*,
+soy yo) identifica a la persona. En inglés el contraste sería “I'm from
+Spain” en una presentación e “I'm the one from Spain” al identificarte.
 
 ## En la estación: destino, acción y qué hay
 

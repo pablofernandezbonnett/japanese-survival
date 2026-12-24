@@ -49,7 +49,7 @@ La transformación y más ejemplos están en [Quiero ir y quiero hacer](./17-qui
 | ahora / futuro amable | いきます | ikimasu | voy / iré | go / will go |
 | pasado amable | いきました | ikimashita | fui | went |
 | negativo amable | いきません | ikimasen | no voy / no iré | do not go / will not go |
-| pasado negativo amable | いきませんでした | ikimasen deshita | no fui / no fui a ir | did not go |
+| pasado negativo amable | いきませんでした | ikimasen deshita | no fui | did not go |
 
 No la llames “infinitivo” en sentido estricto: `いく` (*iku*) es la forma de
 diccionario. Para hablar de forma segura, usa `いきます` (*ikimasu*).
@@ -124,6 +124,30 @@ Son tres ideas distintas:
 
 `はなせました` (*hanasemashita*) es pasado: “pude hablar”. Para preguntar si
 alguien puede hablar ahora, usa `はなせますか` (*hanasemasu ka*).
+
+## Hacer algo y saber hacerlo
+
+Con algunas actividades, puedes aprender juntas la expresión para hacerlas
+y la expresión para decir que sabes o puedes hacerlas.
+
+| Pregunta que quieres contestar | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| ¿Quién conduce hoy? | わたし が うんてん します。 | watashi ga unten shimasu. | Conduzco yo. | I'll be the one driving. |
+| ¿Sabes conducir? | はい、うんてん が できます。 | hai, unten ga dekimasu. | Sí, sé conducir. | Yes, I can drive. |
+| ¿Qué haces los fines de semana? | うち で りょうり します。 | uchi de ryouri shimasu. | Cocino en casa. | I cook at home. |
+| ¿Sabes cocinar? | はい、りょうり が できます。 | hai, ryouri ga dekimasu. | Sí, sé cocinar. | Yes, I can cook. |
+| ¿Quién se encarga de reservar? | わたし が よやく します。 | watashi ga yoyaku shimasu. | Yo hago la reserva. | I'll make the reservation. |
+| ¿Se puede reservar por internet? | はい、ネット で よやく が できます。 | hai, netto de yoyaku ga dekimasu. | Sí, se puede reservar por internet. | Yes, you can book online. |
+
+Aprende los dos bloques completos. **うんてん します** (*unten shimasu*,
+conducir) expresa la acción. **うんてん が できます** (*unten ga dekimasu*,
+saber o poder conducir) expresa capacidad. Aquí **が** (*ga*) acompaña a
+la actividad **うんてん** (*unten*, conducción).
+
+**English.** Use *shimasu* to say what someone does or will do. In these
+examples, *ga dekimasu* says that an activity is possible. Depending on the
+context, English *can* describes a skill (*I can drive*) or an option
+(*You can book online*).
 
 ## Pregunta y respuesta con tiempo
 
