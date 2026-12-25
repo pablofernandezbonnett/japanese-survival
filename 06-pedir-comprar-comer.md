@@ -88,6 +88,25 @@ opción que eliges. En los pedidos de arriba, `を` (*o*) marca qué pides.
 `ください` (*kudasai*) y `おねがいします` (*onegaishimasu*) son opciones amables.
 Para empezar, usa una de las dos; no hace falta combinarlas en cada frase.
 
+## Probarte ropa y decir cómo te queda
+
+| Situación | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Quieres probarte la prenda. | しちゃく して も いい です か。 | shichaku shite mo ii desu ka? | ¿Me la puedo probar? | May I try it on? |
+| El personal te pregunta por la talla. | サイズ は どう です か。 | saizu wa dou desu ka? | ¿Qué tal la talla? | How does it fit? |
+| Te queda un pelín grande. | ちょっと おおきい です。 | chotto ookii desu. | Me queda un pelín grande. | It's a bit big on me. |
+| Quieres describir el tamaño con un tono neutro. | すこし おおきい です。 | sukoshi ookii desu. | Me queda un poco grande. | It's a little big on me. |
+| La talla te va bien. | ちょうど いい です。 | choudo ii desu. | Me queda justo bien. | It fits just right. |
+| La talla te va demasiado grande. | おおきすぎます。 | ookisugimasu. | Me queda demasiado grande. | It's too big on me. |
+
+**ちょっと** (*chotto*, un poco) y **すこし** (*sukoshi*, un poco) se pueden
+usar aquí para expresar lo mismo. **ちょっと** también ayuda a suavizar el
+comentario. **ちょうど** (*choudo*, justo) indica que la talla es la adecuada
+en este ejemplo.
+
+**English.** *Chotto* and *sukoshi* can both mean “a little.” In this
+exchange, *choudo ii* means “just right” and *ookisugimasu* means “too big.”
+
 ## En la caja del konbini
 
 Deja la compra en el mostrador y escucha las palabras clave. El orden puede

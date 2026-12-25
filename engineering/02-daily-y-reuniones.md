@@ -62,6 +62,24 @@ verificado.
 
 `を` (*o*) señala lo que compruebas, en este caso la especificación.
 
+## Avisar de un plazo difícil o una tarea lista
+
+| Situación | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Te preguntan si puedes tenerlo para mañana. | あした まで に は、ちょっと むずかしい です。 | ashita made ni wa, chotto muzukashii desu. | Para mañana va a estar complicado. | Tomorrow might be difficult. |
+| Propones el viernes. | きんようび まで に は できます。 | kinyoubi made ni wa dekimasu. | Para el viernes sí puedo tenerlo. | I can have it ready by Friday. |
+| Has terminado la tarea. | できました。 | dekimashita. | Ya está listo. | It's ready. |
+
+**ちょっと むずかしい です** (*chotto muzukashii desu*, va a estar
+complicado) sirve para avisar con tacto. Si puedes comprometerte a otra
+fecha, dila. Al terminar la tarea, **できました** (*dekimashita*, ya está
+listo) comunica el resultado. Entre personas de confianza puedes oír
+**できた** (*dekita*, ya está listo).
+
+**English.** The first reply softens the message that the deadline will be
+hard to meet. “I can have it ready by Friday” gives a date. When someone is
+waiting for the result, *dekimashita* is the polite way to say “It's ready.”
+
 ## Pedir claridad y compartir el estado
 
 > **しつもん は あります か。**<br>

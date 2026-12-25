@@ -142,6 +142,22 @@ por favor), `で` (*de*) indica el sistema de escritura que quieres que usen.
 En ambas frases, `を` (*o*) marca el objeto. El verbo indica si le pides a
 la otra persona que lo mire o que te lo muestre.
 
+## Pedir permiso para hacer algo
+
+| Situación | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Hay un asiento libre. | ここ に すわって も いい です か。 | koko ni suwatte mo ii desu ka? | ¿Me puedo sentar aquí? | May I sit here? |
+| Quieres entrar en el aula. | はいって も いい です か。 | haitte mo ii desu ka? | ¿Puedo entrar? | May I come in? |
+| Quieres hacer una foto. | しゃしん を とって も いい です か。 | shashin o totte mo ii desu ka? | ¿Puedo hacer una foto? | May I take a photo? |
+| Te dan permiso. | はい、どうぞ。 | hai, douzo. | Sí, adelante. | Yes, go ahead. |
+
+Usa la forma en **て** (*-te*) con **も いい です か** (*mo ii desu ka?*)
+para preguntar si tú puedes hacer algo. Con **すわって ください** (*suwatte
+kudasai*, siéntese, por favor) pides que se siente la otra persona.
+
+**English.** *-te mo ii desu ka?* means “May I…?” or “Is it okay if I…?”
+It asks for permission. *-te kudasai* asks someone else to do something.
+
 ## Pedir ayuda y manejar objetos
 
 | Forma ます (lectura y romaji) | Uso | Ejemplo | Romaji | Español | English |

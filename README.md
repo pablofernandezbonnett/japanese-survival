@@ -136,7 +136,10 @@ la pregunta. Aprender una frase aislada no prepara para una conversación.
     — recognise actions happening now, common contractions, and close-sounding
     words / reconocer acciones en curso, contracciones comunes y palabras de
     sonido parecido.
-19. [Engineering Japanese](./engineering/README.md) *(optional / opcional)* —
+19. [At the clinic / En la consulta](./19-en-la-consulta.md) — check in, say
+    where it hurts, and ask for written clarification / presentarte en
+    recepción, decir dónde te duele y pedir que te lo escriban.
+20. [Engineering Japanese](./engineering/README.md) *(optional / opcional)* —
     vocabulary, meetings, and work status for basic participation / vocabulario,
     reuniones y estados de trabajo para entender y participar de forma básica.
 
@@ -158,8 +161,8 @@ Las futuras ampliaciones deben seguir siendo breves, prácticas y validadas:
 
 - food, allergies, and dietary restrictions / comida, alergias y restricciones
   alimentarias;
-- doctor, pharmacy, and non-critical emergencies / médico, farmacia y
-  urgencias no críticas;
+- pharmacy and asking for help outside a scheduled appointment / farmacia y
+  pedir ayuda fuera de una consulta programada;
 - chat, email, and polite workplace conversations / chat, correo y
   conversaciones de cortesía en el trabajo;
 - interviews or recruiter conversations when genuinely needed / entrevistas o

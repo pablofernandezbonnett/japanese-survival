@@ -70,6 +70,29 @@ Consulta [Escuchar vocales largas y vocales muy suaves](./01-hiragana.md#escucha
 **English.** The first sound in *shite* is close to the *sh* in “ship.”
 The *i* between *sh* and *t* is often devoiced and can be hard to hear.
 
+## Decir que ahora no estás haciendo algo
+
+| Situación | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Quieren saber si estás trabajando ahora. | いま は しごと を していません。 | ima wa shigoto o shite imasen. | Ahora no estoy trabajando. | I'm not working right now. |
+| Te preguntan si vas a trabajar mañana. | あした は しごと を しません。 | ashita wa shigoto o shimasen. | Mañana no voy a trabajar. | I won't work tomorrow. |
+| Te llaman en mitad del trabajo. | いま、しごとちゅう です。 | ima, shigotochuu desu. | Ahora mismo estoy trabajando. | I'm working right now. |
+
+Para negar la acción en curso, cambia **います** (*imasu*) por **いません**
+(*imasen*) después de la forma en *-te*. **しごとちゅう** (*shigotochuu*, en
+pleno trabajo) se usa con **です** (*desu*) para describir la situación.
+Para decir que ahora no estás trabajando, usa la primera respuesta.
+
+**English.** “I'm not working right now” describes what's happening now.
+“I won't work tomorrow” describes a future plan. *-chuu* means “in the
+middle of” an activity and also appears on signs.
+
+| Cartel | Romaji | Español | English |
+|---|---|---|---|
+| 営業中（えいぎょうちゅう） | eigyouchuu | abierto al público | open for business |
+| 準備中（じゅんびちゅう） | junbichuu | en preparación | getting ready to open |
+| 工事中（こうじちゅう） | koujichuu | en obras | under construction |
+
 ## Sonidos cercanos que conviene separar
 
 Una vocal repetida y una `っ` pequeña cambian el ritmo. La primera mantiene dos
