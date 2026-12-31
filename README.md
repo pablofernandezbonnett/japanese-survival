@@ -139,7 +139,10 @@ la pregunta. Aprender una frase aislada no prepara para una conversación.
 19. [At the clinic / En la consulta](./19-en-la-consulta.md) — check in, say
     where it hurts, and ask for written clarification / presentarte en
     recepción, decir dónde te duele y pedir que te lo escriban.
-20. [Engineering Japanese](./engineering/README.md) *(optional / opcional)* —
+20. [Connectors and adverbs / Conectores y adverbios](./20-conectores-y-adverbios.md)
+    — sequence, reasons, choices, and certainty / ordenar pasos, explicar
+    motivos, ofrecer opciones y decir con qué seguridad hablas.
+21. [Engineering Japanese](./engineering/README.md) *(optional / opcional)* —
     vocabulary, meetings, and work status for basic participation / vocabulario,
     reuniones y estados de trabajo para entender y participar de forma básica.
 

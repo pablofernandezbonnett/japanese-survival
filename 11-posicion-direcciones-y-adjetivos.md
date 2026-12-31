@@ -199,6 +199,37 @@ estatura usa `せが ひくい` (*se ga hikui*, ser bajo de estatura); para “b
 tacto) describe el agua. `さむい` (*samui*, hace frío) describe el tiempo en
 el diálogo anterior.
 
+## Cómo estás y cómo te parece algo
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| わるい | warui | malo; por ejemplo, al hablar de la calidad | bad |
+| 速い（はやい） / 遅い（おそい） | hayai / osoi | rápido / lento | fast / slow |
+| べんり | benri | práctico, cómodo | convenient |
+| やさしい | yasashii | amable, atento; para describir a alguien | kind, gentle |
+| いそがしい / ひま | isogashii / hima | ocupado / libre, con tiempo | busy / free |
+| ねむい | nemui | tener sueño | sleepy |
+| たのしい | tanoshii | divertido; pasarlo bien | fun, enjoyable |
+| うれしい | ureshii | estar contento por algo | happy, glad |
+| かなしい | kanashii | estar triste | sad |
+| こわい | kowai | dar miedo / tener miedo | scary / scared |
+| おこって います | okotte imasu | estar enfadado | be angry |
+| つかれて います | tsukarete imasu | estar cansado | be tired |
+| あぶない！ | abunai! | ¡Cuidado! / ¡Es peligroso! | Watch out! / That's dangerous! |
+
+| Quién | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Otra persona | あした は ひま です か。 | ashita wa hima desu ka? | ¿Mañana tienes tiempo? | Are you free tomorrow? |
+| Tú | あした は ちょっと いそがしい です。 | ashita wa chotto isogashii desu. | Mañana estoy algo ocupado/a. | I'm a little busy tomorrow. |
+
+Para horarios, **早い（はやい）** (*hayai*, temprano; **English:** early) se
+escribe con otro kanji. **遅い（おそい）** (*osoi*) también significa «tarde»
+en ese contexto.
+
+Usa **たのしい** (*tanoshii*, divertido) para hablar de una actividad que
+disfrutas y **うれしい** (*ureshii*, contento) para reaccionar a algo que te
+alegra, como una buena noticia.
+
 ## Qué sigue
 
 El siguiente complemento natural es

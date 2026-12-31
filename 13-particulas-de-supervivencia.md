@@ -17,6 +17,7 @@ Al funcionar como partículas, **は** (*wa*, tema) se pronuncia *wa*, **を**
 | に | ni | destino, momento, lugar donde algo está o persona receptora | はちじに しゅっぱつします (*hachiji ni shuppatsu shimasu*, salgo a las ocho) | destination, time, location of something, or recipient; “I leave at eight.” |
 | で | de | lugar donde haces algo o medio | レストランで たべます (*resutoran de tabemasu*, como en el restaurante) | place of action or means; “I eat at the restaurant.” |
 | の | no | relación, posesión o “de” | わたしの かばん (*watashi no kaban*, mi bolso) | relation, possession, or “of”; “my bag” |
+| か | ka | cierra una pregunta | どこ ですか (*doko desu ka?*, ¿dónde está?) | question marker; “Where is it?” |
 
 Con **X が すきです** (*X ga suki desu*, me gusta X), **が** (*ga*) marca
 lo que te gusta. En el ejemplo de la tabla, son los gatos.
@@ -106,7 +107,8 @@ El mismo uso de `で` aparece al preguntar si puedes pagar
 **に** (*ni*, a / en un momento / para alguien) y **へ** (*e*, hacia) pueden
 marcar el destino con **いきます** (*ikimasu*, ir): **えきに いきます** (*eki ni
 ikimasu*, voy a la estación) y **えきへ いきます** (*eki e ikimasu*, voy hacia la
-estación) funcionan. Usa **に** (*ni*) como opción por defecto: también la
+estación) funcionan en indicaciones cotidianas. Usa **に** (*ni*) como opción
+por defecto: también la
 necesitarás para horas y para la persona que recibe algo. No hace falta usar
 **へ** (*e*) para “dar a alguien” por ahora, aunque algunos resúmenes lo
 simplifiquen así.
@@ -140,8 +142,8 @@ simplifiquen así.
 
 Para una hora, **から** (*kara*, desde) y **まで** (*made*, hasta) van en pareja.
 Para un recorrido, también: **えきから ホテルまで** (*eki kara hoteru made*, desde
-la estación hasta el hotel). En esta nota usa **から** (*kara*) solo como “desde”;
-su uso para explicar una causa llegará más adelante.
+la estación hasta el hotel). Para su uso como «porque», sigue con
+[conectores de motivo y contraste](./20-conectores-y-adverbios.md#explicar-un-motivo-o-un-contraste).
 
 > **クラス は なんじ から なんじまで です か。**<br>
 > *kurasu wa nanji kara nanji made desu ka?*<br>
@@ -183,6 +185,24 @@ manzanas y plátanos). **や** (*ya*, y cosas así) deja abierta la lista:
 > *ringo ya banana o kaimasu.*<br>
 > Compro manzanas, plátanos y cosas así.
 > English: I am buying apples, bananas, and things like that.
+
+## Limitar y matizar lo que dices
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| みず だけ あります。 | mizu dake arimasu. | Solo hay agua. | Water is all there is. |
+| みず しか ありません。 | mizu shika arimasen. | Solo hay agua, no hay nada más. | There's nothing but water. |
+| みぎ です ね。 | migi desu ne. | A la derecha, ¿verdad? | To the right, right? |
+| あそこ です よ。 | asoko desu yo. | Está allí. | It's over there. |
+
+**だけ** (*dake*, solo) limita lo que dices. **しか** (*shika*, solo) destaca
+que no hay más y va con una forma negativa, como **ありません** (*arimasen*,
+no hay). En los dos ejemplos sigue habiendo agua.
+
+Al final de una frase, **ね** (*ne*) puede buscar confirmación y **よ** (*yo*)
+puede marcar información que le das a la otra persona. Si estás confirmando
+una indicación, usa el ejemplo con **ね**. Si sabes dónde está algo y te
+preguntan, puedes responder con el ejemplo con **よ**.
 
 ## Regla de supervivencia
 

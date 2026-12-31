@@ -163,12 +163,12 @@ puedas.
 | Persona | Japonés | Romaji | Español | English | Uso seguro |
 |---|---|---|---|---|---|
 | yo | わたし | watashi | yo | I | opción amable y segura para hablar de ti |
-| nosotros/as | わたしたち | watashitachi | nosotros/as | we | grupo que te incluye |
+| nosotros/as | 私たち（わたしたち） | watashitachi | nosotros/as | we | grupo que te incluye |
 | tú / usted | あなた | anata | tú / usted | you | reconócelo; con una persona, suele sonar mejor `nombre + さん` (*namae + san*, nombre + trato respetuoso) |
 | vosotros/as / ustedes | あなたたち | anatatachi | vosotros/as / ustedes | you (plural) | correcto, pero muy directo; para dirigirte a un grupo, `みなさん` (*minasan*, todos/as) suele ser más natural |
-| él | かれ | kare | él | he | también puede significar “novio”, según el contexto |
-| ella | かのじょ | kanojo | ella | she | también puede significar “novia”, según el contexto |
-| ellos/as; grupo mixto | かれら | karera | ellos/as | they | grupo de hombres o mixto; úsalo sobre todo para reconocerlo |
+| él | 彼（かれ） | kare | él | he | también puede significar “novio”, según el contexto |
+| ella | 彼女（かのじょ） | kanojo | ella | she | también puede significar “novia”, según el contexto |
+| ellos/as; grupo mixto | 彼ら（かれら） | karera | ellos/as | they | grupo de hombres o mixto; úsalo sobre todo para reconocerlo |
 | ellas | かのじょたち | kanojotachi | ellas | they | grupo solo de mujeres; menos frecuente en conversación básica |
 
 El sustituto más natural de “tú” es el nombre: `さとうさんは どうですか`
@@ -251,6 +251,18 @@ amigo/a). Ese es el patrón que conviene copiar primero.
 `と` (*to*) enumera las dos opciones y `が` (*ga*) marca la opción que se
 prefiere. `に` (*ni*) indica el destino al que llegó la persona. `か` (*ka*)
 cierra las preguntas.
+
+También puedes oír **なぜ** (*naze*, por qué), sobre todo en contextos más
+formales. Puedes preguntar **なぜ にほん に きました か。** (*naze Nihon ni
+kimashita ka?*, «¿Por qué vino a Japón?»; **English:** Why did you come to
+Japan?) y dar la misma respuesta del diálogo anterior. Para una distancia,
+duración o cantidad aproximada, usa
+**どれくらい** (*dorekurai*, cuánto / más o menos cuánto).
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| えき まで どれくらい かかります か。 | eki made dorekurai kakarimasu ka? | ¿Cuánto se tarda hasta la estación? | How long does it take to get to the station? |
+| じゅっぷん ぐらい です。 | juppun gurai desu. | Unos diez minutos. | About ten minutes. |
 
 ## Preguntar por alguien con だれ (*dare*, quién)
 

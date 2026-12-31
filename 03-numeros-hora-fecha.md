@@ -370,15 +370,16 @@ minutos), `にじゅっぷん` (*nijuppun*, veinte minutos).
 
 | Idea | Japonés | Romaji | English |
 |---|---|---|---|
-| hoy | きょう | kyou | today |
-| mañana | あした | ashita | tomorrow |
-| ayer | きのう | kinou | yesterday |
+| hoy | 今日（きょう） | kyou | today |
+| mañana | 明日（あした） | ashita | tomorrow |
+| ayer | 昨日（きのう） | kinou | yesterday |
 | anteayer | おととい | ototoi | the day before yesterday |
 | pasado mañana | あさって | asatte | the day after tomorrow |
 | cada día | まいにち | mainichi | every day |
-| por la mañana | あさ | asa | in the morning |
+| ahora | 今（いま） | ima | now |
+| por la mañana | 朝（あさ） | asa | in the morning |
 | al mediodía / durante el día | ひる | hiru | at noon / during the day |
-| por la noche | ばん | ban | in the evening / at night |
+| por la noche | 晩（ばん） | ban | in the evening / at night |
 
 | Periodo | Japonés | Romaji | English |
 |---|---|---|---|
@@ -429,6 +430,7 @@ acompaña al momento en que esperas volver a ver a la otra persona.
 |---|---|---|---|
 | また あした。 | mata ashita. | Hasta mañana. | See you tomorrow. |
 | また らいしゅう。 | mata raishuu. | Hasta la semana que viene. | See you next week. |
+| また きます。 | mata kimasu. | Volveré. | I’ll come again. |
 
 Los meses se forman con número + `がつ` (*gatsu*). Memoriza la tabla como una
 serie; julio usa `しちがつ` (*shichigatsu*), no una lectura con `nana`.

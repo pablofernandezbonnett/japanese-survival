@@ -96,6 +96,21 @@ hermano en una lista, y `が` (*ga*) marca a ambas personas con `います`
 Si no quieres dar detalles, `かぞくは さんにんです` ya es una respuesta
 completa. La información personal es opcional, no un ejercicio de precisión.
 
+## Hablar de una pareja o de una cita
+
+Aprende estas palabras para cuando alguien cercano las mencione.
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| 彼氏（かれし） | kareshi | novio | boyfriend |
+| かのじょ | kanojo | novia, o «ella» según el contexto | girlfriend, or she depending on context |
+| デート | deeto | cita romántica | date |
+| 愛（あい） | ai | amor, como sustantivo | love |
+
+Si te dicen **きょう は デート です。** (*kyou wa deeto desu.*, «Hoy tengo una
+cita»; **English:** I have a date today), puedes responder **いい です ね。**
+(*ii desu ne.*, «¡Qué bien!»; **English:** That sounds nice).
+
 ## Regalos y acontecimientos familiares
 
 | Forma ます (lectura y romaji) | Uso | Ejemplo | Romaji | Español | English |

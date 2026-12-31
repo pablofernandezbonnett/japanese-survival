@@ -203,8 +203,8 @@ Lee lo que te dicen y responde en voz alta antes de abrir las soluciones.
 
 ## Verbos cotidianos que ya puedes practicar
 
-- **Existencia:** `あります` (*arimasu*, hay cosas) y `います` (*imasu*, hay personas o animales) en [el barrio](./16-donde-vivo-y-mi-barrio.md#qué-hay-en-el-barrio).
-- **Compras:** `かいます` (*kaimasu*, comprar) y `いります` (*irimasu*, necesitar) en [tiendas y restaurantes](./06-pedir-comprar-comer.md).
+- **Existencia:** `ある` (*aru*, haber / tener algo) es la forma de diccionario de `あります` (*arimasu*). Para personas o animales se usa `います` (*imasu*, hay / está). Practica con [el barrio](./16-donde-vivo-y-mi-barrio.md#qué-hay-en-el-barrio).
+- **Compras:** `買う（かう）` (*kau*, comprar) pasa a `かいます` (*kaimasu*) en forma cortés. `探す（さがす）` (*sagasu*, buscar) aparece como `さがして います` (*sagashite imasu*, estoy buscando) en [tiendas y restaurantes](./06-pedir-comprar-comer.md#buscar-un-artículo-y-hablar-de-las-compras). Allí también puedes practicar `いります` (*irimasu*, necesitar).
 - **Capacidad:** `できます` (*dekimasu*, poder hacer algo) en [preguntas y frases base](./04-preguntas-y-frases-base.md).
 - **Direcciones:** `まがって ください` (*magatte kudasai*, gire, por favor) en [posición y direcciones](./11-posicion-direcciones-y-adjetivos.md).
 - **Rutina:** `あそびます` (*asobimasu*, jugar o divertirse) en [la rutina diaria](./14-rutina-diaria.md#acciones-de-alto-uso).

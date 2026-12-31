@@ -414,6 +414,28 @@ persona o del local. `わたしの おすすめは…` deja claro que das tu opi
 decir si algo está caliente, frío o picante, reutiliza los adjetivos de
 [Posición, direcciones y adjetivos](./11-posicion-direcciones-y-adjetivos.md#adjetivos-que-más-desbloquean-situaciones).
 
+## Antes, durante y después de comer
+
+| Momento | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Ves la comida antes de probarla | おいしそう です。 | oishisou desu. | Tiene muy buena pinta. | It looks delicious. |
+| Os disponéis a comer | いただきます。 | itadakimasu. | Que aproveche; fórmula al empezar a comer. | Said before eating to show appreciation. |
+| Alguien propone brindar | かんぱい！ | kanpai! | ¡Salud! | Cheers! |
+| Ya la has probado | 美味しい（おいしい）です。 | oishii desu. | Está rico. | It's delicious. |
+| Te ofrecen más | おなか が いっぱい です。 | onaka ga ippai desu. | Estoy lleno/a. | I'm full. |
+| Terminas de comer | ごちそうさま でした。 | gochisousama deshita. | Gracias por la comida. | Thank you for the meal. |
+
+Si quien te invita pregunta **おかわり は いかが です か。** (*okawari wa
+ikaga desu ka?*, «¿Quiere repetir?»; **English:** Would you like seconds?),
+puedes responder **ありがとう ございます。おなか が いっぱい です。**
+(*arigatou gozaimasu. onaka ga ippai desu.*, «Gracias, estoy lleno/a»;
+**English:** Thank you, I'm full). Entre gente cercana también puedes oír
+**おなか いっぱい。** (*onaka ippai.*, «Estoy lleno/a»; **English:** I'm full).
+
+En un menú, **麺（めん）** (*men*, fideos; **English:** noodles) indica el
+tipo de comida. Puedes preguntar **どんな めん です か。** (*donna men desu
+ka?*, «¿Qué tipo de fideos son?»; **English:** What kind of noodles are they?).
+
 ## Cocinar y guardar ingredientes
 
 | Forma ます (lectura y romaji) | Uso | Ejemplo | Romaji | Español | English |
