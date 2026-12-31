@@ -54,6 +54,18 @@ empieza por reconocer el tema de la conversación.
 | クラウド | kuraudo | cloud / nube | cloud | infraestructura cloud |
 | 開発（かいはつ） | kaihatsu | desarrollo | development | trabajo o área de desarrollo |
 
+### La empresa y el equipo
+
+| Japonés | Romaji | Español | English |
+|---|---|---|---|
+| 会社（かいしゃ） | kaisha | empresa; también el lugar de trabajo, según el contexto | company; workplace |
+| 上司（じょうし） | joushi | superior, jefe/a | supervisor, boss |
+
+> **じょうし に かくにん します。**<br>
+> *joushi ni kakunin shimasu.*<br>
+> Lo consultaré con mi jefe/a.<br>
+> English: I'll check with my supervisor.
+
 ## Tres palabras que no conviene sobreinterpretar
 
 `確認（かくにん）` (*kakunin*, comprobación / confirmación) significa comprobar o

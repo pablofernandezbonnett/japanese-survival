@@ -123,6 +123,17 @@ hablar de comida](./06-pedir-comprar-comer.md#acciones-de-una-receta-mínima).
 compras. `を` (*o*) marca lo que escuchas, cortas, te pones o compras. Fíjate
 en qué palabra aparece antes de `を` para distinguir los significados.
 
+## Reconocer el estado en conversación informal
+
+| Informal | Romaji | Cortés | Romaji | Español | English |
+|---|---|---|---|---|---|
+| 怒っている（おこっている） | okotte iru | おこって います | okotte imasu | está enfadado/a | is angry |
+| 疲れている（つかれている） | tsukarete iru | つかれて います | tsukarete imasu | está cansado/a | is tired |
+
+Si alguien pregunta **つかれて います か。** (*tsukarete imasu ka?*, «¿Estás
+cansado/a?»; **English:** Are you tired?), puedes decir **はい、すこし。**
+(*hai, sukoshi.*, «Sí, un poco»; **English:** Yes, a little).
+
 ## Tres bloques cotidianos
 
 Apréndelos como expresiones completas. Son útiles para reconocer conversación

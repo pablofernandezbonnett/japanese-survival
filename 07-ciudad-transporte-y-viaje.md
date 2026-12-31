@@ -30,6 +30,17 @@ Palabras de señal: `みぎ` (*migi*, derecha), `ひだり` (*hidari*, izquierda
 lejos). Para posiciones, cruces y frases completas de indicación, sigue con
 [Posición, direcciones y adjetivos](./11-posicion-direcciones-y-adjetivos.md).
 
+| Si buscas… | Japonés | Romaji | English |
+|---|---|---|---|
+| el banco | 銀行（ぎんこう） | ginkou | bank |
+| el aeropuerto | 空港（くうこう） | kuukou | airport |
+| el metro | 地下鉄（ちかてつ） | chikatetsu | subway |
+
+Si tienes la dirección o el mapa en el móvil, puedes señalar un
+**場所（ばしょ）** (*basho*, lugar; **English:** place) y preguntar
+**この ばしょ は どこ です か。** (*kono basho wa doko desu ka?*, «¿Dónde
+queda este lugar?»; **English:** Where is this place?).
+
 ## Tren, autobús y salida
 
 > **この でんしゃ は とうきょう えき に いきます か。**<br>

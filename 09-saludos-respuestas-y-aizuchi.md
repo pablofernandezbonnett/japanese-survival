@@ -78,6 +78,20 @@ Para practicar lo que viene después del saludo, sigue el
 [guion de caja del konbini](./06-pedir-comprar-comer.md#en-la-caja-del-konbini)
 o el de [entrar y pedir en una cafetería](./06-pedir-comprar-comer.md#entras-y-pides-en-una-cafetería).
 
+## Entrar en casa ajena o en un despacho
+
+| Situación | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Te reciben con どうぞ (*douzo*, adelante) en su casa | おじゃま します。 | ojama shimasu. | Con permiso. | Thank you for having me. |
+| Te dan paso a un despacho | しつれい します。 | shitsurei shimasu. | Con permiso. | Excuse me. |
+| Has cometido un error con alguien cercano | ごめんなさい。 | gomennasai. | Lo siento. | I'm sorry. |
+| Alguien te da las gracias | どういたしまして。 | dou itashimashite. | De nada. | You're welcome. |
+| Alguien se va de viaje | き を つけて。 | ki o tsukete. | Cuídate / ten cuidado. | Take care. |
+
+Al despedir a alguien con quien mantienes un trato cortés, puedes decir
+**き を つけて ください。** (*ki o tsukete kudasai.*, «Cuídese»;
+**English:** Please take care).
+
 ## Trabajo: reconocer el esfuerzo
 
 > **おつかれさま です。**<br>
@@ -151,6 +165,38 @@ dificultad; no significa que hayas entendido todos los detalles ni que vayas a
 resolverla. `ざんねんですね` (*zannen desu ne*, qué pena) es empatía, no una
 disculpa: si la culpa es tuya, añade `すみません` (*sumimasen*, lo siento /
 perdón) cuando corresponda.
+
+## Reacciones, ánimo y pausas al hablar
+
+| Situación | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Un amigo consigue algo que quería | やった！ | yatta! | ¡Bien! / ¡Lo conseguimos! | Yay! / We did it! |
+| Alguien cercano va a hacer un examen | がんばって。 | ganbatte. | ¡Ánimo! | Good luck! |
+| Reaccionas a una noticia increíble entre amigos | うそ！ | uso! | ¡No me digas! | No way! |
+| Oyes un ruido inesperado | びっくり した。 | bikkuri shita. | ¡Qué susto! / Me sorprendí. | That startled me. / I was surprised. |
+| Te preguntan si puedes ayudar y aceptas | もちろん です。 | mochiron desu. | Por supuesto. | Of course. |
+| Ves que se cumple lo que esperabas | やっぱり。 | yappari. | Ya me lo imaginaba. | Just as I thought. |
+| Vas a empezar una tarea | よし！ | yoshi! | ¡Bien, vamos! | All right, let's do this! |
+| Te preguntan qué tal te ha ido | まあまあ です。 | maamaa desu. | Más o menos / regular. | So-so. |
+| Necesitas un momento para pensar | ええと… | eeto... | Eh… / a ver… | Um… / let me see… |
+| Quieres llamar la atención antes de hablar | あのう… | anou... | Disculpe… / eh… | Excuse me… / um… |
+
+En un diálogo informal, **なんか へん です。** (*nanka hen desu.*, «Hay
+algo raro»; **English:** Something seems odd) deja vaga la impresión. En
+**なんか のみたい。** (*nanka nomitai.*, «Quiero beber algo»; **English:**
+I want something to drink), **なんか** (*nanka*) tiene el sentido de «algo».
+Para seguir hablando después de una pausa, practica con
+[conectores y adverbios](./20-conectores-y-adverbios.md).
+
+### Reacciones que puedes reconocer entre gente cercana
+
+| Japonés | Romaji | Cuándo se oye | English |
+|---|---|---|---|
+| しんぱい しないで。 | shinpai shinaide. | No te preocupes; al tranquilizar a alguien. | Don't worry. |
+| おちついて。 | ochitsuite. | Tranquilízate; puede sonar directo. | Calm down. |
+| もったいない。 | mottainai. | Qué desperdicio; por ejemplo, al tirar comida en buen estado. | What a waste. |
+| めんどうくさい。 | mendoukusai. | Qué rollo / qué engorro; queja informal sobre una tarea. | What a hassle. |
+| しかた ない。 | shikata nai. | Qué le vamos a hacer; al aceptar algo que no se puede cambiar. | It can't be helped. |
 
 ## Mini conversaciones para responder, no solo reconocer
 
