@@ -142,7 +142,12 @@ la pregunta. Aprender una frase aislada no prepara para una conversación.
 20. [Connectors and adverbs / Conectores y adverbios](./20-conectores-y-adverbios.md)
     — sequence, reasons, choices, and certainty / ordenar pasos, explicar
     motivos, ofrecer opciones y decir con qué seguridad hablas.
-21. [Engineering Japanese](./engineering/README.md) *(optional / opcional)* —
+21. [Everyday sentence patterns / Estructuras para conversar](./21-estructuras-para-conversar.md)
+    — make plans, say what's done or still pending, talk about obligations and
+    old habits, and compare options / contar tus planes, decir qué acabas de
+    hacer o qué queda pendiente, hablar de obligaciones y hábitos de antes, y
+    comparar opciones.
+22. [Engineering Japanese](./engineering/README.md) *(optional / opcional)* —
     vocabulary, meetings, and work status for basic participation / vocabulario,
     reuniones y estados de trabajo para entender y participar de forma básica.
 

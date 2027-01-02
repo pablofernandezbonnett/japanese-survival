@@ -138,6 +138,20 @@ Lee lo que te dicen y responde en voz alta antes de abrir las soluciones.
 
 </details>
 
+### Pedir consejo en la estación
+
+Para pedir consejo, usa una palabra de pregunta y un verbo en forma *-tara*
+seguido de **いい です か** (*ii desu ka?*, «¿qué sería mejor?» en este patrón).
+**どう したら いい です か。** (*dou shitara ii desu ka?*, «¿Qué hago?») sirve
+si no sabes por dónde empezar.
+
+| Quién | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Tú, al personal | なごや に いきたい です。どの でんしゃ に のったら いい です か。 | Nagoya ni ikitai desu. dono densha ni nottara ii desu ka? | Quiero ir a Nagoya. ¿Qué tren debería tomar? | I'd like to go to Nagoya. Which train should I take? |
+| Personal | この でんしゃ に のって ください。 | kono densha ni notte kudasai. | Tome este tren, por favor. | Take this train, please. |
+| Tú, a quien viaja contigo | きっぷ を なくしました。どう したら いい です か。 | kippu o nakushimashita. dou shitara ii desu ka? | He perdido el billete. ¿Qué hago? | I've lost my ticket. What should I do? |
+| Quien viaja contigo | えきいん に きいた ほう が いい です。 | ekiin ni kiita hou ga ii desu. | Mejor pregunta al personal de la estación. | You should ask a member of station staff. |
+
 ## Subir, bajar y moverse
 
 | Forma ます (lectura y romaji) | Uso | Ejemplo | Romaji | Español | English |
@@ -220,6 +234,21 @@ Para decir el destino no hace falta añadir `の まち` (“la ciudad de…”)
 `さっぽろの まちに いきました` suena innecesariamente rebuscado si simplemente
 quieres decir que fuiste a Sapporo. La forma pasada `いきました` se explica en
 [Verbos básicos y forma `-masu`](./10-verbos-basicos-y-masu.md).
+
+### Preguntar si has hecho algo alguna vez
+
+Usa el pasado corto del verbo con **こと が あります か** (*koto ga arimasu ka?*,
+«¿alguna vez has…?»). Por ejemplo, **いった** (*itta*, pasado corto de «ir»)
+se combina con ese bloque para formar **いった こと が あります か**
+(*itta koto ga arimasu ka?*, «¿has ido alguna vez?»).
+
+| Quién | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Alguien en clase | きょうと に いった こと が あります か。 | Kyouto ni itta koto ga arimasu ka? | ¿Has estado alguna vez en Kioto? | Have you ever been to Kyoto? |
+| Tú, si has ido | はい、いちど いった こと が あります。 | hai, ichido itta koto ga arimasu. | Sí, he estado una vez. | Yes, I've been there once. |
+| Tú, si aún no has ido | いいえ、まだ いった こと が ありません。 | iie, mada itta koto ga arimasen. | No, todavía no he ido. | No, I haven't been there yet. |
+| Tú, al hablar de comida | おこのみやき を たべた こと が あります か。 | okonomiyaki o tabeta koto ga arimasu ka? | ¿Has probado alguna vez el okonomiyaki? | Have you ever tried okonomiyaki? |
+| La otra persona | はい、ひろしま で たべました。 | hai, Hiroshima de tabemashita. | Sí, lo probé en Hiroshima. | Yes, I tried it in Hiroshima. |
 
 ## Taxi y hotel
 

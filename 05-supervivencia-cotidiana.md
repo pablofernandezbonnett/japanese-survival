@@ -158,6 +158,19 @@ kudasai*, siéntese, por favor) pides que se siente la otra persona.
 **English.** *-te mo ii desu ka?* means “May I…?” or “Is it okay if I…?”
 It asks for permission. *-te kudasai* asks someone else to do something.
 
+### Decir que no se puede hacer algo
+
+Para decir que una acción está prohibida, usa la forma en *-te* seguida de
+**は いけません** (*wa ikemasen*, «no se puede»). Fíjate en cómo cambia el
+final de la frase entre la pregunta y la respuesta en el museo.
+
+| Situación | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Preguntas al personal | ここ で しゃしん を とって も いい です か。 | koko de shashin o totte mo ii desu ka? | ¿Puedo hacer fotos aquí? | Can I take photos here? |
+| El personal explica la norma | すみません、ここ では しゃしん を とって は いけません。 | sumimasen, koko dewa shashin o totte wa ikemasen. | Disculpe, aquí no se pueden hacer fotos. | Sorry, you can't take photos here. |
+| Preguntas por otra sala | あの へや に はいって も いい です か。 | ano heya ni haitte mo ii desu ka? | ¿Puedo entrar en esa sala? | Can I go into that room? |
+| El personal te indica que el acceso está restringido | あの へや に はいって は いけません。 | ano heya ni haitte wa ikemasen. | No se puede entrar en esa sala. | You're not allowed to go into that room. |
+
 ## Pedir ayuda y manejar objetos
 
 | Forma ます (lectura y romaji) | Uso | Ejemplo | Romaji | Español | English |
