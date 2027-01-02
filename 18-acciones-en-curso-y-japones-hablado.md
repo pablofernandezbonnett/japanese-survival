@@ -70,6 +70,24 @@ Consulta [Escuchar vocales largas y vocales muy suaves](./01-hiragana.md#escucha
 **English.** The first sound in *shite* is close to the *sh* in “ship.”
 The *i* between *sh* and *t* is often devoiced and can be hard to hear.
 
+### Preguntar cuánto tiempo llevas haciendo algo
+
+Para preguntar por la duración de una actividad que sigue, combina el verbo
+en forma *-te* con **どのくらい に なります か** (*dono kurai ni narimasu ka?*,
+«¿cuánto tiempo llevas…?»). Si quieres saber cuándo empezó, pregunta
+**いつ から** (*itsu kara*, «¿desde cuándo?»).
+
+| Quién | Japonés | Romaji | Español | English |
+|---|---|---|---|---|
+| Alguien en clase | にほんご を べんきょうして どのくらい に なります か。 | nihongo o benkyou shite dono kurai ni narimasu ka? | ¿Cuánto tiempo llevas estudiando japonés? | How long have you been studying Japanese? |
+| Tú | はんとし ぐらい べんきょうして います。 | hantoshi gurai benkyou shite imasu. | Llevo unos seis meses estudiando. | I've been studying for about six months. |
+| Alguien del barrio | いつ から ここ に すんで います か。 | itsu kara koko ni sunde imasu ka? | ¿Desde cuándo vives aquí? | How long have you lived here? |
+| Tú | きょねん の しがつ から ここ に すんで います。 | kyonen no shigatsu kara koko ni sunde imasu. | Vivo aquí desde abril del año pasado. | I've lived here since April last year. |
+
+Para responder con una duración aproximada, usa **はんとし ぐらい** (*hantoshi
+gurai*, «unos seis meses»). Para dar el punto de partida, pon **から** (*kara*,
+«desde») después de la fecha.
+
 ## Decir que ahora no estás haciendo algo
 
 | Situación | Japonés | Romaji | Español | English |
